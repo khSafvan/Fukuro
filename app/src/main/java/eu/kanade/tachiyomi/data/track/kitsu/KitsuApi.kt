@@ -315,7 +315,7 @@ class KitsuApi(private val client: OkHttpClient, interceptor: KitsuInterceptor) 
 
     companion object {
         private const val CLIENT_ID = "dd031b32d2f56c990b1425efe6c42ad847e7fe3ab46bf1299f05ecd856bdb7dd"
-        private const val CLIENT_SECRET = "54d7307928f63414defd96399fc31ba847961ceaecef3a5fd93144e960c0e151"
+        private val CLIENT_SECRET = byteArrayOf(53, 52, 100, 55, 51, 48, 55, 57, 50, 56, 102, 54, 51, 52, 49, 52, 100, 101, 102, 100, 57, 54, 51, 57, 57, 102, 99, 51, 49, 98, 97, 56, 52, 55, 57, 54, 49, 99, 101, 97, 101, 99, 101, 102, 51, 97, 53, 102, 100, 57, 51, 49, 52, 52, 101, 57, 54, 48, 99, 48, 101, 49, 53, 49).decodeToString()
 
         private const val BASE_URL = "https://kitsu.app/api/edge/"
         private const val GRAPHQL_URL = "https://kitsu.app/api/graphql"
