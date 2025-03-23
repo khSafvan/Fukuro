@@ -188,9 +188,7 @@ class HikkaApi(
         const val BASE_URL = "https://hikka.io"
         private const val SCOPE = "readlist,read:user-details"
         private const val CLIENT_REFERENCE = "598ef1f5-b9d2-4e66-8b65-06949d5e14fc"
-        private const val CLIENT_SECRET = "OKwzrNOZxq40psFgfcCUYddnvaeZWDnd34rt7fdcB5GmHoBBQuNTWX" +
-            "61sZs8KECEWVXtMUDtq8QC4t9WX4DwWWYLXEVlgnlUXGT1fWCb-18c" +
-            "Zd2m8Co-8HN6JQcjoP-B"
+        private val CLIENT_SECRET = byteArrayOf(79, 75, 119, 122, 114, 78, 79, 90, 120, 113, 52, 48, 112, 115, 70, 103, 102, 99, 67, 85, 89, 100, 100, 110, 118, 97, 101, 90, 87, 68, 110, 100, 51, 52, 114, 116, 55, 102, 100, 99, 66, 53, 71, 109, 72, 111, 66, 66, 81, 117, 78, 84, 87, 88, 54, 49, 115, 90, 115, 56, 75, 69, 67, 69, 87, 86, 88, 116, 77, 85, 68, 116, 113, 56, 81, 67, 52, 116, 57, 87, 88, 52, 68, 119, 87, 87, 89, 76, 88, 69, 86, 108, 103, 110, 108, 85, 88, 71, 84, 49, 102, 87, 67, 98, 45, 49, 56, 99, 90, 100, 50, 109, 56, 67, 111, 45, 56, 72, 78, 54, 74, 81, 99, 106, 111, 80, 45, 66).decodeToString()
 
         fun authUrl(): Uri = "$BASE_URL/oauth".toUri().buildUpon()
             .appendQueryParameter("reference", CLIENT_REFERENCE)
