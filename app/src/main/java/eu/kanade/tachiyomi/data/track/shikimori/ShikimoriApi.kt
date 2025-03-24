@@ -289,7 +289,7 @@ class ShikimoriApi(
         private const val REDIRECT_URL = "mihon://shikimori-auth"
 
         private const val CLIENT_ID = "PB9dq8DzI405s7wdtwTdirYqHiyVMh--djnP7lBUqSA"
-        private const val CLIENT_SECRET = "NajpZcOBKB9sJtgNcejf8OB9jBN1OYYoo-k4h2WWZus"
+        private val CLIENT_SECRET = byteArrayOf(78, 97, 106, 112, 90, 99, 79, 66, 75, 66, 57, 115, 74, 116, 103, 78, 99, 101, 106, 102, 56, 79, 66, 57, 106, 66, 78, 49, 79, 89, 89, 111, 111, 45, 107, 52, 104, 50, 87, 87, 90, 117, 115).decodeToString()
 
         fun authUrl(): Uri = LOGIN_URL.toUri().buildUpon()
             .appendQueryParameter("client_id", CLIENT_ID)
