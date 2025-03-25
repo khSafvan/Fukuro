@@ -85,7 +85,7 @@ data class DummyTracker(
 
     override fun saveDisplayUsername(displayName: String): Unit = Unit
 
-    override fun getPassword(): String = "passw0rd"
+    override fun getPassword(): String = ""
 
     override fun saveCredentials(username: String, password: String) = Unit
 
