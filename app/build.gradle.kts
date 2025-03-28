@@ -95,7 +95,6 @@ android {
             keepDebugSymbols += listOf(
                 "libandroidx.graphics.path",
                 "libarchive-jni",
-                "libconscrypt_jni",
                 "libimagedecoder",
                 "libquickjs",
                 "libsqlite3x",
@@ -223,7 +222,6 @@ dependencies {
     // Networking
     implementation(libs.bundles.okhttp)
     implementation(libs.okio)
-    implementation(libs.conscrypt) // TLS 1.3 support for Android < 10
 
     // Data serialization (JSON, protobuf, xml)
     implementation(libs.bundles.serialization)
