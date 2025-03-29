@@ -121,8 +121,6 @@
 -keepnames class okhttp3.internal.publicsuffix.PublicSuffixDatabase
 # Animal Sniffer compileOnly dependency to ensure APIs are compatible with older versions of Java.
 -dontwarn org.codehaus.mojo.animal_sniffer.*
-# OkHttp platform used only on JVM and when Conscrypt dependency is available.
--dontwarn okhttp3.internal.platform.ConscryptPlatform
 
 # === Okio: https://github.com/square/okio/tree/9b8545e7fa267c9d89753283990f24a35cd69cd6#proguard
 -dontwarn okio.**
@@ -275,7 +273,8 @@
  -keepattributes Signature
  -keep,allowoptimization class kotlin.coroutines.Continuation
  -keep,allowoptimization class * extends uy.kohesive.injekt.api.TypeReference
- -keep,allowoptimization public class io.requery.android.database.sqlite.SQLiteConnection { *; }
+ -keepclasseswithmembers class androidx.sqlite.driver.bundled.** { native <methods>; }
+ -keep,allowoptimization class com.eygraber.sqldelight.androidx.driver.** { *; }
 
  # Keep apache http client
  -keep class org.apache.http.** { *; }
