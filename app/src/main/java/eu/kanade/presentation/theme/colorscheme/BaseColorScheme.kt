@@ -14,7 +14,7 @@ internal abstract class BaseColorScheme {
     private val surfaceContainerHigh = Color(0xFF131313)
     private val surfaceContainerHighest = Color(0xFF1B1B1B)
 
-    fun getColorScheme(
+    open fun getColorScheme(
         isDark: Boolean,
         isAmoled: Boolean,
         overrideDarkSurfaceContainers: Boolean,
