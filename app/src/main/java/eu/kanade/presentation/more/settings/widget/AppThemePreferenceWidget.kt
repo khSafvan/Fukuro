@@ -17,8 +17,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -73,28 +71,27 @@ private fun AppThemesList(
 ) {
     val context = LocalContext.current
     val appThemes = remember {
-        AppTheme.entries
-            .filterNot { it.titleRes == null || (it == AppTheme.MONET && !DeviceUtil.isDynamicColorAvailable) }
+        listOf(AppTheme.DEFAULT, AppTheme.MONOCHROME)
     }
-    LazyRow(
-        contentPadding = PaddingValues(horizontal = PrefsHorizontalPadding),
-        horizontalArrangement = Arrangement.spacedBy(MaterialTheme.padding.small),
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = PrefsHorizontalPadding),
+        horizontalArrangement = Arrangement.Center,
     ) {
-        items(
-            items = appThemes,
-            key = { it.name },
-        ) { appTheme ->
+        appThemes.forEach { appTheme ->
             Column(
                 modifier = Modifier
-                    .width(114.dp)
-                    .padding(top = 8.dp),
+                    .width(128.dp)
+                    .padding(horizontal = 8.dp, vertical = 8.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 TachiyomiTheme(
                     appTheme = appTheme,
                     amoled = amoled,
                 ) {
                     AppThemePreviewItem(
-                        selected = currentTheme == appTheme,
+                        selected = currentTheme == appTheme || (currentTheme != AppTheme.MONOCHROME && appTheme == AppTheme.DEFAULT),
                         onClick = {
                             onItemClick(appTheme)
                             (context as? Activity)?.let { ActivityCompat.recreate(it) }
@@ -105,7 +102,11 @@ private fun AppThemesList(
                 Spacer(modifier = Modifier.height(8.dp))
 
                 Text(
-                    text = stringResource(appTheme.titleRes!!),
+                    text = when (appTheme) {
+                        AppTheme.DEFAULT -> "Fukurō\n(Yellow & Black)"
+                        AppTheme.MONOCHROME -> "E-Ink\n(Monochrome)"
+                        else -> ""
+                    },
                     modifier = Modifier
                         .fillMaxWidth()
                         .secondaryItemAlpha(),
