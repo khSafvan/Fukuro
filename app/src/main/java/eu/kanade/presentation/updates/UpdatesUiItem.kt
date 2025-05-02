@@ -106,13 +106,7 @@ internal fun LazyListScope.updatesUiItems(
                     update = updatesItem.update,
                     selected = updatesItem.selected,
                     readProgress = updatesItem.update.lastPageRead
-                        .takeIf {
-                            /* SY --> */(
-                                !updatesItem.update.read ||
-                                    (preserveReadingPosition && updatesItem.isEhBasedUpdate())
-                                )/* SY <-- */ &&
-                                it > 0L
-                        }
+                        .takeIf { !updatesItem.update.read && it > 0L }
                         ?.let {
                             stringResource(
                                 MR.strings.chapter_progress,
