@@ -200,9 +200,19 @@ class ChapterCache(
 
     fun clear(): Int {
         var deletedFiles = 0
-        cacheDir.listFiles()?.forEach {
-            if (removeFileFromCache(it.name)) {
-                deletedFiles++
+        try {
+            java.nio.file.Files.newDirectoryStream(cacheDir.toPath()).use { stream ->
+                for (path in stream) {
+                    if (removeFileFromCache(path.fileName.toString())) {
+                        deletedFiles++
+                    }
+                }
+            }
+        } catch (_: Exception) {
+            cacheDir.listFiles()?.forEach {
+                if (removeFileFromCache(it.name)) {
+                    deletedFiles++
+                }
             }
         }
         return deletedFiles
