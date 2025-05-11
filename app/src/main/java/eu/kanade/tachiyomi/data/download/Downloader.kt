@@ -558,9 +558,18 @@ class Downloader(
         // Delete temp file if it exists
         tmpDir.findFile("$filename.tmp")?.delete()
         val tmpFile = tmpDir.createFile("$filename.tmp")!!
-        cacheFile.inputStream().use { input ->
-            tmpFile.openOutputStream().use { output ->
-                input.copyTo(output)
+        val destPath = tmpFile.filePath
+        if (destPath != null) {
+            java.io.FileInputStream(cacheFile).channel.use { srcChannel ->
+                java.io.FileOutputStream(File(destPath)).channel.use { dstChannel ->
+                    dstChannel.transferFrom(srcChannel, 0, srcChannel.size())
+                }
+            }
+        } else {
+            cacheFile.inputStream().use { input ->
+                tmpFile.openOutputStream().use { output ->
+                    input.copyTo(output)
+                }
             }
         }
         val extension = ImageUtil.findImageType(cacheFile.inputStream()) ?: return tmpFile
