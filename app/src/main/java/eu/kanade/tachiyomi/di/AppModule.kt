@@ -7,10 +7,13 @@ import androidx.sqlite.driver.bundled.BundledSQLiteDriver
 import app.cash.sqldelight.async.coroutines.synchronous
 import app.cash.sqldelight.db.SqlDriver
 import app.cash.sqldelight.driver.android.AndroidSqliteDriver
+import com.eygraber.sqldelight.androidx.driver.AndroidxSqliteConcurrencyModel
 import com.eygraber.sqldelight.androidx.driver.AndroidxSqliteConfiguration
 import com.eygraber.sqldelight.androidx.driver.AndroidxSqliteDatabaseType
 import com.eygraber.sqldelight.androidx.driver.AndroidxSqliteDriver
 import com.eygraber.sqldelight.androidx.driver.FileProvider
+import com.eygraber.sqldelight.androidx.driver.SqliteJournalMode
+import com.eygraber.sqldelight.androidx.driver.SqliteSync
 import eu.kanade.domain.track.store.DelayedTrackingStore
 import eu.kanade.tachiyomi.BuildConfig
 import eu.kanade.tachiyomi.core.security.SecurityPreferences
@@ -28,9 +31,10 @@ import eu.kanade.tachiyomi.network.JavaScriptEngine
 import eu.kanade.tachiyomi.network.NetworkHelper
 import eu.kanade.tachiyomi.source.AndroidSourceManager
 import eu.kanade.tachiyomi.util.storage.CbzCrypto
-import exh.eh.EHentaiUpdateHelper
+import kotlinx.coroutines.DelicateCoroutinesApi
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.protobuf.ProtoBuf
+import logcat.LogPriority
 import net.zetetic.database.sqlcipher.SupportOpenHelperFactory
 import nl.adaptivity.xmlutil.XmlDeclMode
 import nl.adaptivity.xmlutil.core.XmlVersion
@@ -39,6 +43,8 @@ import nl.adaptivity.xmlutil.serialization.XML
 import nl.adaptivity.xmlutil.serialization.XmlConfig
 import tachiyomi.core.common.storage.AndroidStorageFolderProvider
 import tachiyomi.core.common.storage.UniFileTempFileManager
+import tachiyomi.core.common.util.lang.launchIO
+import tachiyomi.core.common.util.system.logcat
 import tachiyomi.data.Chapters
 import tachiyomi.data.Database
 import tachiyomi.data.DateColumnAdapter
@@ -89,27 +95,42 @@ class AppModule(val app: Application) : InjektModule {
                                 setPragma(db, "foreign_keys = ON")
                                 setPragma(db, "journal_mode = WAL")
                                 setPragma(db, "synchronous = NORMAL")
+                                setPragma(db, "temp_store = MEMORY")
+                                setPragma(db, "mmap_size = 268435456")
+                                setPragma(db, "busy_timeout = 5000")
                             }
 
                             private fun setPragma(db: SupportSQLiteDatabase, pragma: String) {
-                                val cursor = db.query("PRAGMA $pragma")
-                                cursor.moveToFirst()
-                                cursor.close()
+                                try {
+                                    db.query("PRAGMA $pragma").use { cursor ->
+                                        cursor.moveToFirst()
+                                    }
+                                } catch (e: Exception) {
+                                    logcat(LogPriority.WARN, e) { "Failed to set PRAGMA $pragma" }
+                                }
                             }
                         },
                     ).also { sqlDriverRef = WeakReference(it) }
                 }
-            }
-            // SY <--
+                // SY <--
 
-            AndroidxSqliteDriver(
-                driver = BundledSQLiteDriver(),
-                databaseType = AndroidxSqliteDatabaseType.FileProvider(app, "tachiyomi.db"),
-                schema = Database.Schema,
-                configuration = AndroidxSqliteConfiguration(
-                    isForeignKeyConstraintsEnabled = true,
-                ),
-            ).also { sqlDriverRef = WeakReference(it) }
+                return@synchronized AndroidxSqliteDriver(
+                    driver = BundledSQLiteDriver(),
+                    databaseType = AndroidxSqliteDatabaseType.FileProvider(app, "tachiyomi.db"),
+                    schema = Database.Schema,
+                    configuration = AndroidxSqliteConfiguration(
+                        isForeignKeyConstraintsEnabled = true,
+                        journalMode = SqliteJournalMode.WAL,
+                        sync = SqliteSync.Normal,
+                        concurrencyModel = AndroidxSqliteConcurrencyModel.MultipleReadersSingleWriter(isWal = true),
+                    ),
+                    onConfigure = {
+                        executePragma("temp_store = MEMORY")
+                        executePragma("mmap_size = 268435456")
+                        executePragma("busy_timeout = 5000")
+                    },
+                ).also { sqlDriverRef = WeakReference(it) }
+            }
         }
         addSingletonFactory {
             Database(
@@ -175,8 +196,6 @@ class AppModule(val app: Application) : InjektModule {
         addSingletonFactory { StorageManager(app, get()) }
 
         // SY -->
-        addSingletonFactory { EHentaiUpdateHelper(app) }
-
         addSingletonFactory { PagePreviewCache(app) }
 
         addSingletonFactory { GoogleDriveService(app) }
@@ -184,9 +203,10 @@ class AppModule(val app: Application) : InjektModule {
     }
 }
 
+@OptIn(DelicateCoroutinesApi::class)
 fun initExpensiveComponents(app: Application) {
     // Asynchronously init expensive components for a faster cold start
-    ContextCompat.getMainExecutor(app).execute {
+    launchIO {
         Injekt.get<NetworkHelper>()
 
         Injekt.get<SourceManager>()
