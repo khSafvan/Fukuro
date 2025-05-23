@@ -68,9 +68,7 @@ class PackageInstallerInstaller(private val service: Service) : Installer(servic
         activeSession = null
         try {
             val installParams = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL)
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                installParams.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
-            }
+            installParams.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
             activeSession = entry to packageInstaller.createSession(installParams)
             val fileSize = service.getUriSize(entry.uri) ?: throw IllegalStateException()
             installParams.setSize(fileSize)
@@ -89,7 +87,7 @@ class PackageInstallerInstaller(private val service: Service) : Installer(servic
                     service,
                     activeSession!!.second,
                     Intent(INSTALL_ACTION).setPackage(service.packageName),
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) PendingIntent.FLAG_MUTABLE else 0,
+                    PendingIntent.FLAG_MUTABLE,
                 ).intentSender
                 @SuppressLint("RequestInstallPackagesPolicy")
                 session.commit(intentSender)
