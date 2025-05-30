@@ -32,7 +32,6 @@ import eu.kanade.tachiyomi.source.online.HttpSource
 import eu.kanade.tachiyomi.source.online.all.MergedSource
 import eu.kanade.tachiyomi.util.chapter.getNextUnread
 import eu.kanade.tachiyomi.util.removeCovers
-import exh.favorites.FavoritesSyncHelper
 import exh.md.utils.FollowStatus
 import exh.md.utils.MdUtil
 import exh.metadata.sql.models.SearchTag
@@ -42,7 +41,6 @@ import exh.search.Namespace
 import exh.search.QueryComponent
 import exh.search.SearchEngine
 import exh.search.Text
-import exh.source.EH_SOURCE_ID
 import exh.source.ExhPreferences
 import exh.source.MERGED_SOURCE_ID
 import exh.source.isEhBasedManga
@@ -149,7 +147,6 @@ class LibraryScreenModel(
 ) : StateScreenModel<LibraryScreenModel.State>(State()) {
 
     // SY -->
-    val favoritesSync = FavoritesSyncHelper(preferences.context)
     val recommendationSearch = RecommendationSearchHelper(preferences.context)
 
     private var recommendationSearchJob: Job? = null
@@ -302,22 +299,6 @@ class LibraryScreenModel(
             .onEach {
                 mutableState.update { state ->
                     state.copy(hasActiveFilters = it)
-                }
-            }
-            .launchIn(screenModelScope)
-
-        // SY -->
-        combine(
-            exhPreferences.isHentaiEnabled.changes(),
-            sourcePreferences.disabledSources.changes(),
-            exhPreferences.enableExhentai.changes(),
-        ) { isHentaiEnabled, disabledSources, enableExhentai ->
-            isHentaiEnabled && (EH_SOURCE_ID.toString() !in disabledSources || enableExhentai)
-        }
-            .distinctUntilChanged()
-            .onEach {
-                mutableState.update { state ->
-                    state.copy(showSyncExh = it)
                 }
             }
             .launchIn(screenModelScope)
@@ -1320,8 +1301,6 @@ class LibraryScreenModel(
         data class DeleteManga(val manga: List<Manga>) : Dialog
 
         // SY -->
-        data object SyncFavoritesWarning : Dialog
-        data object SyncFavoritesConfirm : Dialog
         data class RecommendationSearchSheet(val manga: List<Manga>) : Dialog
         // SY <--
     }
@@ -1430,26 +1409,6 @@ class LibraryScreenModel(
     fun cancelRecommendationSearch() {
         recommendationSearchJob?.cancel()
     }
-
-    fun runSync() {
-        favoritesSync.runSync(screenModelScope)
-    }
-
-    fun onAcceptSyncWarning() {
-        exhPreferences.exhShowSyncIntro.set(false)
-    }
-
-    fun openFavoritesSyncDialog() {
-        mutableState.update {
-            it.copy(
-                dialog = if (exhPreferences.exhShowSyncIntro.get()) {
-                    Dialog.SyncFavoritesWarning
-                } else {
-                    Dialog.SyncFavoritesConfirm
-                },
-            )
-        }
-    }
 // SY <--
 
     @Immutable
@@ -1499,7 +1458,6 @@ class LibraryScreenModel(
         private val activeCategoryIndex: Int = 0,
         private val groupedFavorites: Map<Category, List</* LibraryItem */ Long>> = emptyMap(),
         // SY -->
-        val showSyncExh: Boolean = false,
         val isSyncEnabled: Boolean = false,
         val groupType: Int = LibraryGroup.BY_DEFAULT,
         // SY <--
