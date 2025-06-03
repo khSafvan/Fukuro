@@ -1,5 +1,6 @@
 package eu.kanade.tachiyomi.ui.main
 
+import android.animation.ObjectAnimator
 import android.animation.ValueAnimator
 import android.app.SearchManager
 import android.app.assist.AssistContent
@@ -9,7 +10,10 @@ import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
 import android.os.Looper
+import android.provider.Settings
+import android.view.Choreographer
 import android.view.View
+import android.view.ViewGroup
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
@@ -20,6 +24,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.only
@@ -34,6 +39,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -42,7 +48,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.core.animation.doOnEnd
 import androidx.core.net.toUri
 import androidx.core.splashscreen.SplashScreen
-import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.util.Consumer
 import androidx.interpolator.view.animation.FastOutSlowInInterpolator
 import androidx.interpolator.view.animation.LinearOutSlowInInterpolator
@@ -55,11 +60,12 @@ import com.google.firebase.Firebase
 import com.google.firebase.analytics.analytics
 import eu.kanade.domain.base.BasePreferences
 import eu.kanade.domain.source.interactor.GetIncognitoState
+import eu.kanade.domain.ui.UiPreferences
+import eu.kanade.domain.ui.model.AppTheme
 import eu.kanade.presentation.components.AppStateBanners
 import eu.kanade.presentation.components.DownloadedOnlyBannerBackgroundColor
 import eu.kanade.presentation.components.IncognitoModeBannerBackgroundColor
 import eu.kanade.presentation.components.IndexingBannerBackgroundColor
-import eu.kanade.presentation.more.settings.screen.ConfigureExhDialog
 import eu.kanade.presentation.more.settings.screen.about.WhatsNewDialog
 import eu.kanade.presentation.more.settings.screen.browse.ExtensionStoresScreen
 import eu.kanade.presentation.more.settings.screen.data.RestoreBackupScreen
@@ -86,11 +92,7 @@ import eu.kanade.tachiyomi.util.system.isNavigationBarNeedsScrim
 import eu.kanade.tachiyomi.util.system.isPreviewBuildType
 import eu.kanade.tachiyomi.util.view.setComposeContent
 import exh.debug.DebugToggles
-import exh.eh.EHentaiUpdateWorker
 import exh.log.DebugModeOverlay
-import exh.source.BlacklistedSources
-import exh.source.EH_SOURCE_ID
-import exh.source.EXH_SOURCE_ID
 import exh.source.ExhPreferences
 import exh.syDebugVersion
 import kotlinx.coroutines.channels.awaitClose
@@ -117,6 +119,7 @@ class MainActivity : BaseActivity() {
 
     private val libraryPreferences: LibraryPreferences by injectLazy()
     private val preferences: BasePreferences by injectLazy()
+    private val uiPreferences: UiPreferences by injectLazy()
 
     // SY -->
     private val exhPreferences: ExhPreferences by injectLazy()
@@ -129,6 +132,10 @@ class MainActivity : BaseActivity() {
 
     // To be checked by splash screen. If true then splash screen will be removed.
     var ready = false
+
+    private var liquidSplashView: LiquidOwlSplashView? = null
+    private var splashDismissTriggered = false
+    private var isAppReady = false
 
     private var navigator: Navigator? = null
 
@@ -153,24 +160,12 @@ class MainActivity : BaseActivity() {
             iuuQueue += task
         }
     }
-
-    private var runExhConfigureDialog by mutableStateOf(false)
     // SY <--
 
     override fun onCreate(savedInstanceState: Bundle?) {
         val isLaunch = savedInstanceState == null
 
-        // Prevent splash screen showing up on configuration changes
-        val splashScreen = if (isLaunch) installSplashScreen() else null
-
         super.onCreate(savedInstanceState)
-
-        val didMigration = if (isLaunch) {
-            addAnalytics()
-            Migrator.awaitAndRelease()
-        } else {
-            false
-        }
 
         // Do not let the launcher create a new activity http://stackoverflow.com/questions/16283079
         if (!isTaskRoot) {
@@ -178,12 +173,43 @@ class MainActivity : BaseActivity() {
             return
         }
 
+        setupAppContent(isLaunch)
+
+        if (isLaunch) {
+            val isMonochrome = uiPreferences.appTheme.get() == AppTheme.MONOCHROME
+            val splashView = LiquidOwlSplashView(this, isMonochrome).apply {
+                elevation = 999f
+            }
+            liquidSplashView = splashView
+            (window.decorView as ViewGroup).addView(
+                splashView,
+                ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT),
+            )
+        }
+    }
+
+    private fun setupAppContent(isLaunch: Boolean) {
         // SY -->
         @Suppress("KotlinConstantConditions", "SimplifyBooleanWithConstants")
         val hasDebugOverlay = (BuildConfig.DEBUG || BuildConfig.BUILD_TYPE == "releaseTest") && !isBenchmarkBuildType
         // SY <--
 
         setComposeContent {
+            var appLoaded by remember { mutableStateOf(!isLaunch) }
+            LaunchedEffect(Unit) {
+                if (isLaunch) {
+                    withFrameNanos { }
+                    appLoaded = true
+                }
+            }
+
+            var didMigration by remember { mutableStateOf<Boolean?>(null) }
+            LaunchedEffect(Unit) {
+                if (isLaunch) {
+                    lifecycleScope.launchIO { addAnalytics() }
+                    didMigration = Migrator.awaitAndRelease()
+                }
+            }
             val context = LocalContext.current
 
             var incognito by remember { mutableStateOf(false) }
@@ -210,143 +236,141 @@ class MainActivity : BaseActivity() {
                 )
             }
 
-            Navigator(
-                screen = HomeScreen,
-                disposeBehavior = NavigatorDisposeBehavior(disposeNestedNavigators = false, disposeSteps = true),
-            ) { navigator ->
-                LaunchedEffect(navigator) {
-                    this@MainActivity.navigator = navigator
+            Box(modifier = Modifier.fillMaxSize()) {
+                if (appLoaded) {
+                    Navigator(
+                        screen = HomeScreen,
+                        disposeBehavior = NavigatorDisposeBehavior(disposeNestedNavigators = false, disposeSteps = true),
+                    ) { navigator ->
+                        LaunchedEffect(navigator) {
+                            this@MainActivity.navigator = navigator
 
-                    if (isLaunch) {
-                        // Set start screen
-                        handleIntentAction(intent, navigator)
+                            if (isLaunch) {
+                                // Set start screen
+                                handleIntentAction(intent, navigator)
+                                ready = true
+                                dismissSplash()
 
-                        // Reset Incognito Mode on relaunch
-                        preferences.incognitoMode.set(false)
-
-                        // SY -->
-                        initWhenIdle {
-                            // Upload settings
-                            if (exhPreferences.enableExhentai.get() &&
-                                exhPreferences.exhShowSettingsUploadWarning.get()
-                            ) {
-                                runExhConfigureDialog = true
-                            }
-                            // Scheduler uploader job if required
-
-                            EHentaiUpdateWorker.scheduleBackground(this@MainActivity)
-                        }
-                        // SY <--
-                    }
-                }
-                LaunchedEffect(navigator.lastItem) {
-                    (navigator.lastItem as? BrowseSourceScreen)?.sourceId
-                        .let(getIncognitoState::subscribe)
-                        .collectLatest { incognito = it }
-                }
-
-                val scaffoldInsets = WindowInsets.navigationBars.only(WindowInsetsSides.Horizontal)
-                Scaffold(
-                    topBar = {
-                        AppStateBanners(
-                            downloadedOnlyMode = downloadOnly,
-                            incognitoMode = incognito,
-                            indexing = indexing,
-                            modifier = Modifier.windowInsetsPadding(scaffoldInsets),
-                        )
-                    },
-                    contentWindowInsets = scaffoldInsets,
-                ) { contentPadding ->
-                    // Consume insets already used by app state banners
-                    Box {
-                        // Shows current screen
-                        DefaultNavigatorScreenTransition(
-                            navigator = navigator,
-                            modifier = Modifier
-                                .padding(contentPadding)
-                                .consumeWindowInsets(contentPadding),
-                        )
-
-                        // Draw navigation bar scrim when needed
-                        if (remember { isNavigationBarNeedsScrim() }) {
-                            Spacer(
-                                modifier = Modifier
-                                    .align(Alignment.BottomCenter)
-                                    .fillMaxWidth()
-                                    .windowInsetsBottomHeight(WindowInsets.navigationBars)
-                                    .alpha(0.8f)
-                                    .background(MaterialTheme.colorScheme.surfaceContainer),
-                            )
-                        }
-                    }
-                }
-
-                // Pop source-related screens when incognito mode is turned off
-                LaunchedEffect(Unit) {
-                    preferences.incognitoMode.changes()
-                        .drop(1)
-                        .filter { !it }
-                        .onEach {
-                            val currentScreen = navigator.lastItem
-                            if (currentScreen is BrowseSourceScreen ||
-                                (currentScreen is MangaScreen && currentScreen.fromSource)
-                            ) {
-                                navigator.popUntilRoot()
+                                // Reset Incognito Mode on relaunch
+                                preferences.incognitoMode.set(false)
                             }
                         }
-                        .launchIn(this)
+                        LaunchedEffect(navigator.lastItem) {
+                            (navigator.lastItem as? BrowseSourceScreen)?.sourceId
+                                .let(getIncognitoState::subscribe)
+                                .collectLatest { incognito = it }
+                        }
+
+                        val scaffoldInsets = WindowInsets.navigationBars.only(WindowInsetsSides.Horizontal)
+                        Scaffold(
+                            topBar = {
+                                AppStateBanners(
+                                    downloadedOnlyMode = downloadOnly,
+                                    incognitoMode = incognito,
+                                    indexing = indexing,
+                                    modifier = Modifier.windowInsetsPadding(scaffoldInsets),
+                                )
+                            },
+                            contentWindowInsets = scaffoldInsets,
+                        ) { contentPadding ->
+                            // Consume insets already used by app state banners
+                            Box {
+                                // Shows current screen
+                                DefaultNavigatorScreenTransition(
+                                    navigator = navigator,
+                                    modifier = Modifier
+                                        .padding(contentPadding)
+                                        .consumeWindowInsets(contentPadding),
+                                )
+
+                                // Draw navigation bar scrim when needed
+                                if (remember { isNavigationBarNeedsScrim() }) {
+                                    Spacer(
+                                        modifier = Modifier
+                                            .align(Alignment.BottomCenter)
+                                            .fillMaxWidth()
+                                            .windowInsetsBottomHeight(WindowInsets.navigationBars)
+                                            .alpha(0.8f)
+                                            .background(MaterialTheme.colorScheme.surfaceContainer),
+                                    )
+                                }
+                            }
+                        }
+
+                        // Pop source-related screens when incognito mode is turned off
+                        LaunchedEffect(Unit) {
+                            preferences.incognitoMode.changes()
+                                .drop(1)
+                                .filter { !it }
+                                .onEach {
+                                    val currentScreen = navigator.lastItem
+                                    if (currentScreen is BrowseSourceScreen ||
+                                        (currentScreen is MangaScreen && currentScreen.fromSource)
+                                    ) {
+                                        navigator.popUntilRoot()
+                                    }
+                                }
+                                .launchIn(this)
+                        }
+
+                        HandleOnNewIntent(context = context, navigator = navigator)
+
+                        if (!isBenchmarkBuildType) {
+                            CheckForUpdates()
+                            ShowOnboarding()
+                        }
+                    }
                 }
 
-                HandleOnNewIntent(context = context, navigator = navigator)
-
-                if (!isBenchmarkBuildType) {
-                    CheckForUpdates()
-                    ShowOnboarding()
-                }
-            }
-
-            // SY -->
-            if (hasDebugOverlay) {
-                val isDebugOverlayEnabled by remember {
-                    DebugToggles.ENABLE_DEBUG_OVERLAY.asPref(lifecycleScope)
-                }
-                if (isDebugOverlayEnabled) {
-                    DebugModeOverlay()
-                }
-            }
-            // SY <--
-
-            var showChangelog by remember { mutableStateOf(didMigration && !BuildConfig.DEBUG && !isBenchmarkBuildType) }
-            if (showChangelog) {
                 // SY -->
-                WhatsNewDialog(onDismissRequest = { showChangelog = false })
+                if (hasDebugOverlay) {
+                    val isDebugOverlayEnabled by remember {
+                        DebugToggles.ENABLE_DEBUG_OVERLAY.asPref(lifecycleScope)
+                    }
+                    if (isDebugOverlayEnabled) {
+                        DebugModeOverlay()
+                    }
+                }
                 // SY <--
+
+                var showChangelog by remember { mutableStateOf(false) }
+                LaunchedEffect(didMigration) {
+                    if (didMigration == true && !BuildConfig.DEBUG && !isBenchmarkBuildType) {
+                        showChangelog = true
+                    }
+                }
+                if (showChangelog) {
+                    // SY -->
+                    WhatsNewDialog(onDismissRequest = { showChangelog = false })
+                    // SY <--
+                }
             }
-
-            // SY -->
-            ConfigureExhDialog(run = runExhConfigureDialog, onRunning = { runExhConfigureDialog = false })
-            // SY <--
         }
-
-        val startTime = System.currentTimeMillis()
-        splashScreen?.setKeepOnScreenCondition {
-            val elapsed = System.currentTimeMillis() - startTime
-            elapsed <= SPLASH_MIN_DURATION || (!ready && elapsed <= SPLASH_MAX_DURATION)
-        }
-        setSplashScreenExitAnimation(splashScreen)
 
         if (isLaunch && libraryPreferences.autoClearChapterCache.get()) {
             lifecycleScope.launchIO {
                 chapterCache.clear()
             }
         }
+    }
 
-        // SY -->
-        if (!exhPreferences.isHentaiEnabled.get()) {
-            BlacklistedSources.HIDDEN_SOURCES += EH_SOURCE_ID
-            BlacklistedSources.HIDDEN_SOURCES += EXH_SOURCE_ID
+    private fun dismissSplash() {
+        isAppReady = true
+        if (splashDismissTriggered) return
+        val splashView = liquidSplashView ?: return
+
+        splashDismissTriggered = true
+        splashView.dismiss {
+            liquidSplashView = null
         }
-        // SY -->
+    }
+
+    override fun onDestroy() {
+        liquidSplashView?.let {
+            (it.parent as? ViewGroup)?.removeView(it)
+            liquidSplashView = null
+        }
+        super.onDestroy()
     }
 
     override fun onProvideAssistContent(outContent: AssistContent) {
@@ -413,50 +437,6 @@ class MainActivity : BaseActivity() {
         LaunchedEffect(Unit) {
             if (!preferences.shownOnboardingFlow.get() && navigator.lastItem !is OnboardingScreen) {
                 navigator.push(OnboardingScreen())
-            }
-        }
-    }
-
-    /**
-     * Sets custom splash screen exit animation on devices prior to Android 12.
-     *
-     * When custom animation is used, status and navigation bar color will be set to transparent and will be restored
-     * after the animation is finished.
-     */
-    @Suppress("Deprecation")
-    private fun setSplashScreenExitAnimation(splashScreen: SplashScreen?) {
-        val root = findViewById<View>(android.R.id.content)
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S && splashScreen != null) {
-            window.statusBarColor = Color.TRANSPARENT
-            window.navigationBarColor = Color.TRANSPARENT
-
-            splashScreen.setOnExitAnimationListener { splashProvider ->
-                // For some reason the SplashScreen applies (incorrect) Y translation to the iconView
-                splashProvider.iconView.translationY = 0F
-
-                val activityAnim = ValueAnimator.ofFloat(1F, 0F).apply {
-                    interpolator = LinearOutSlowInInterpolator()
-                    duration = SPLASH_EXIT_ANIM_DURATION
-                    addUpdateListener { va ->
-                        val value = va.animatedValue as Float
-                        root.translationY = value * 16.dpToPx
-                    }
-                }
-
-                val splashAnim = ValueAnimator.ofFloat(1F, 0F).apply {
-                    interpolator = FastOutSlowInInterpolator()
-                    duration = SPLASH_EXIT_ANIM_DURATION
-                    addUpdateListener { va ->
-                        val value = va.animatedValue as Float
-                        splashProvider.view.alpha = value
-                    }
-                    doOnEnd {
-                        splashProvider.remove()
-                    }
-                }
-
-                activityAnim.start()
-                splashAnim.start()
             }
         }
     }
@@ -557,8 +537,3 @@ class MainActivity : BaseActivity() {
         const val INTENT_SEARCH_FILTER = "filter"
     }
 }
-
-// Splash screen
-private const val SPLASH_MIN_DURATION = 500 // ms
-private const val SPLASH_MAX_DURATION = 5000 // ms
-private const val SPLASH_EXIT_ANIM_DURATION = 400L // ms
