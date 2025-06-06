@@ -1,15 +1,20 @@
 package eu.kanade.tachiyomi.ui.reader.model
 
+import androidx.compose.runtime.Immutable
+
+@Immutable
 sealed class ChapterTransition : ReaderItem {
 
     abstract val from: ReaderChapter
     abstract val to: ReaderChapter?
 
+    @Immutable
     class Prev(
         override val from: ReaderChapter,
         override val to: ReaderChapter?,
     ) : ChapterTransition()
 
+    @Immutable
     class Next(
         override val from: ReaderChapter,
         override val to: ReaderChapter?,
