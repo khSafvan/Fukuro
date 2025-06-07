@@ -1,5 +1,8 @@
 package eu.kanade.tachiyomi.ui.reader.model
 
+import androidx.compose.runtime.Immutable
+
+@Immutable
 data class ViewerChapters(
     val currChapter: ReaderChapter,
     val prevChapter: ReaderChapter?,
