@@ -6,7 +6,6 @@ import cafe.adriel.voyager.core.model.screenModelScope
 import exh.GalleryAddEvent
 import exh.GalleryAdder
 import exh.log.xLogE
-import exh.source.ExhPreferences
 import exh.util.trimOrNull
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.Dispatchers
@@ -19,9 +18,7 @@ import tachiyomi.i18n.sy.SYMR
 import uy.kohesive.injekt.Injekt
 import uy.kohesive.injekt.api.get
 
-class BatchAddScreenModel(
-    private val exhPreferences: ExhPreferences = Injekt.get(),
-) : StateScreenModel<BatchAddState>(BatchAddState()) {
+class BatchAddScreenModel() : StateScreenModel<BatchAddState>(BatchAddState()) {
     private val galleryAdder by lazy { GalleryAdder() }
 
     fun addGalleries(context: Context) {
@@ -37,11 +34,7 @@ class BatchAddScreenModel(
 
     private fun addGalleries(context: Context, galleries: String) {
         val splitGalleries = if (ehVisitedRegex.containsMatchIn(galleries)) {
-            val url = if (exhPreferences.enableExhentai.get()) {
-                "https://exhentai.org/g/"
-            } else {
-                "https://e-hentai.org/g/"
-            }
+            val url = "https://e-hentai.org/g/"
             ehVisitedRegex.findAll(galleries).map { galleryKeys ->
                 val linkParts = galleryKeys.value.split(".")
                 url + linkParts[0] + "/" + linkParts[1].replace(":", "")
