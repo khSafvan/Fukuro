@@ -90,22 +90,13 @@ class ShellInterface : IShellInterface.Stub() {
             }
         }
 
-        val sessionId = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            packageInstaller::class.java.getMethod(
-                "createSession",
-                PackageInstaller.SessionParams::class.java,
-                String::class.java,
-                String::class.java,
-                Int::class.java,
-            ).invoke(packageInstaller, params, packageName, packageName, userId) as Int
-        } else {
-            packageInstaller::class.java.getMethod(
-                "createSession",
-                PackageInstaller.SessionParams::class.java,
-                String::class.java,
-                Int::class.java,
-            ).invoke(packageInstaller, params, packageName, userId) as Int
-        }
+        val sessionId = packageInstaller::class.java.getMethod(
+            "createSession",
+            PackageInstaller.SessionParams::class.java,
+            String::class.java,
+            String::class.java,
+            Int::class.java,
+        ).invoke(packageInstaller, params, packageName, packageName, userId) as Int
 
         val session = packageInstaller::class.java
             .getMethod("openSession", Int::class.java)
@@ -143,13 +134,8 @@ class ShellInterface : IShellInterface.Stub() {
             PendingIntent.FLAG_MUTABLE,
         )
 
-        if (Build.VERSION.SDK_INT > Build.VERSION_CODES.O) {
-            session::class.java.getMethod("commit", IntentSender::class.java, Boolean::class.java)
-                .invoke(session, statusIntent.intentSender, false)
-        } else {
-            session::class.java.getMethod("commit", IntentSender::class.java)
-                .invoke(session, statusIntent.intentSender)
-        }
+        session::class.java.getMethod("commit", IntentSender::class.java, Boolean::class.java)
+            .invoke(session, statusIntent.intentSender, false)
     }
 
     override fun destroy() {
