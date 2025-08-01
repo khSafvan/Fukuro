@@ -27,7 +27,6 @@ class MoveSettingsToPrivateOrAppStateMigration : Migration {
             "last_ext_check",
             "last_version_code",
             "skip_pre_migration",
-            "eh_auto_update_stats",
             "storage_dir",
         )
         MigrateUtils.replacePreferences(
@@ -41,16 +40,6 @@ class MoveSettingsToPrivateOrAppStateMigration : Migration {
             "encrypt_database",
             "cbz_password",
             "password_protect_downloads",
-            "eh_ipb_member_id",
-            "enable_exhentai",
-            "eh_ipb_member_id",
-            "eh_ipb_pass_hash",
-            "eh_igneous",
-            "eh_ehSettingsProfile",
-            "eh_exhSettingsProfile",
-            "eh_settingsKey",
-            "eh_sessionCookie",
-            "eh_hathPerksCookie",
         )
 
         MigrateUtils.replacePreferences(
