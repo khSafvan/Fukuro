@@ -25,7 +25,7 @@
     <!--===============-->
     <style name="TextAppearance.Widget.Button" parent="TextAppearance.Material3.TitleSmall" />
 
-    <style name="TextAppearance.Widget.Menu" parent="TextAppearance.AppCompat.Menu">
+    <style name="TextAppearance.Widget.Menu" parent="TextAppearance.Material3.BodyLarge">
         <item name="android:textColor">?attr/colorOnBackground</item>
     </style>
 
