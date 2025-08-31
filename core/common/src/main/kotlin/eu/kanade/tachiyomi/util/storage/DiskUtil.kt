@@ -37,15 +37,30 @@ object DiskUtil {
     }
 
     fun getDirectorySize(f: File): Long {
-        var size: Long = 0
-        if (f.isDirectory) {
-            for (file in f.listFiles().orEmpty()) {
-                size += getDirectorySize(file)
+        if (!f.exists()) return 0L
+        return if (f.isDirectory) {
+            try {
+                java.nio.file.Files.walk(f.toPath()).use { stream ->
+                    stream.filter { java.nio.file.Files.isRegularFile(it) }
+                        .mapToLong {
+                            try {
+                                java.nio.file.Files.size(it)
+                            } catch (_: Exception) {
+                                0L
+                            }
+                        }
+                        .sum()
+                }
+            } catch (_: Exception) {
+                var size: Long = 0
+                for (file in f.listFiles().orEmpty()) {
+                    size += getDirectorySize(file)
+                }
+                size
             }
         } else {
-            size = f.length()
+            f.length()
         }
-        return size
     }
 
     /**
@@ -93,6 +108,20 @@ object DiskUtil {
             if (nomedia == null) {
                 dir.createFile(NOMEDIA_FILE)
                 context?.let { scanMedia(it, dir.uri) }
+            }
+        }
+    }
+
+    fun createNoMediaFile(dir: File?, context: Context?) {
+        if (dir != null && dir.exists()) {
+            val nomedia = File(dir, NOMEDIA_FILE)
+            if (!nomedia.exists()) {
+                try {
+                    nomedia.createNewFile()
+                    context?.let { scanMedia(it, Uri.fromFile(nomedia)) }
+                } catch (_: Exception) {
+                    // Ignore
+                }
             }
         }
     }
