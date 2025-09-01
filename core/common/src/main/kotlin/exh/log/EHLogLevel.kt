@@ -6,7 +6,7 @@ import dev.icerock.moko.resources.StringResource
 import tachiyomi.i18n.sy.SYMR
 
 /**
- * Logging levels for EHentai / ExHentai extended features and debugging.
+ * Logging levels for extended features and debugging.
  */
 enum class EHLogLevel(val nameRes: StringResource, val description: StringResource) {
     MINIMAL(SYMR.strings.log_minimal, SYMR.strings.log_minimal_desc),
