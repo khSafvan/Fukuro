@@ -92,3 +92,5 @@ class ArchiveReader(pfd: ParcelFileDescriptor) : Closeable {
 }
 
 fun UniFile.archiveReader(context: Context) = openFileDescriptor(context, "r").use { ArchiveReader(it) }
+
+fun java.io.File.archiveReader() = ParcelFileDescriptor.open(this, ParcelFileDescriptor.MODE_READ_ONLY).use { ArchiveReader(it) }
