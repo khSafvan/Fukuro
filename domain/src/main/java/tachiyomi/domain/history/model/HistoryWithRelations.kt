@@ -1,10 +1,12 @@
 package tachiyomi.domain.history.model
 
+import androidx.compose.runtime.Immutable
 import tachiyomi.domain.manga.interactor.GetCustomMangaInfo
 import tachiyomi.domain.manga.model.MangaCover
 import uy.kohesive.injekt.injectLazy
 import java.util.Date
 
+@Immutable
 data class HistoryWithRelations(
     val id: Long,
     val chapterId: Long,
