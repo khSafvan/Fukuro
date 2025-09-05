@@ -1,7 +1,9 @@
 package tachiyomi.domain.history.model
 
+import androidx.compose.runtime.Immutable
 import java.util.Date
 
+@Immutable
 data class History(
     val id: Long,
     val chapterId: Long,
