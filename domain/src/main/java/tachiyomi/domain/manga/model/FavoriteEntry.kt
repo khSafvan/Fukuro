@@ -1,7 +1,5 @@
 package tachiyomi.domain.manga.model
 
-import exh.metadata.metadata.EHentaiSearchMetadata
-
 data class FavoriteEntry(
 
     val title: String,
@@ -16,5 +14,5 @@ data class FavoriteEntry(
 
     val category: Int = -1,
 ) {
-    fun getUrl() = EHentaiSearchMetadata.idAndTokenToUrl(gid, token)
+    fun getUrl() = "/g/$gid/$token/"
 }
