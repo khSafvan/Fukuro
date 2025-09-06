@@ -1,11 +1,13 @@
 package tachiyomi.domain.manga.model
 
+import androidx.compose.runtime.Immutable
 import tachiyomi.domain.manga.interactor.GetCustomMangaInfo
 import uy.kohesive.injekt.injectLazy
 
 /**
  * Contains the required data for MangaCoverFetcher
  */
+@Immutable
 data class MangaCover(
     val mangaId: Long,
     val sourceId: Long,
