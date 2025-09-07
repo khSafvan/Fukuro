@@ -1,10 +1,12 @@
 package tachiyomi.domain.release.model
 
 import android.os.Build
+import androidx.compose.runtime.Immutable
 
 /**
  * Contains information about the latest release.
  */
+@Immutable
 data class Release(
     val version: String,
     val info: String,
