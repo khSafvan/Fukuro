@@ -58,17 +58,13 @@ class GetApplicationRelease(
             // Release builds: based on releases in "fukuro/fukuro" repo
             // tagged as something like "0.1.2"
             val oldVersion = versionName.replace("[^\\d.]".toRegex(), "")
+            val newParts = newVersion.split(".").mapNotNull { it.toIntOrNull() }
+            val oldParts = oldVersion.split(".").mapNotNull { it.toIntOrNull() }
 
-            val newSemVer = newVersion.split(".").map { it.toInt() }
-            val oldSemVer = oldVersion.split(".").map { it.toInt() }
-
-            oldSemVer.mapIndexed { index, i ->
-                if (newSemVer[index] > i) {
-                    return true
-                }
+            for ((n, o) in newParts.zip(oldParts)) {
+                if (n != o) return n > o
             }
-
-            false
+            newParts.size > oldParts.size
         }
     }
     // SY <--
@@ -87,6 +83,5 @@ class GetApplicationRelease(
     sealed interface Result {
         data class NewUpdate(val release: Release) : Result
         data object NoNewUpdate : Result
-        data object OsTooOld : Result
     }
 }
