@@ -1,5 +1,8 @@
 package tachiyomi.domain.source.model
 
+import androidx.compose.runtime.Immutable
+
+@Immutable
 data class SavedSearch(
     // Tag identifier, unique
     val id: Long,
