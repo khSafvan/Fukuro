@@ -1,7 +1,9 @@
 package tachiyomi.domain.track.model
 
+import androidx.compose.runtime.Immutable
 import java.io.Serializable
 
+@Immutable
 data class Track(
     val id: Long,
     val mangaId: Long,
