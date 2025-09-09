@@ -9,7 +9,9 @@ import mihon.gradle.extensions.libs
 import mihon.gradle.extensions.plugins
 import org.gradle.api.Plugin
 import org.gradle.api.Project
+import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.dependencies
+import org.jetbrains.kotlin.compose.compiler.gradle.ComposeCompilerGradlePluginExtension
 
 @Suppress("UNUSED")
 class PluginComposeAndroid : Plugin<Project> {
@@ -21,6 +23,19 @@ class PluginComposeAndroid : Plugin<Project> {
         android {
             buildFeatures {
                 compose = true
+            }
+        }
+
+        extensions.configure<ComposeCompilerGradlePluginExtension> {
+            val stabilityConfigFile = rootProject.layout.projectDirectory.file("compose_compiler_config.conf")
+            if (stabilityConfigFile.asFile.exists()) {
+                stabilityConfigurationFiles.add(stabilityConfigFile)
+            }
+
+            if (project.findProperty("composeCompilerReports") == "true") {
+                val reportsDir = layout.buildDirectory.dir("compose_reports")
+                reportsDestination.set(reportsDir)
+                metricsDestination.set(reportsDir)
             }
         }
 
