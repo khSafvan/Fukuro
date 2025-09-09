@@ -1,9 +1,11 @@
 package tachiyomi.domain.updates.model
 
+import androidx.compose.runtime.Immutable
 import tachiyomi.domain.manga.interactor.GetCustomMangaInfo
 import tachiyomi.domain.manga.model.MangaCover
 import uy.kohesive.injekt.injectLazy
 
+@Immutable
 data class UpdatesWithRelations(
     val mangaId: Long,
     // SY -->
