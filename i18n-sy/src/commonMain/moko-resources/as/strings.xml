@@ -1,15 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="eh_image_quality_auto">অট\'মেটিক</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="favorites_sync">ই-হেণ্টাই প্ৰিয়সমূহ সিঙ্ক</string>
-    <string name="time_between_batches_never">গ্যালাৰীৰ আপডেট নকৰিব</string>
-    <string name="time_between_batches_1_hour">১ ঘণ্টা</string>
-    <string name="time_between_batches_2_hours">২ ঘণ্টা</string>
-    <string name="log_level">লগ স্তৰ</string>
+<resources>    <string name="log_level">লগ স্তৰ</string>
     <string name="starting_cleanup">পরিস্কাৰ আৰম্ভ কৰা হৈছে</string>
     <string name="toggle_expand_search_filters">সাধাৰণভাৱে সকলো অনুসন্ধান ফিল্টাৰ বিৱসিত কৰক</string>
     <string name="pref_hide_updates_button">নেভত আপডেটসমূহ দেখুৱাওক</string>
@@ -31,13 +21,7 @@
     <string name="reader_preload_amount_4_pages">4 পাতাসমূহ</string>
     <string name="eh_boost_invalid_loader">এই পৃষ্ঠা উন্নীত কৰিব নোৱাৰি (অবৈধ পৃষ্ঠা লোডাৰ)!</string>
     <string name="entry_merged">প্ৰৱিষ্টি মিলিত হৈছে!</string>
-    <string name="information_empty_tags">আপোনাৰ কোনো টেগ নাই। টেগৰ দ্বাৰা আপোনাৰ লাইব্ৰেৰী শ্ৰেণীবিভাজন কৰিবলৈ প্লাছ বুটাম টিপক</string>
-    <string name="favorites_sync_could_not_fetch">প্ৰিয়সমূহ আহৰণ কৰিব পৰা হোৱা নাই!</string>
-    <string name="favorites_sync_calculating_remote_changes">দূৰৱৰ্তী পৰিৱৰ্তন গণনা কৰা হৈছে</string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="favorites_sync_initializing">চিঞৰ আৰম্ভণি</string>
-    <string name="favorites_sync_notes">গুরুত্বপূর্ণ চিঞৰ সমন্বয় মন্তব্য</string>
-    <string name="date_posted">প\'ষ্ট কৰাৰ তাৰিখ</string>
+    <string name="information_empty_tags">আপোনাৰ কোনো টেগ নাই। টেগৰ দ্বাৰা আপোনাৰ লাইব্ৰেৰী শ্ৰেণীবিভাজন কৰিবলৈ প্লাছ বুটাম টিপক</string>    <string name="date_posted">প\'ষ্ট কৰাৰ তাৰিখ</string>
     <string name="parent">অভিভাৱক</string>
     <string name="characters">চৰিত্ৰসমূহ</string>
     <string name="relation_prequel">পূৰ্বসূৰী</string>
@@ -56,93 +40,10 @@
     <string name="entry_type_manhua">মানহুয়া</string>
     <string name="entry_type_comic">কমিক</string>
     <string name="entry_type_webtoon">ৱেবটুন</string>
-    <string name="pref_category_all_sources">সকলো উৎস</string>
-    <string name="pref_category_eh">ই-হেণ্টাই</string>
-    <string name="pref_category_fork">ফৰ্ক চেটিংছ</string>
-    <string name="pref_ehentai_summary">ই/এক্সহেণ্টাই লগইন, গ্যালাৰী চিঙ</string>
+    <string name="pref_category_all_sources">সকলো উৎস</string>    <string name="pref_category_fork">ফৰ্ক চেটিংছ</string>
     <string name="pref_category_mangadex">মাঙ্গাডেক্স</string>
     <string name="pref_mangadex_summary">মাঙ্গাডেক্স লগইন, অনুসৰণ চিঙ</string>
-    <string name="changelog_version">সংস্কৰণ %1$s</string>
-    <string name="ehentai_prefs_account_settings">ই-হেণ্টাই ৱেবছাইট একাউণ্ট চেটিংছ</string>
-    <string name="use_hentai_at_home">হেণ্টাই@হোম নেটৱৰ্ক ব্যৱহাৰ কৰক</string>
-    <string name="use_hentai_at_home_summary">আপুনি হেণ্টাই@হোম নেটৱৰ্কৰ মাধ্যমে চিত্ৰসমূহ লোড কৰিবলৈ ইচ্ছা কৰে নে? এই বিকল্পটো অক্ষম কৰিলে আপুনি দেখা সক্ষম হোৱা পৃষ্ঠাৰ সংখ্যা হ্ৰাস পাবে।
-\nবিকল্প:
-\n- যিকোনো ক্লায়েন্ট (সুপৰিশৃত)
-\n- ডিফল্ট প\'ৰ্ট ক্লায়েন্টবোৰ মাত্ৰ (বিলম্বিত হ\'ব পাৰে। ফায়াৰৱাল/প্ৰক্সি থকা অৱস্থাত সক্ৰিয় কৰক যি উত্তৰণ বিৰোধী প\'ৰ্টৰ ব্লক কৰে।)</string>
-    <string name="enable_exhentai">এক্সহেণ্টাই সক্ৰিয় কৰক</string>
-    <string name="requires_login">লগইন প্ৰয়োজন</string>
-    <string name="show_japanese_titles">অনুসন্ধান ফলাফলত জাপানী শিৰোনামসমূহ দেখুৱাওক</string>
-    <string name="show_japanese_titles_option_1">বৰ্তমান জাপানী শিৰোনামসমূহ অনুসন্ধান ফলাফলত দেখুওৱা হৈছে। এইটো পৰিবৰ্তন কৰাৰ পিছত অধ্যায় কেচ সাফ কৰক (উন্নত বিভাগত)</string>
-    <string name="use_hentai_at_home_option_1">যিকোনো ক্লায়েন্ট (সুপৰিশৃত)</string>
-    <string name="use_hentai_at_home_option_2">ডিফল্ট প\'ৰ্ট ক্লায়েন্টবোৰ মাত্ৰ</string>
-    <string name="show_japanese_titles_option_2">বৰ্তমান ইংৰাজী/ৰোমানীকৃত শিৰোনামসমূহ অনুসন্ধান ফলাফলত দেখুওৱা হৈছে। এইটো পৰিবৰ্তন কৰাৰ পিছত অধ্যায় কেচ সাফ কৰক (উন্নত বিভাগত)</string>
-    <string name="use_original_images">মূল চিত্ৰসমূহ ব্যৱহাৰ কৰক</string>
-    <string name="use_original_images_on">বৰ্তমান মূল চিত্ৰসমূহ ব্যৱহাৰ কৰা হৈছে</string>
-    <string name="use_original_images_off">বৰ্তমান পুনঃনমিত চিত্ৰসমূহ ব্যৱহাৰ কৰা হৈছে</string>
-    <string name="watched_tags">দৰ্শন কৰা টেগছ</string>
-    <string name="watched_tags_summary">আপোনাৰ ই/এক্সহেণ্টাই দৰ্শন কৰা টেগছ পৃষ্ঠাৰ বাবে ৱেবভিউ খোলি দিব</string>
-    <string name="watched_tags_exh">এক্সহেণ্টাই দৰ্শন কৰা টেগছ</string>
-    <string name="tag_filtering_threshold">টেগ ফিল্টাৰিং থ্ৰেশহোল্ড</string>
-    <string name="tag_filtering_threshhold_error">-9999 আৰু 0ৰ মাজত হ\'ব লাগিব!</string>
-    <string name="tag_filtering_threshhold_summary">আপুনি টেগসমূহক মোৰ টেগছ ই/এক্সহেণ্টাই পৃষ্ঠাত ঋণাত্মক ওজন যোগাই চফট ফিল্টাৰ কৰিব পাৰে। যদি এখন গ্যালাৰীৰ টেগবোৰৰ মুঠ ওজন এই মূল্যৰ তলত হয়, তেন্তে সেয়া দৃশ্যৰ পৰা ফিল্টাৰ কৰা হয়। এই থ্ৰেশহোল্ড -9999 আৰু 0ৰ মাজত নিৰ্ধাৰণ কৰিব পৰা যায়। বৰ্তমান: %1$d</string>
-    <string name="tag_watching_threshhold">টেগ চাওঁৰ থ্ৰেশহোল্ড</string>
-    <string name="tag_watching_threshhold_error">0 আৰু 9999ৰ মাজত হ\'ব লাগিব!</string>
-    <string name="tag_watching_threshhold_summary">সম্প্ৰতি আপলোড কৰা গ্যালাৰীসমূহ দৰ্শন স্ক্রীনত অন্তর্ভুক্ত কৰা হ\'ব যদি সেয়া এটা বা ততোধিক দৰ্শন কৰা টেগ থাকে আৰু তাৰ দৰ্শন কৰা টেগসমূহৰ মুঠ ওজন এই মূল্য বা তাতকৈ অধিক হয়। এই থ্ৰেশহোল্ড 0 আৰু 9999ৰ মাজত নিৰ্ধাৰণ কৰিব পৰা যায়। বৰ্তমান: %1$d</string>
-    <string name="language_filtering">ভাষা ফিল্টাৰিং</string>
-    <string name="frong_page_categories">প্ৰাথমিক পৃষ্ঠাৰ শ্ৰেণীবিভাগসমূহ</string>
-    <string name="language_filtering_summary">যদি আপুনি বিশেষ ভাষাৰ গ্যালাৰীসমূহ গ্যালাৰী তালিকাৰ পৰা আৰু অনুসন্ধানসমূহৰ পৰা লুকুৱাবলৈ ইচ্ছা কৰে, তেন্তে সিহঁতক পপআপ ডায়লগত নিৰ্বাচন কৰক।
-\nআপোনাৰ অনুসন্ধান প্ৰশ্নৰ পৰৱৰ্তী গ্যালাৰীৰ লগত মিল থকা নাথাকিব।
-\nসাৰাংশ চেকমাৰ্ক কৰা = বাদ দিব</string>
-    <string name="fromt_page_categories_summary">আপুনি কি শ্ৰেণীবিভাগসমূহ প্ৰাথমিক পৃষ্ঠাত আৰু অনুসন্ধানসমূহত ডিফল্ট হিচাপে দেখুৱাবলৈ ইচ্ছা কৰে? সিহঁতক তেওঁলোকৰ ফিল্টাৰসমূহ সক্ৰিয় কৰি তুলি পৰিচালনা কৰা হ\'ব পাৰে</string>
-    <string name="watched_list_default">দৰ্শন কৰা তালিকা ফিল্টাৰ ডিফল্ট অৱস্থা</string>
-    <string name="watched_list_state_summary">ই-হেণ্টাই/এক্সহেণ্টাই ব্ৰাউজ কৰাৰ সময়ত দৰ্শন কৰা তালিকা ফিল্টাৰ ডিফল্ট ৰূপে সক্ৰিয় হব লাগিবনে</string>
-    <string name="eh_image_quality_summary">ডাউনলোড কৰা চিত্ৰসমূহৰ গুণমান</string>
-    <string name="eh_image_quality">চিত্ৰ গুণমান</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="pref_enhanced_e_hentai_view">উন্নত ই/এক্সহেণ্টাই ব্ৰাউজ</string>
-    <string name="pref_enhanced_e_hentai_view_summary">ই/এক্সহেণ্টাইৰ বাবে উন্নত ব্ৰাউজ মেনু সক্ৰিয়/অক্ষম কৰক</string>
-    <string name="disable_favorites_uploading">প্ৰিয়সমূহ আপলোড কৰা অক্ষম কৰক</string>
-    <string name="disable_favorites_uploading_summary">প্ৰিয়সমূহ মাত্ৰ এক্সহেণ্টাইৰ পৰা ডাউনলোড কৰা হয়। এপত প্ৰিয়সমূহৰ পৰিবৰ্তনসমূহ আপলোড কৰা নহব। এক্সহেণ্টাইত accidental loss ৰোধ কৰে। মনত ৰাখিব, মচা হ\'লে ডাউনলোড কৰা হ\'ব (যদি আপুনি এক্সহেণ্টাইত প্ৰিয়সমূহ মচে, তেন্তে এপতো মচা হ\'ব)।</string>
-    <string name="please_login">অনুগ্ৰহ কৰি লগ ইন কৰক!</string>
-    <string name="show_favorite_sync_notes">প্ৰিয়সমূহ সিঙ্কৰ নোটসমূহ দেখুৱাওক</string>
-    <string name="ignore_sync_errors">সম্ভৱ হলে চিঙ্কৰ ত্ৰুটি উপেক্ষা কৰক</string>
-    <string name="show_favorite_sync_notes_summary">যদি আপুনি এপৰ প্ৰিয়সমূহ সিঙ্ক নোট দেখুৱাবলৈ ইচ্ছা কৰে</string>
-    <string name="ignore_sync_errors_summary">চিঙ্ক প্ৰক্ৰিয়া চলি থকাৰ সময়ত ত্ৰুটি দেখা দিলে তৎকালীয়াভাৱে বন্ধ নকৰিব। চিঙ্ক সম্পূৰ্ণ হোৱাৰ পিছত ত্ৰুটি দেখুওৱা হ\'ব। কিছু ক্ষেত্ৰত পছন্দসমূহ হাৰাই যোৱা সম্ভাৱনা থাকে। ডাঙৰ লাইব্ৰেৰী চিঙ্ক কৰোতে উপযোগী।</string>
-    <string name="force_sync_state_reset">চিঙ্ক অৱস্থা পুনৰ সূচি কৰক</string>
-    <string name="force_sync_state_reset_summary">পৰবর্তী চিঙ্কত সম্পূৰ্ণ পুনৰ-সমন্বয় সম্পাদন কৰে। অপসাৰণসমূহ চিঙ্ক কৰা নহ\'ব। এপ্পৰ সকলো পছন্দসমূহ ExHentai ত পুনৰ আপলোড কৰা হ\'ব আৰু ExHentai ত সকলো পছন্দসমূহ পুনৰ ডাউনলোড কৰা হ\'ব। চিঙ্ক বিঘ্নিত হ\'লে মেরামতি কৰিবলৈ উপযোগী।</string>
-    <string name="sync_state_reset">চিঙ্ক অৱস্থা পুনৰ সূচি</string>
-    <string name="gallery_update_checker">গ্যালাৰী আপডেট পৰীক্ষক</string>
-    <string name="auto_update_restrictions">স্বচালিত আপডেট সীমাবদ্ধতা</string>
-    <string name="time_between_batches">আপডেট বেটচৰ মাজৰ সময়</string>
-    <string name="time_between_batches_3_hours">৩ ঘণ্টা</string>
-    <string name="time_between_batches_6_hours">৬ ঘণ্টা</string>
-    <string name="time_between_batches_12_hours">১২ ঘণ্টা</string>
-    <string name="time_between_batches_24_hours">২৪ ঘণ্টা</string>
-    <string name="time_between_batches_48_hours">৪৮ ঘণ্টা</string>
-    <string name="time_between_batches_summary_1">%1$s বৰ্তমান আপোনাৰ লাইব্ৰেৰীত গ্যালাৰীৰ আপডেট পৰীক্ষা নকৰিব।</string>
-    <string name="time_between_batches_summary_2">%1$s বেটচত গ্যালাৰীৰ পৰীক্ষা/আপডেট কৰে। ইয়াৰ অৰ্থ %2$d ঘণ্টা অপেক্ষা কৰিব, %3$d গ্যালাৰী পৰীক্ষা কৰিব, %2$d ঘণ্টা অপেক্ষা কৰিব, %3$d আৰু তাৰ পিছত পৰীক্ষা কৰি যাব…</string>
-    <string name="show_updater_statistics">আপডেটাৰ পৰিসংখ্যা প্ৰদৰ্শন কৰক</string>
-    <string name="gallery_updater_statistics_collection">পৰিসংখ্যা সংগ্ৰহ কৰি আছে…</string>
-    <string name="gallery_updater_statistics">গ্যালাৰী আপডেটাৰ পৰিসংখ্যা</string>
-    <string name="gallery_updater_not_ran_yet">আপডেটাৰ এতিয়াও চলোৱা হোৱা নাই।</string>
-    <string name="gallery_updater_stats_text">আপডেটাৰ সৰ্বশেষ %1$s ত চলিছিল, আৰু %2$d গ্যালাৰীৰ ভিতৰত %3$d গ্যালাৰী পৰীক্ষা কৰিছিল যি পৰীক্ষাৰ বাবে প্রস্তুত আছিল।</string>
-    <string name="gallery_updater_stats_time">\nশেষত পৰীক্ষা কৰা গেলেৰীসমূহ:\n- ঘন্টা: %1$d\n- ৬ ঘন্টা: %2$d\n- ১২ ঘন্টা: %3$d\n- দিন: %4$d\n- ২ দিন: %5$d\n- সপ্তাহ: %6$d\n- মাহ: %7$d\n- বছৰ: %8$d</string>
-    <string name="settings_profile_note">ছেটিংছ প্ৰফাইল নোট</string>
-    <string name="settings_profile_note_message">এপ্পে এতিয়া E-Hentai আৰু ExHentai ত নতুন ছেটিংছ প্ৰফাইল যোগ কৰিব যাতে এপ্পৰ কাৰ্যক্ষমতা উন্নত হয়। অনুগ্ৰহ কৰি নিশ্চিত কৰক যে আপোনাৰ দুইটা স্থানতে তিনিটা প্ৰফাইলৰ পৰা কম আছে।
-\n
-\nআপুনি যদি ছেটিংছ প্ৰফাইলৰ বিষয়ে জানেনে, তেন্তে সম্ভৱতঃ ই প্ৰধান নহয়, কেৱল \'OK\' চাপিব।</string>
-    <string name="eh_settings_successfully_uploaded">ছেটিংছ সফলতাৰে আপলোড কৰা হ\'ল!</string>
-    <string name="eh_settings_configuration_failed">কনফিগাৰেশ্বন বিফল!</string>
-    <string name="eh_settings_configuration_failed_message">কনফিগাৰেশ্বন প্ৰক্ৰিয়া চলি থকা সময়ত এক ত্ৰুটি ঘটিছে: %1$s</string>
-    <string name="eh_settings_uploading_to_server">ছেটিংছ ছাৰ্ভাৰত আপলোড কৰা হৈছে</string>
-    <string name="eh_settings_uploading_to_server_message">অনুগ্ৰহ কৰি অপেক্ষা কৰক, ই কিছু সময় ল’ব পাৰে…</string>
-    <string name="eh_settings_out_of_slots_error">আপোনাৰ %1$s ত প্ৰফাইলৰ স্থান শেষ হৈ গৈছে, অনুগ্ৰহ কৰি এটা প্ৰফাইল মচি পেলাওক!</string>
-    <string name="recheck_login_status">লগিন স্থিতি পুনৰ পৰীক্ষা কৰক</string>
-    <string name="alternative_login_page">বিকল্প লগিন পৃষ্ঠা</string>
-    <string name="skip_page_restyling">পৃষ্ঠা পুনৰ-আকৃতি নকৰিব</string>
-    <string name="custom_igneous_cookie">কাস্টম আগ্নেয় প্ৰস্তাৱ কুকি</string>
-    <string name="custom_igneous_cookie_message">কিছু ব্যৱহাৰকাৰী ExHentai প্ৰাকৃতিকভাৱে প্ৰৱেশ নকৰিব পাৰে, আৰু এক বিশেষ আগ্নেয় প্ৰস্তাৱ কুকি মান পাৰ কৰিব লাগে, এই বিকল্প সেই ব্যৱহাৰকাৰীসকলৰ বাবে।</string>
-    <string name="developer_tools">ডেভেলপাৰ টুলচ</string>
+    <string name="changelog_version">সংস্কৰণ %1$s</string>    <string name="developer_tools">ডেভেলপাৰ টুলচ</string>
     <string name="toggle_hentai_features">ইন্টিগ্ৰেটেড হেণ্টাই বৈশিষ্ট্য সক্ৰিয় কৰক</string>
     <string name="toggle_hentai_features_summary">এইটো এটা পৰীক্ষামূলক বৈশিষ্ট্য যি সুইচ অফ কৰিলে সকলো হেণ্টাই বৈশিষ্ট্য অক্ষম কৰি দিব</string>
     <string name="toggle_delegated_sources">অৰ্পিত উৎস সক্ৰিয় কৰক</string>
@@ -422,46 +323,7 @@
     <string name="lewd">অশ্লীল</string>
     <string name="tracking_status">ট্ৰেকিং স্থিতি</string>
     <string name="ungrouped">অসমূহিত</string>
-    <string name="not_tracked">ট্ৰেক কৰা হোৱা নাই</string>
-    <string name="sync_favorites">EH প্ৰিয়সমূহ সমন্বয় কৰক</string>
-    <string name="favorites_sync_error">প্ৰিয়সমূহ সমন্বয় ত্ৰুটি</string>
-    <string name="show_gallery">গ্যালাৰীৰ প্ৰদৰ্শন কৰক</string>
-    <string name="favorites_sync_bad_library_state">%1$s সমন্বয় আৰম্ভ নহ’ব যত পৰ্যন্ত গ্যালাৰী মাত্ৰ এখন শ্ৰেণীত আছে।</string>
-    <string name="favorites_syncing">প্ৰিয়সমূহ সমন্বয়িত</string>
-    <string name="favorites_sync_error_string">সমন্বয় প্ৰক্ৰিয়া চলাকালত ত্ৰুটি ঘটিছে: %1$s</string>
-    <string name="favorites_sync_done_errors">প্ৰিয়সমূহ সমন্বয় ত্ৰুটিৰ সৈতে সম্পূৰ্ণ</string>
-    <string name="favorites_sync_done_errors_message">সমন্বয় প্ৰক্ৰিয়া চলাকালত হোৱা ত্ৰুটিসমূহ যি উপেক্ষা কৰা হৈছিল:
-\n%1$s</string>
-    <string name="favorites_sync_downloading">দূৰৱৰ্তী ছাৰ্ভাৰ পৰা প্ৰিয়সমূহ ডাউনলোড কৰা হৈছে</string>
-    <string name="favorites_sync_verifying_library">স্থানীয় লাইব্ৰেৰী পৰীক্ষা কৰা হৈছে</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">গ্যালাৰী %1$d একাধিক শ্ৰেণীত আছে!</string>
-    <string name="favorites_sync_failed_to_featch">দূৰৱৰ্তী ছাৰ্ভাৰ পৰা প্ৰিয়সমূহ আহৰণ কৰা বিফল!</string>
-    <string name="favorites_sync_calculating_local_changes">স্থানীয় পৰিৱৰ্তন গণনা কৰা হৈছে</string>
-    <string name="favorites_sync_syncing_category_names">শ্ৰেণী নাম আপডেট কৰা হৈছে</string>
-    <string name="favorites_sync_cleaning_up">পৰিস্কাৰ কৰা হৈছে</string>
-    <string name="favorites_sync_complete">সমন্বয় সম্পূৰ্ণ!</string>
-    <string name="favorites_sync_unknown_error">অজ্ঞাত ত্ৰুটি: %1$s</string>
-    <string name="favorites_sync_ignoring_exception">অত্যাৱশ্যক ত্ৰুটি উপেক্ষা কৰা হৈছে!</string>
-    <string name="favorites_sync_sync_error">সমন্বয় ত্ৰুটি!</string>
-    <string name="favorites_sync_network_error">সমন্বয় নেটৱৰ্ক ত্ৰুটি!</string>
-    <string name="favorites_sync_removing_galleries">দূৰৱৰ্তী ছাৰ্ভাৰ পৰা %1$d গ্যালাৰী মচি পেলোৱা হৈছে</string>
-    <string name="favorites_sync_unable_to_delete">দূৰৱৰ্তী ছাৰ্ভাৰ পৰা গ্যালাৰী মচি পেলাবলৈ অক্ষম!</string>
-    <string name="favorites_sync_adding_to_remote">গ্যালাৰী %1$d %2$d দূৰৱৰ্তী ছাৰ্ভাৰত যোগ কৰা হৈছে</string>
-    <string name="favorites_sync_remove_from_local">গ্যালাৰী %1$d %2$d স্থানীয় লাইব্ৰেৰীৰ পৰা মচি পেলোৱা হৈছে</string>
-    <string name="favorites_sync_add_to_local">গ্যালাৰী %1$d %2$d স্থানীয় লাইব্ৰেৰীত যোগ কৰা হৈছে</string>
-    <string name="favorites_sync_remote_not_exist">দূৰৱৰ্তী গ্যালাৰী অস্তিত্বত নাই, আঁতৰি গৈছে: %1$s!</string>
-    <string name="favorites_sync_failed_to_add_to_local">স্থানীয় ডেটাবেচত গ্যালাৰী যোগ কৰাত বিফল:</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">\'%1$s\' (%2$s) বৈধ গ্যালাৰী নহয়!</string>
-    <string name="favorites_sync_waiting_for_start">সমন্বয় আৰম্ভ হোৱাৰ অপেক্ষা কৰা হৈছে</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">গ্যালাৰী: %1$s একাধিক শ্ৰেণীত (%2$s) আছে!</string>
-    <string name="favorites_sync_processing_throttle">%1$s
-\n
-\nচিঞৰ বৰ্তমান থ্ৰ\'টেল হৈছে (ExHentaiৰ পৰা নিষিদ্ধ হোৱাৰ পৰা বাচিবলৈ) আৰু সম্পূৰ্ণ হ\'বলৈ বহু সময় লাগিব পাৰে।</string>
-    <string name="favorites_sync_notes_message"><![CDATA[1. এপৰ বিভাগৰ নামত হোৱা পৰিবৰ্তনসমূহ <b>সমন্বিত নহয়</b>! দয়া কৰি <i>ExHentaiত বিভাগৰ নাম সলনি কৰক</i>। বিভাগৰ নামবোৰ প্ৰত্যেকবাৰ সমন্বয়ৰ সময়ত ExHentai চাৰ্ভাৰসমূহৰ পৰা নকল কৰা হব।<br><br>2. ExHentaiত থকা পছন্দৰ বিভাগসমূহ এপৰ <b>প্ৰথম 10 বিভাগৰ সৈতে মিলে</b> (‘\Default\’ বিভাগ বাদে)। <i>অন্যান্য বিভাগৰ গেছবুকসমূহ <b>সমন্বিত নহ’ব</b>!</i><br><br>3. <font color=\'red\'><b>সমন্বয়ৰ সময়ত নিশ্চিত কৰক যে আপোনাৰ ইণ্টাৰনেট সংযোগ স্থিৰ আছে!</b></font> যদি চিঞৰ চলি থকা সময়ত ইণ্টাৰনেট বিচ্ছিন্ন হয়, তেন্তে আপোনাৰ চিঞৰসমূহ <i>আংশিকভাৱে সমন্বিত অৱস্থা</i>ত ৰোৱা হ'ব পাৰে।<br><br>4. চিঞৰ চলি থকা সময়ত এপ খোলা ৰাখক। Android পিছৰ পটত থকা এপসমূহ বন্ধ কৰিব পাৰে আৰু ই যদি চিঞৰ চলি থকা সময়ত হয় তেন্তে ই বেয়া হ'ব পাৰে।<br><br>5. <b>পছন্দসমূহ একাধিক বিভাগত ৰাখিব নালাগে</b> (এপই ইয়াৰ সমৰ্থন কৰে)। এইয়ে সমন্বয় এলগ'ৰিদমৰ বিভ্ৰান্তি সৃষ্টি কৰিব পাৰে কিয়নো ExHentai প্ৰত্যেক পছন্দৰ একেটা বিভাগতে থকাটো অনুমতি দিয়ে।<br><br>এই সংলাপ মাত্ৰ একবাৰ আহিব। আপুনি \'Settings > E-Hentai > Show favorites sync notes'\ ত গৈ পুনৰ এই মন্তব্যসমূহ পঢ়িব পাৰে।]]></string>
-    <string name="favorites_sync_reset">আপুনি নিশ্চিতনে?</string>
-    <string name="favorites_sync_conformation_message">আপুনি নিশ্চিত যে আপোনাৰ পছন্দসমূহ E-Hentaiৰ সৈতে সমন্বয় কৰিবলৈ ইচ্ছা কৰিছে?</string>
-    <string name="favorites_sync_reset_message">চিঞৰ অৱস্থা পুনৰ ছেট কৰাৰ ফলত আপোনাৰ পৰবর্তী চিঞৰ অত্যন্ত ধীৰ গতিত হ\'ব পাৰে।</string>
-    <string name="eh_batch_add">বেটছ যোগ</string>
+    <string name="not_tracked">ট্ৰেক কৰা হোৱা নাই</string>    <string name="eh_batch_add">বেটছ যোগ</string>
     <string name="eh_batch_add_button">গেছবুকসমূহ যোগ কৰক</string>
     <string name="eh_batch_add_description">উদাহৰণ:
 \n
@@ -528,9 +390,7 @@
     <string name="more_info">অধিক তথ্য</string>
     <string name="alt_title">বিকল্প শিৰোনাম</string>
     <string name="id">আইডি</string>
-    <string name="token">টোকেন</string>
-    <string name="is_exhentai_gallery">ExHentai গেছবুক</string>
-    <string name="thumbnail_url">ছোট চিত্ৰ url</string>
+    <string name="token">টোকেন</string>    <string name="thumbnail_url">ছোট চিত্ৰ url</string>
     <string name="genre">ধৰণ</string>
     <string name="page_count">পৃষ্ঠা সংখ্যা</string>
     <string name="visible">দৃশ্যমান</string>
@@ -621,9 +481,7 @@
     <string name="multi_tags_comma_separated">টেগ(সমূহ), ক\'মা ব্যৱহাৰ কৰি প্ৰৱেশ কৰক।</string>
     <string name="alt_titles">বিকল্প শিৰোনামসমূহ</string>
     <string name="fill_from_tracker">ট্ৰেকাৰৰ পৰা পূৰণ কৰক</string>
-    <string name="select_tracker">এটা ট্ৰেকাৰ নিৰ্ব্বাচন কৰক</string>
-    <string name="favorites_sync_unable_to_add_to_remote">গ্যালাৰীটো ৰিম\'ট ছাৰ্ভাৰত যোগ কৰিব পৰা নগ\'ল: \'%1$s\' (GID: %2$s)!</string>
-    <string name="entry_not_tracked">প্ৰৱেশটো অনুসৰণ কৰা হোৱা নাই।</string>
+    <string name="select_tracker">এটা ট্ৰেকাৰ নিৰ্ব্বাচন কৰক</string>    <string name="entry_not_tracked">প্ৰৱেশটো অনুসৰণ কৰা হোৱা নাই।</string>
     <string name="similar_titles">একেধৰণৰ শিৰোনামসমূহ</string>
     <string name="rec_collecting">পৰামৰ্শ সংগ্ৰহ কৰা</string>
     <string name="pref_tracker_resolve_using_source_metadata_summary">স্বয়ংক্ৰিয়ভাৱে মিল থকা শিৰোনাম নিৰ্ব্বাচন কৰে যদি উৎসই ট্ৰেকাৰসমূহলে সংযোগসমূহ প্ৰদান কৰে। বৰ্তমান MangaDex দ্বাৰা সমৰ্থিত</string>
