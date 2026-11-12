@@ -20,101 +20,12 @@
     <!-- Preferences -->
     <!-- Subsections -->
     <string name="pref_category_all_sources">All Sources</string>
-    <string name="pref_category_eh">E-Hentai</string>
     <string name="pref_category_fork">Fork Settings</string>
     <string name="pref_category_mangadex">MangaDex</string>
-    <string name="pref_ehentai_summary">E/ExHentai login, gallery sync</string>
     <string name="pref_mangadex_summary">MangaDex login, follows sync</string>
 
     <!-- About -->
     <string name="changelog_version">Version %1$s</string>
-
-    <!-- EH Settings -->
-    <string name="ehentai_prefs_account_settings">E-Hentai Website Account Settings</string>
-    <string name="enable_exhentai">Enable ExHentai</string>
-    <string name="requires_login">Requires login</string>
-    <string name="use_hentai_at_home">Use Hentai@Home Network</string>
-    <string name="use_hentai_at_home_summary">Do you wish to load images through the Hentai@Home Network, if available? Disabling this option will reduce the amount of pages you are able to view\nOptions:\n- Any client (Recommended)\n- Default port clients only (Can be slower. Enable if behind firewall/proxy that blocks outgoing non-standard ports.)</string>
-    <string name="use_hentai_at_home_option_1">Any client (Recommended)</string>
-    <string name="use_hentai_at_home_option_2">Default port clients only</string>
-    <string name="show_japanese_titles">Show Japanese titles in search results</string>
-    <string name="show_japanese_titles_option_1">Currently showing Japanese titles in search results. Clear the chapter cache after changing this (in the Advanced section)</string>
-    <string name="show_japanese_titles_option_2">Currently showing English/Romanized titles in search results. Clear the chapter cache after changing this (in the Advanced section)</string>
-    <string name="use_original_images">Use original images</string>
-    <string name="use_original_images_on">Currently using original images</string>
-    <string name="use_original_images_off">Currently using resampled images</string>
-    <string name="watched_tags">Watched Tags</string>
-    <string name="watched_tags_summary">Opens a webview to your E/ExHentai watched tags page</string>
-    <string name="watched_tags_exh">ExHentai Watched Tags</string>
-    <string name="tag_filtering_threshold">Tag Filtering Threshold</string>
-    <string name="tag_filtering_threshhold_error">Must be between -9999 and 0!</string>
-    <string name="tag_filtering_threshhold_summary">You can soft filter tags by adding them to the "My Tags" E/ExHentai page with a negative weight. If a gallery has tags that add up to weight below this value, it is filtered from view. This threshold can be set between -9999 and 0. Currently: %1$d</string>
-    <string name="tag_watching_threshhold">Tag Watching Threshold</string>
-    <string name="tag_watching_threshhold_error">Must be between 0 and 9999!</string>
-    <string name="tag_watching_threshhold_summary">Recently uploaded galleries will be included on the watched screen if it has at least one watched tag with positive weight, and the sum of weights on its watched tags add up to this value or higher. This threshold can be set between 0 and 9999. Currently: %1$d</string>
-    <string name="language_filtering">Language Filtering</string>
-    <string name="language_filtering_summary">If you wish to hide galleries in certain languages from the gallery list and searches, select them in the dialog that will popup.\nNote that matching galleries will never appear regardless of your search query.\nTldr checkmarked = exclude</string>
-    <string name="frong_page_categories">Front Page Categories</string>
-    <string name="fromt_page_categories_summary">What categories would you like to show by default on the front page and in searches? They can still be enabled by enabling their filters</string>
-    <string name="watched_list_default">Watched List Filter Default State</string>
-    <string name="watched_list_state_summary">When browsing ExHentai/E-Hentai should the watched list filter be enabled by default</string>
-    <string name="eh_image_quality_summary">The quality of the downloaded images</string>
-    <string name="eh_image_quality">Image quality</string>
-    <string name="eh_image_quality_auto">Auto</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="pref_enhanced_e_hentai_view">Enhanced E/ExHentai browse</string>
-    <string name="pref_enhanced_e_hentai_view_summary">Enable/Disable the enhanced browse menu made for E/ExHentai</string>
-    <string name="favorites_sync">E-Hentai Favorites sync</string>
-    <string name="disable_favorites_uploading">Disable favorites uploading</string>
-    <string name="disable_favorites_uploading_summary">Favorites are only downloaded from ExHentai. Any changes to favorites in the app will not be uploaded. Prevents accidental loss of favorites on ExHentai. Note that removals will still be downloaded (if you remove a favorites on ExHentai, it will be removed in the app as well).</string>
-    <string name="show_favorite_sync_notes">Show favorites sync notes</string>
-    <string name="show_favorite_sync_notes_summary">Show some information regarding the favorites sync feature</string>
-    <string name="please_login">Please log in!</string>
-    <string name="ignore_sync_errors">Ignore sync errors when possible</string>
-    <string name="ignore_sync_errors_summary">Do not abort immediately when encountering errors during the sync process. Errors will still be displayed when the sync is complete. Can cause loss of favorites in some cases. Useful when syncing large libraries.</string>
-    <string name="force_sync_state_reset">Force sync state reset</string>
-    <string name="force_sync_state_reset_summary">Performs a full resynchronization on the next sync. Removals will not be synced. All favorites in the app will be re-uploaded to ExHentai and all favorites on ExHentai will be re-downloaded into the app. Useful for repairing sync after sync has been interrupted.</string>
-    <string name="sync_state_reset">Sync state reset</string>
-    <string name="gallery_update_checker">Gallery update checker</string>
-    <string name="auto_update_restrictions">Auto update restrictions</string>
-    <string name="time_between_batches">Time between update batches</string>
-    <string name="time_between_batches_never">Never update galleries</string>
-    <string name="time_between_batches_1_hour">1 hour</string>
-    <string name="time_between_batches_2_hours">2 hours</string>
-    <string name="time_between_batches_3_hours">3 hours</string>
-    <string name="time_between_batches_6_hours">6 hours</string>
-    <string name="time_between_batches_12_hours">12 hours</string>
-    <string name="time_between_batches_24_hours">24 hours</string>
-    <string name="time_between_batches_48_hours">48 hours</string>
-    <string name="time_between_batches_summary_1">%1$s will currently never check galleries in your library for updates.</string>
-    <string name="time_between_batches_summary_2">%1$s checks/updates galleries in batches. This means it will wait %2$d hour(s), check %3$d galleries, wait %2$d hour(s), check %3$d and so on…</string>
-    <string name="show_updater_statistics">Show updater statistics</string>
-    <string name="gallery_updater_statistics_collection">Collecting statistics…</string>
-    <string name="gallery_updater_statistics">Gallery updater statistics</string>
-    <string name="gallery_updater_stats_text">The updater last ran %1$s, and checked %2$d out of the %3$d galleries that were ready for checking.</string>
-    <string name="gallery_updater_not_ran_yet">The updater has not ran yet.</string>
-    <string name="gallery_updater_stats_time">\nGalleries that were checked in the last:\n- hour: %1$d\n- 6 hours: %2$d\n- 12 hours: %3$d\n- day: %4$d\n- 2 days: %5$d\n- week: %6$d\n- month: %7$d\n- year: %8$d</string>
-
-    <!-- EH Settings Upload Dialogs -->
-    <string name="settings_profile_note">Settings profile note</string>
-    <string name="settings_profile_note_message">The app will now add a new settings profile on E-Hentai and ExHentai to optimize app performance. Please ensure that you have less than three profiles on both sites.\n\nIf you have no idea what settings profiles are, then it probably doesn\'t matter, just hit \'OK\'.</string>
-    <string name="eh_settings_successfully_uploaded">Settings successfully uploaded!</string>
-    <string name="eh_settings_configuration_failed">Configuration failed!</string>
-    <string name="eh_settings_configuration_failed_message">An error occurred during the configuration process: %1$s</string>
-    <string name="eh_settings_uploading_to_server">Uploading settings to server</string>
-    <string name="eh_settings_uploading_to_server_message">Please wait, this may take some time…</string>
-    <string name="eh_settings_out_of_slots_error">You are out of profile slots on %1$s, please delete a profile!</string>
-
-    <!-- EH Settings Login Activity -->
-    <string name="recheck_login_status">Recheck login status</string>
-    <string name="alternative_login_page">Alternative login page</string>
-    <string name="skip_page_restyling">Skip page restyling</string>
-    <string name="custom_igneous_cookie">Custom igneous cookie</string>
-    <string name="custom_igneous_cookie_message">Some users cannot access ExHentai the normal way, and have to pass in a specific igneous cookie value, this option is for those users.</string>
 
     <!-- Advanced Settings -->
     <string name="developer_tools">Developer tools</string>
@@ -509,50 +420,6 @@
     <string name="not_tracked">Not tracked</string>
 
     <!-- Favorites Sync -->
-    <string name="sync_favorites">Sync EH favorites</string>
-    <string name="favorites_sync_error">Favorites sync error</string>
-    <string name="show_gallery">Show Gallery</string>
-    <string name="favorites_sync_bad_library_state">%1$s Sync will not start until the gallery is in only one category.</string>
-    <string name="favorites_syncing">Favorites syncing</string>
-    <string name="favorites_sync_error_string">An error occurred during the sync process: %1$s</string>
-    <string name="favorites_sync_done_errors">Favorites sync complete with errors</string>
-    <string name="favorites_sync_done_errors_message">Errors occurred during the sync process that were ignored:\n%1$s</string>
-    <string name="favorites_sync_verifying_library">Verifying local library</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">Gallery %1$d is in multiple categories!</string>
-    <string name="favorites_sync_downloading">Downloading favorites from remote server</string>
-    <string name="favorites_sync_failed_to_featch">Failed to fetch favorites from remote server!</string>
-    <string name="favorites_sync_could_not_fetch">Could not fetch favorites!</string>
-    <string name="favorites_sync_calculating_remote_changes">Calculating remote changes</string>
-    <string name="favorites_sync_calculating_local_changes">Calculating local changes</string>
-    <string name="favorites_sync_syncing_category_names">Updating category names</string>
-    <string name="favorites_sync_cleaning_up">Cleaning up</string>
-    <string name="favorites_sync_complete">Sync complete!</string>
-    <string name="favorites_sync_ignoring_exception">Ignoring exception!</string>
-    <string name="favorites_sync_sync_error">Sync error!</string>
-    <string name="favorites_sync_unknown_error">Unknown error: %1$s</string>
-    <string name="favorites_sync_network_error">Sync network error!</string>
-    <string name="favorites_sync_removing_galleries">Removing %1$d galleries from remote server</string>
-    <string name="favorites_sync_unable_to_delete">Unable to delete galleries from the remote servers!</string>
-    <string name="favorites_sync_adding_to_remote">Adding gallery %1$d of %2$d to remote server</string>
-    <string name="favorites_sync_unable_to_add_to_remote">Unable to add gallery to remote server: '%1$s' (GID: %2$s)!</string>
-    <string name="favorites_sync_remove_from_local">Removing gallery %1$d of %2$d from local library</string>
-    <string name="favorites_sync_add_to_local">Adding gallery %1$d of %2$d to local library</string>
-    <string name="favorites_sync_remote_not_exist">Remote gallery does not exist, skipping: %1$s!</string>
-    <string name="favorites_sync_failed_to_add_to_local">Failed to add gallery to local database: </string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">\'%1$s\' (%2$s) is not a valid gallery!</string>
-    <string name="favorites_sync_waiting_for_start">Waiting for sync to start</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">The gallery: %1$s is in more than one category (%2$s)!</string>
-    <string name="favorites_sync_initializing">Initializing sync</string>
-    <string name="favorites_sync_processing_throttle">%1$s\n\nSync is currently throttling (to avoid being banned from ExHentai) and may take a long time to complete.</string>
-    <string name="favorites_sync_notes">IMPORTANT FAVORITES SYNC NOTES</string>
-    <string name="favorites_sync_notes_message">
-        <![CDATA[1. Changes to category names in the app are <b>NOT</b> synced! Please <i>change the category names on ExHentai instead</i>. The category names will be copied from the ExHentai servers every sync.<br><br>2. The favorite categories on ExHentai correspond to the <b>first 10 categories in the app</b> (excluding the \'Default\' category). <i>Galleries in other categories will <b>NOT</b> be synced!</i><br><br>3. <font color=\'red\'><b>ENSURE YOU HAVE A STABLE INTERNET CONNECTION WHEN SYNC IS IN PROGRESS!</b></font> If the internet disconnects while the app is syncing, your favorites may be left in a <i>partially-synced state</i>.<br><br>4. Keep the app open while favorites are syncing. Android will close apps that are in the background sometimes and that could be bad if it happens while the app is syncing.<br><br>5. <b>Do NOT put favorites in multiple categories</b> (the app supports this). This can confuse the sync algorithm as ExHentai only allows each favorite to be in one category.<br><br>This dialog will only popup once. You can read these notes again by going to \'Settings > E-Hentai > Show favorites sync notes\'.]]>
-    </string>
-    <string name="favorites_sync_reset">Are you sure?</string>
-    <string name="favorites_sync_reset_message">Resetting the sync state can cause your next sync to be extremely slow.</string>
-    <string name="favorites_sync_conformation_message">Are you sure you wish to sync your favorites with E-Hentai?</string>
-
     <!-- Gallery Adder -->
     <!-- Batch Add -->
     <string name="eh_batch_add">Batch Add</string>
@@ -623,9 +490,7 @@
     <string name="more_info">More info</string>
     <string name="alt_title">Alt Title</string>
     <string name="id">Id</string>
-    <string name="token">Token</string>
-    <string name="is_exhentai_gallery">is Exhentai gallery</string>
-    <string name="thumbnail_url">Thumbnail url</string>
+    <string name="token">Token</string>    <string name="thumbnail_url">Thumbnail url</string>
     <string name="genre">Genre</string>
     <string name="date_posted">Date posted</string>
     <string name="page_count">Page count</string>
