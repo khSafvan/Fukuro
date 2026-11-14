@@ -6,104 +6,15 @@
     <string name="action_edit_info">Editar información</string>
     <string name="entry_type_manhwa">Manhwa</string>
     <string name="entry_type_manhua">Manhua</string>
-    <string name="entry_type_comic">Historieta o cómic</string>
-    <string name="pref_category_eh">E-Hentai</string>
-    <string name="pref_category_mangadex">MangaDex</string>
-    <string name="pref_ehentai_summary">Inicio de sesión en E/ExHentai, sincronización de galería</string>
+    <string name="entry_type_comic">Historieta o cómic</string>    <string name="pref_category_mangadex">MangaDex</string>
     <string name="pref_mangadex_summary">Inicio de sesión en MangaDex, seguir sincronización</string>
-    <string name="changelog_version">Versión %1$s</string>
-    <string name="ehentai_prefs_account_settings">Configuración de la cuenta del sitio web E-Hentai</string>
-    <string name="enable_exhentai">Habilitar ExHentai</string>
-    <string name="requires_login">Requiere iniciar sesión</string>
-    <string name="use_hentai_at_home_option_1">Cualquier cliente (Recomendado)</string>
-    <string name="use_hentai_at_home_option_2">Solo clientes de puerto predeterminado</string>
-    <string name="show_japanese_titles">Mostrar títulos japoneses en los resultados de búsqueda</string>
-    <string name="tag_filtering_threshhold_error">¡Debe estar entre -9999 y 0!</string>
-    <string name="tag_watching_threshhold_error">Escribe un número entre 0 y 9999</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="pref_enhanced_e_hentai_view">Exploración E/ExHentai mejorada</string>
-    <string name="action_skip_entry">No migrar</string>
+    <string name="changelog_version">Versión %1$s</string>    <string name="action_skip_entry">No migrar</string>
     <string name="action_copy_now">Copiar ahora</string>
     <string name="action_start_reading">Empezar a leer</string>
     <string name="entry_type_webtoon">Webtoon</string>
     <string name="entry_type_manga">Manga</string>
     <string name="pref_category_all_sources">Todas las fuentes</string>
-    <string name="pref_category_fork">Ajustes de esta versión de la aplicación</string>
-    <string name="use_hentai_at_home">Use la red Hentai@Home</string>
-    <string name="use_hentai_at_home_summary">Desea cargar imágenes a través de la red de Hentai@Home, si está disponible? Deshabilitar esta opción reducirá la cantidad de páginas que puede ver
-\nOpciones:
-\n- Cualquier cliente (Recomendado)
-\n- Solo clientes de puerto predeterminado (Puede ser más lento. Habilítelo si está detrás de un firewall/proxy que bloquea puertos salientes no estándar.)</string>
-    <string name="show_japanese_titles_option_1">Actualmente se muestran títulos japoneses en los resultados de búsqueda. Borre el caché del capítulo después de cambiar esto (en la sección Avanzado)</string>
-    <string name="use_original_images_off">Actualmente usando imágenes remuestreadas</string>
-    <string name="use_original_images">Utiliza imágenes originales</string>
-    <string name="use_original_images_on">Actualmente usando imágenes originales</string>
-    <string name="watched_tags">Etiquetas vistas</string>
-    <string name="language_filtering">Filtrar idiomas</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="frong_page_categories">Categorías de la página principal</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_summary">La calidad de las imágenes descargadas</string>
-    <string name="eh_image_quality">Calidad de imagen</string>
-    <string name="eh_image_quality_auto">Automática</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="disable_favorites_uploading">Desactivar la subida de favoritos</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="show_japanese_titles_option_2">Actualmente se muestran los títulos en inglés/romanizado en los resultados de búsqueda. Borra la caché de capítulos después de cambiar esto (en la sección Avanzado)</string>
-    <string name="watched_tags_summary">Abre una vista web a tu página de etiquetas vistas de E/ExHentai</string>
-    <string name="fromt_page_categories_summary">¿Qué categorías te gustaría mostrar por defecto en la página principal y en las búsquedas? El resto se puede seguir viendo activando filtros</string>
-    <string name="language_filtering_summary">Si deseas ocultar galerías en ciertos idiomas de la lista de galerías y búsquedas, márcalas a continuación. \nTen en cuenta que las galerías que marcadas nunca aparecerán, aunque las busques. \nEn pocas palabras: si está marcado = se excluye</string>
-    <string name="watched_tags_exh">Etiquetas Observadas en ExHentai</string>
-    <string name="tag_filtering_threshold">Umbral de Filtrado de Etiquetas</string>
-    <string name="tag_watching_threshhold">Umbral de monitoreo de etiquetas</string>
-    <string name="tag_watching_threshhold_summary">Las galerías recientemente subidas se incluirán en la pantalla de observación si tienen al menos una etiqueta observada con peso positivo, y la suma de los pesos de sus etiquetas observadas alcanza este valor o es mayor. Este umbral se puede establecer entre 0 y 9999. Actualmente: %1$d</string>
-    <string name="watched_list_default">Estado predeterminado del filtro de la lista de favoritos</string>
-    <string name="watched_list_state_summary">Al navegar en ExHentai/E-Hentai, ¿debería estar habilitado el filtro de la lista de seguimiento de forma predeterminada?</string>
-    <string name="pref_enhanced_e_hentai_view_summary">Habilitar/Deshabilitar el menú de navegación mejorado hecho para E/ExHentai</string>
-    <string name="favorites_sync">Sincronización de Favoritos de E-Hentai</string>
-    <string name="tag_filtering_threshhold_summary">Puedes filtrar suavemente las etiquetas añadiéndolas a la página Mis Etiquetas de E/ExHentai con un peso negativo. Si una galería tiene etiquetas que suman un peso inferior a este valor, se filtra de la vista. Este umbral se puede establecer entre -9999 y 0. Actualmente: %1$d</string>
-    <string name="disable_favorites_uploading_summary">Los favoritos solo se descargan desde ExHentai. Cualquier cambio en los favoritos en la aplicación no se cargará. Previene la pérdida accidental de favoritos en ExHentai. Ten en cuenta que las eliminaciones aún se descargarán (si eliminas un favorito en ExHentai, también se eliminará en la aplicación).</string>
-    <string name="show_favorite_sync_notes">Mostrar notas sincronizadas de favoritos</string>
-    <string name="show_favorite_sync_notes_summary">Mostrar información sobre la función de sincronización de favoritos</string>
-    <string name="please_login">¡Tienes que iniciar sesión!</string>
-    <string name="ignore_sync_errors">Ignorar errores de sincronización cuando sea posible</string>
-    <string name="force_sync_state_reset">Restablece el estado de sincronización</string>
-    <string name="sync_state_reset">Restablecer estado de sincronización</string>
-    <string name="ignore_sync_errors_summary">No canceles el proceso de sincronización inmediatamente si encuentras errores. Los errores se seguirán mostrando cuando se complete la sincronización. En algunos casos, puede provocar la pérdida de favoritos. Resulta útil cuando se sincronizan bibliotecas grandes.</string>
-    <string name="force_sync_state_reset_summary">Realiza una resincronización completa en la próxima sincronización. Las eliminaciones no se sincronizarán. Todos los favoritos de la aplicación se volverán a cargar en ExHentai y todos los favoritos de ExHentai se volverán a descargar en la aplicación. Útil para reparar la sincronización después de que se haya interrumpido.</string>
-    <string name="gallery_update_checker">Comprobar actualizaciones de la galería</string>
-    <string name="auto_update_restrictions">Restringir actualizaciones automáticas</string>
-    <string name="time_between_batches">Intervalo de tiempo entre actualizaciones</string>
-    <string name="time_between_batches_never">Nunca actualizar las galerías</string>
-    <string name="time_between_batches_1_hour">1 hora</string>
-    <string name="time_between_batches_2_hours">2 horas</string>
-    <string name="time_between_batches_3_hours">3 horas</string>
-    <string name="time_between_batches_6_hours">6 horas</string>
-    <string name="time_between_batches_12_hours">12 horas</string>
-    <string name="time_between_batches_24_hours">24 horas</string>
-    <string name="time_between_batches_48_hours">48 horas</string>
-    <string name="time_between_batches_summary_1">%1$s no comprobará nunca las galerías de su biblioteca en busca de actualizaciones.</string>
-    <string name="show_updater_statistics">Mostrar estadísticas del actualizador</string>
-    <string name="gallery_updater_statistics_collection">Recopilando estadísticas…</string>
-    <string name="gallery_updater_statistics">Estadísticas del actualizador de galerías</string>
-    <string name="gallery_updater_stats_text">El actualizador ejecutó %1$s por última vez, y comprobó %2$d de las %3$d galerías que estaban listas para ser comprobadas.</string>
-    <string name="gallery_updater_not_ran_yet">El actualizador aún no se ha ejecutado.</string>
-    <string name="settings_profile_note">Nota de perfil de configuración</string>
-    <string name="eh_settings_successfully_uploaded">¡Los ajustes se han subido!</string>
-    <string name="eh_settings_configuration_failed">¡Hubo un error en la configuración!</string>
-    <string name="eh_settings_configuration_failed_message">Se ha producido un error durante el proceso de configuración: %1$s</string>
-    <string name="eh_settings_uploading_to_server">Subiendo ajustes al servidor</string>
-    <string name="time_between_batches_summary_2">%1$s comprueba/actualiza las galerías por lotes. Esto significa que esperará %2$d hora(s), comprobará %3$d galerías, esperará %2$d hora(s), comprobará %3$d y así sucesivamente…</string>
-    <string name="gallery_updater_stats_time">\nGalerías que se comprobaron hace:\n- una hora: %1$d\n- 6 horas: %2$d\n- 12 horas: %3$d\n- un día: %4$d\n- 2 días: %5$d\n- una semana: %6$d\n- un mes: %7$d\n- un año: %8$d</string>
-    <string name="settings_profile_note_message">La aplicación añadirá ahora un nuevo perfil de configuración en E-Hentai y ExHentai para optimizar el rendimiento de la aplicación. Asegúrate de tener menos de tres perfiles en ambos sitios. \n \nSi no tienes ni idea de lo que son los perfiles de configuración no te preocupes por esto y pulsa «Aceptar».</string>
-    <string name="eh_settings_uploading_to_server_message">Espera un momento, puede tardar un poco…</string>
-    <string name="eh_settings_out_of_slots_error">¡No tienes espacio en tu perfil %1$s, primero elimina un perfil ya existente!</string>
-    <string name="recheck_login_status">Recomprobar estado de inicio de sesión</string>
-    <string name="alternative_login_page">Página de inicio de sesión alternativa</string>
-    <string name="skip_page_restyling">Saltar el cambio de estilo de la página</string>
-    <string name="custom_igneous_cookie">Cookie «igneus» personalizada</string>
-    <string name="custom_igneous_cookie_message">Algunos usuarios no pueden acceder a ExHentai de la manera normal y deben ingresar un valor específico de cookie ígneo. Esta opción es para esos usuarios.</string>
-    <string name="developer_tools">Herramientas de desarrollador</string>
+    <string name="pref_category_fork">Ajustes de esta versión de la aplicación</string>    <string name="developer_tools">Herramientas de desarrollador</string>
     <string name="toggle_hentai_features">Activar funciones integradas de hentai</string>
     <string name="toggle_hentai_features_summary">Esta es una función experimental que desactivará todas las funciones de hentai si se desactiva</string>
     <string name="toggle_delegated_sources">Activar fuentes delegadas</string>
@@ -353,16 +264,7 @@
     <string name="stop_migrating">¿Dejar de migrar?</string>
     <string name="skipping_">(saltando %1$d)</string>
     <string name="no_valid_entry">Ninguna entrada válida seleccionada</string>
-    <string name="ungrouped">Desagrupado</string>
-    <string name="favorites_sync_error">Error al sincronizar favoritos</string>
-    <string name="show_gallery">Mostrar galería</string>
-    <string name="favorites_sync_done_errors_message">Errores ocurridos durante el proceso de sincronización que fueron ignorados:\n%1$s</string>
-    <string name="favorites_sync_calculating_remote_changes">Calculando cambios remotos</string>
-    <string name="favorites_sync_calculating_local_changes">Calculando cambios locales</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">¡La galería: %1$s está en más de una categoría (%2$s)!</string>
-    <string name="favorites_sync_processing_throttle">%1$s\n\nLa sincronización está actualmente limitada (para evitar ser baneada de ExHentai) y puede llevar bastante tiempo completarse.</string>
-    <string name="favorites_sync_initializing">Iniciando sincronización</string>
-    <string name="data_saver_exclude">Excluir del ahorro de datos</string>
+    <string name="ungrouped">Desagrupado</string>    <string name="data_saver_exclude">Excluir del ahorro de datos</string>
     <string name="data_saver_stop_exclude">Dejar de excluir del ahorro de datos</string>
     <string name="automatic_search_error">¡Error realizando la búsqueda automática!</string>
     <string name="save_search">¿Guardar consulta de búsqueda actual?</string>
@@ -387,49 +289,15 @@
     <string name="migrating_to">migrar a</string>
     <string name="match_pinned_sources">Coincidir fuentes fijadas</string>
     <string name="no_alternatives_found">Ninguna alternativa encontrada</string>
-    <string name="action_stop">Parar</string>
-    <string name="favorites_syncing">Sincronización de favoritos</string>
-    <string name="favorites_sync_done_errors">Sincronización de favoritos completa sin errores</string>
-    <string name="favorites_sync_verifying_library">Verificando la biblioteca local</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">¡La galería %1$d está en múltiples categorías!</string>
-    <string name="favorites_sync_failed_to_featch">¡Error al obtener los favoritos del servidor remoto!</string>
-    <string name="favorites_sync_cleaning_up">Limpiando</string>
-    <string name="favorites_sync_ignoring_exception">¡Ignorando excepción!</string>
-    <string name="favorites_sync_network_error">¡Error de sincronización de red!</string>
-    <string name="favorites_sync_remote_not_exist">¡La galería remota no existe, saltando: %1$s!</string>
-    <string name="favorites_sync_failed_to_add_to_local">Error al añadir la galería a la base de datos local:</string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">¡\'%1$s\' (%2$s) no es una galería válida!</string>
-    <string name="favorites_sync_waiting_for_start">Esperando a que la sincronización se inicie</string>
-    <string name="searching_source">Buscando fuente…</string>
+    <string name="action_stop">Parar</string>    <string name="searching_source">Buscando fuente…</string>
     <string name="could_not_find_entry">¡No se pudo encontrar la entrada en la fuente!</string>
     <string name="saved_searches">Búsquedas guardadas</string>
     <string name="save_search_invalid_name">Nombre de búsqueda guardado inválido</string>
     <string name="error_tag_exists">¡Esta etiqueta existe!</string>
     <string name="hide_not_found_entries">Ocultar entradas no encontradas</string>
     <string name="ext_redundant">Redundante</string>
-    <string name="use_first_source">Usar primera fuente con alternativa</string>
-    <string name="favorites_sync_bad_library_state">%1$s La sincronización no empezará hasta que la galería esté en una única categoría.</string>
-    <string name="favorites_sync_error_string">Un error ocurrió durante el proceso de sincronización: %1$s</string>
-    <string name="favorites_sync_downloading">Descargando favoritos desde el servidor remoto</string>
-    <string name="favorites_sync_syncing_category_names">Actualizando nombres de categorías</string>
-    <string name="favorites_sync_sync_error">¡Error de sincronización!</string>
-    <string name="favorites_sync_could_not_fetch">¡No se pudieron obtener los favoritos!</string>
-    <string name="favorites_sync_adding_to_remote">Añadiendo galería %1$d de %2$d al servidor remoto</string>
-    <string name="favorites_sync_complete">¡Sincronización completa!</string>
-    <string name="favorites_sync_unknown_error">Error desconocido: %1$s</string>
-    <string name="favorites_sync_remove_from_local">Eliminando galería %1$d de %2$d de la biblioteca local</string>
-    <string name="favorites_sync_add_to_local">Añadiendo galería %1$d de %2$d a la biblioteca local</string>
-    <string name="favorites_sync_removing_galleries">Eliminando %1$d galerías del servidor remoto</string>
-    <string name="favorites_sync_unable_to_delete">¡No se pudo eliminar las galerías del servidor remoto!</string>
-    <string name="tracking_status">Estado de seguimiento</string>
-    <string name="not_tracked">Sin seguimiento</string>
-    <string name="sync_favorites">Sincronizar favoritos de EH</string>
-    <string name="favorites_sync_reset">¿Estás seguro?</string>
-    <string name="favorites_sync_reset_message">Restablecer el estado de sincronización puede hacer que la próxima sincronización sea extremadamente lenta.</string>
-    <string name="information_empty_tags">No tienes etiquetas. Pulsa el botón «+» para añadir uno y ordenar tu biblioteca por etiquetas</string>
-    <string name="favorites_sync_notes">NOTAS IMPORTANTES DE SINCRONIZACIÓN DE FAVORITOS</string>
-    <string name="eh_batch_add_title">Introduce las galerías para añadir (separadas por una nueva línea):</string>
+    <string name="use_first_source">Usar primera fuente con alternativa</string>    <string name="tracking_status">Estado de seguimiento</string>
+    <string name="not_tracked">Sin seguimiento</string>    <string name="information_empty_tags">No tienes etiquetas. Pulsa el botón «+» para añadir uno y ordenar tu biblioteca por etiquetas</string>    <string name="eh_batch_add_title">Introduce las galerías para añadir (separadas por una nueva línea):</string>
     <string name="eh_batch_add">Añadir por lotes</string>
     <string name="eh_batch_add_button">Añadir galerías</string>
     <string name="eh_batch_add_finish">Finalizada</string>
@@ -445,9 +313,7 @@
     <string name="batch_add_not_exist_log_message">La galería no existe: %1$s</string>
     <string name="batch_add_no_valid_galleries_message">¡Especifica al menos una galería para añadir!</string>
     <string name="gallery_adder_importing_gallery">Importando la galería (url: %1$s, fav: %2$s, forceSource: %3$s)…</string>
-    <string name="gallery_adder_source_uri_must_match">¡Hubo un error al verificar coincidencias de URI de origen!</string>
-    <string name="favorites_sync_conformation_message">¿Estás seguro de que deseas sincronizar tus favoritos con E-Hentai?</string>
-    <string name="eh_batch_add_description">Ejemplo:\n\nhttp://e-hentai.org/g/12345/1a2b3c4e\nhttp://g.e-hentai.org/g/67890/6f7g8h9i\nhttp://exhentai.org/g/13579/1a3b5c7e\nhttps://exhentai.org/g/24680/2f4g6h8i\n\nTambién admite datos exportados de E-H\n</string>
+    <string name="gallery_adder_source_uri_must_match">¡Hubo un error al verificar coincidencias de URI de origen!</string>    <string name="eh_batch_add_description">Ejemplo:\n\nhttp://e-hentai.org/g/12345/1a2b3c4e\nhttp://g.e-hentai.org/g/67890/6f7g8h9i\nhttp://exhentai.org/g/13579/1a3b5c7e\nhttps://exhentai.org/g/24680/2f4g6h8i\n\nTambién admite datos exportados de E-H\n</string>
     <string name="gallery_adder_uri_map_to_gallery_error">¡Error en el mapa URI de origen al asignarlo a la galería!</string>
     <string name="rating9">Increíble</string>
     <string name="rating5">Regular</string>
@@ -544,13 +410,9 @@
     <string name="feed_tab_empty">No tienes ninguna fuente en novedades, añade alguna desde la parte superior derecha</string>
     <string name="skip_pre_migration">Saltar pre-migración</string>
     <string name="search_parameter">Buscar parámetro (p. ej. idioma:inglés)</string>
-    <string name="lewd">Lascivo</string>
-    <string name="favorites_sync_notes_message"><![CDATA[1. Los cambios en los nombres de las categorías de la aplicación <b> NO </b> se sincronizan. Por favor, <i> cambia los nombres de las categorías en ExHentai en su lugar </i> . Los nombres de las categorías se copiarán de los servidores de ExHentai en cada sincronización. <br> <br> 2. Las categorías favoritas de ExHentai corresponden a las <b> primeras 10 categorías de la aplicación </b> (excluyendo la categoría \'Predeterminada\'). <i> ¡ Las galerías de otras categorías <b> NO </b> se sincronizarán! </i> <br> <br> 3. <font color=\'red\'> <b> ¡ASEGÚRATE DE TENER UNA CONEXIÓN A INTERNET ESTABLE CUANDO LA SINCRONIZACIÓN ESTÉ EN PROGRESO! </b> </font> Si Internet se desconecta mientras la aplicación se está sincronizando, tus favoritos pueden quedar en un <i> estado parcialmente sincronizado </i> . <br> <br> 4. Mantén la aplicación abierta mientras se sincronizan los favoritos. Android cerrará algunas veces las aplicaciones que están en segundo plano y eso podría ser malo si sucede mientras la aplicación se está sincronizando. <br> <br> 5. <b> NO coloques favoritos en múltiples categorías </b> (la aplicación lo admite). Esto puede confundir al algoritmo de sincronización, ya que ExHentai solo permite que cada favorito esté en una categoría. <br> <br> Este cuadro de diálogo solo aparecerá una vez. Puedes leer estas notas nuevamente yendo a \'Configuración > E-Hentai > Mostrar notas de sincronización de favoritos\'.]]></string>
-    <string name="game_cg">Juego CG</string>
+    <string name="lewd">Lascivo</string>    <string name="game_cg">Juego CG</string>
     <string name="western">Oeste</string>
-    <string name="non_h">No-H</string>
-    <string name="is_exhentai_gallery">Galería Exhentai</string>
-    <string name="date_posted">Fecha de publicación</string>
+    <string name="non_h">No-H</string>    <string name="date_posted">Fecha de publicación</string>
     <string name="last_update_check">Comprobación de la última actualización</string>
     <string name="aged">Envejecido</string>
     <string name="media_id">Identificación de medios</string>
@@ -598,9 +460,7 @@
     <string name="relation_monochrome">Monocromo</string>
     <string name="entry_not_tracked">El título no tiene seguimiento.</string>
     <string name="select_tracker">Elige un servicio de seguimiento</string>
-    <string name="fill_from_tracker">Rellenar desde seguim.</string>
-    <string name="favorites_sync_unable_to_add_to_remote">No se puede añadir la galería al servidor remoto: \'%1$s\' (GID: %2$s)!</string>
-    <string name="rec_error_title">La búsqueda no se ha podido completar</string>
+    <string name="fill_from_tracker">Rellenar desde seguim.</string>    <string name="rec_error_title">La búsqueda no se ha podido completar</string>
     <string name="rec_common_recommendations">Recomendaciones en común</string>
     <string name="rec_group_tracker">Recomendaciones del serv. de seguimiento</string>
     <string name="rec_error_string">Hubo un error al buscar: %1$s</string>
