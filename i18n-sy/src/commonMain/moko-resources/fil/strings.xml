@@ -6,54 +6,8 @@
     <string name="action_edit_info">E-edit ang impo</string>
     <string name="pref_category_all_sources">Lahat ng mga Source</string>
     <string name="pref_category_fork">Mga Setting ng Fork</string>
-    <string name="pref_ehentai_summary">Mag-login sa E/ExHentai, pag-sync ng gallery</string>
     <string name="pref_mangadex_summary">Pag-login sa Mangadex, sundin ang pag-sync</string>
-    <string name="changelog_version">Bersyon %1$s</string>
-    <string name="enable_exhentai">Paganahin ang ExHentai</string>
-    <string name="requires_login">Kinakailangan ng login</string>
-    <string name="use_hentai_at_home">Gamitin ang Hentai@Home Network</string>
-    <string name="use_hentai_at_home_option_1">Anumang Client (Inirerekomenda)</string>
-    <string name="use_hentai_at_home_option_2">Default na port ng client lamang</string>
-    <string name="show_japanese_titles">Ipakita ang mga pamagat na Japanese sa resulta ng paghahanap</string>
-    <string name="show_japanese_titles_option_1">Kasalukuyang nagpapakita ng mga Japanese na pamagat sa mga resulta ng paghahanap. I-clear ang cache ng kabanata pagkatapos baguhin ito (sa Karagdagan na seksyion)</string>
-    <string name="use_original_images">Gamitin ang orihinal na imahe</string>
-    <string name="use_original_images_on">Kasalukuyang gumagamit ng orihinal na imahe</string>
-    <string name="use_original_images_off">Kasalukuyang gumagamit ng na-resample na imahe</string>
-    <string name="watched_tags_summary">Nagbubukas ng webview sa iyong page ng watched tags ng E/ExHentai</string>
-    <string name="watched_tags_exh">Mga Watched Tag ng ExHentai</string>
-    <string name="tag_filtering_threshold">Pag-filter ng threshold sa Tag</string>
-    <string name="tag_filtering_threshhold_error">Dapat nasa pagitan ng -9999 at 0!</string>
-    <string name="tag_watching_threshhold_error">Dapat nasa pagitan ng 0 at 9999!</string>
-    <string name="tag_watching_threshhold_summary">Ang mga kamakailang in-upload na gallery ay isasama sa watched screen kung mayroon itong hindi bababa sa isang watched tag na may positibong weight, at ang kabuuang weight ng mga watched tags nito ay nagkakabigay ng halagang ito o mas mataas. Ang threshold na ito ay maaaring itakda sa pagitan ng 0 at 9999. Kasalukuyan: %1$d</string>
-    <string name="watched_list_state_summary">Kapag nagba-browse sa ExHentai/E-Hentai, dapat paganahin bilang default na filter para sa watched list</string>
-    <string name="eh_image_quality_summary">Kalidad ng mga na-download na imahe</string>
-    <string name="eh_image_quality">Kalidad ng imahe</string>
-    <string name="eh_image_quality_auto">Awto</string>
-    <string name="pref_enhanced_e_hentai_view">Pinahusay na pagba-browse sa E/ExHentai</string>
-    <string name="pref_enhanced_e_hentai_view_summary">Paganahin/Patayin ang pinahusay na browse menu para sa E/ExHentai</string>
-    <string name="favorites_sync">Pag-sync ng mga Paborito ng E-Hentai</string>
-    <string name="ignore_sync_errors_summary">Huwag agad mag-abort kapag may mga error sa panahon ng proseso ng sync. Ang mga error ay magpapakita pa rin pagkatapos ng pagkumpleto ng sync. Maaring magdulot ng pagkawala ng mga paborito sa ilang kaso. Kapaki-pakinabang ito kapag nag-sync ng malalaking aklatan.</string>
-    <string name="force_sync_state_reset">Pilitin ang pag-reset ng estado ng pag-sync</string>
-    <string name="force_sync_state_reset_summary">Isinasagawa ang buong pag-resynchonize sa susunod na sync. Hindi isasama ang mga pagtanggal. Lahat ng mga paborito sa app ay muling iu-upload sa ExHentai at lahat ng mga paborito sa ExHentai ay muling iu-download sa app. Kapaki-pakinabang ito para sa pagkumpuni ng sync matapos itong maantala.</string>
-    <string name="time_between_batches">Oras sa pagitan ng mga batch ng pag-update</string>
-    <string name="time_between_batches_never">Huwag kailanman i-update ang mga gallery</string>
-    <string name="time_between_batches_1_hour">1 oras</string>
-    <string name="time_between_batches_2_hours">2 oras</string>
-    <string name="time_between_batches_3_hours">3 oras</string>
-    <string name="time_between_batches_6_hours">6 (na) oras</string>
-    <string name="time_between_batches_12_hours">12 (na) oras</string>
-    <string name="time_between_batches_24_hours">24 (na) oras</string>
-    <string name="show_updater_statistics">Ipakita ang mga istatistika ng updater</string>
-    <string name="gallery_updater_statistics_collection">Nangongolekta ng mga istatistika…</string>
-    <string name="gallery_updater_statistics">Mga istatistika ng updater ng gallery</string>
-    <string name="gallery_updater_stats_text">Huling pinatakbo ng updater mula %1$s, at na-check ang %2$d sa %3$d na mga gallery na handa nang i-check.</string>
-    <string name="gallery_updater_not_ran_yet">Hindi pa tumatakbo ang updater.</string>
-    <string name="eh_settings_successfully_uploaded">Matagumpay na na-upload ang mga setting!</string>
-    <string name="eh_settings_configuration_failed">Nabigo ang configuration!</string>
-    <string name="skip_page_restyling">Laktawan ang pag-restyle ng pahina</string>
-    <string name="custom_igneous_cookie">Custom na igneous cookie</string>
-    <string name="custom_igneous_cookie_message">May ilang mga user na hindi makakapasok sa ExHentai sa normal na paraan, at kailangan nilang magbigay ng isang partikular na igneous cookie value, ang opsiyong ito ay para sa mga user na iyon.</string>
-    <string name="developer_tools">Mga tool ng Developer</string>
+    <string name="changelog_version">Bersyon %1$s</string>    <string name="developer_tools">Mga tool ng Developer</string>
     <string name="toggle_hentai_features">Paganahin ang pinagsamang mga feature ng hentai</string>
     <string name="toggle_hentai_features_summary">Ito ay isang eksperimental na tampok na magpapatay ng lahat ng mga hentai na feature kapag ito ay hindi pinagana</string>
     <string name="toggle_delegated_sources">Paganahin ang itinalagang mga source</string>
@@ -70,44 +24,7 @@
     <string name="data_saver_ignore_jpeg">Di-pansinin ang Jpeg na Imahe</string>
     <string name="data_saver_ignore_gif">Di-pansinin ang Animation na Gif</string>
     <string name="data_saver_image_quality">Kalidad ng Imahe</string>
-    <string name="put_merge_in_overflow_summary">Ilagay ang magsama na button sa overflow na menu sa halip na sa entry page</string>
-    <string name="ehentai_prefs_account_settings">Setting ng Account sa E-Hentai na Website</string>
-    <string name="use_hentai_at_home_summary">Gusto mo bang mag-load ng mga imahe sa pamamagitan ng Hentai@Home Network, kung magagamit? Ang pag-disable ng opsiyong ito ay magpapabawas sa dami ng mga pahina na maaari mong tingnan. Maaari kang pumili sa mga sumusunod na opsyon:
-\nMga Opsiyon:
-\n- Anumang Client (Inirerekomenda)
-\n- Default na port ng client lamang (Maaaring mas mabagal. Paganahin lamang ito kung nasa likod ng firewall/proxy na nagba-block ng palabas sa non-standard na port.)</string>
-    <string name="show_japanese_titles_option_2">Kasalukuyang nagpapakita ng mga English/Romanized na pamagat sa mga resulta ng paghahanap. I-clear ang cache ng kabanata pagkatapos baguhin ito (sa Karagdagan na seksyion)</string>
-    <string name="tag_filtering_threshhold_summary">Maaari kang gumamit ng soft filter ng mga tag sa pamamagitan ng pagdaragdag ng mga ito sa My Tags ng E/ExHentai page na may negatibong weight. Kung ang isang gallery ay may mga tag na nagdaragdag ng hanggang sa weight sa ilalim ng halagang ito, ito ay hindi makikita. Ang threshold na ito sa pagitan ng -9999 at 0. Kasalukuyan: %1$d</string>
-    <string name="language_filtering">Pag-filter ng Wika</string>
-    <string name="fromt_page_categories_summary">Anong mga kategorya ang nais mong ipakita sa default sa front page at sa mga paghahanap? Maaari pa rin silang paganahin gamit ng kanilang filter</string>
-    <string name="language_filtering_summary">Kung nais mong itago ang mga gallery sa ilang wika mula sa listahan ng gallery at mga paghahanap, piliin sila sa dialog box na lalabas.
-\nTandaan na ang mga kalahok na gallery ay hindi kailanman magpapakita, anuman ang iyong query sa paghahanap.
-\nSa maikli, ang may tsekeng marka ay ibig sabihin ay ibubukod</string>
-    <string name="disable_favorites_uploading">Di-paganahin ang pag-upload ng mga paborito</string>
-    <string name="disable_favorites_uploading_summary">Ang mga paborito ay ina-download lamang mula sa ExHentai. Ang anumang pagbabago sa mga paborito sa app ay hindi mai-a-upload. Ito ay nag-iwas sa aksidenteng pagkawala ng mga paborito sa ExHentai. Tandaan na ang mga pagtanggal ay magpapatuloy pa rin na ma-download (kung inalis mo ang isang paborito sa ExHentai, ito ay tatanggalin din sa app).</string>
-    <string name="show_favorite_sync_notes">Ipakita ang sync note ng mga paborito</string>
-    <string name="action_skip_entry">Huwag maglipat</string>
-    <string name="show_favorite_sync_notes_summary">Magpakita ng ilang impormasyon tungkol sa tampok na pag-sync ng mga paborito</string>
-    <string name="please_login">Maaring mag-log in!</string>
-    <string name="ignore_sync_errors">Huwag pansinin ang mga error sa pag-sync kapag posible</string>
-    <string name="action_start_reading">Simulang magbasa</string>
-    <string name="sync_state_reset">Pag-reset ng kalagayan ng sync</string>
-    <string name="auto_update_restrictions">Mga restriksyon sa awtomatikong pag-update</string>
-    <string name="time_between_batches_48_hours">48 (na) oras</string>
-    <string name="time_between_batches_summary_2">%1$s nagsusuri/nag-update ng mga gallery ng batch. Nangangahulugan ito na maghihintay ito ng %2$d (na) oras, tingnan ang %3$d gallery, maghintay ng %2$d (na) oras, suriin ang %3$d at iba pa…</string>
-    <string name="time_between_batches_summary_1">Kasalukuyang hindi titingnan ng %1$s ang mga gallery sa iyong aklatan para sa mga update.</string>
-    <string name="settings_profile_note_message">Ang app ay magdadagdag ng bagong profile ng mga setting sa E-Hentai at ExHentai upang mapabuti ang performance ng app. Siguruhing mayroon kang hindi hihigit sa tatlong profile sa parehong mga site.
-\n
-\nKung wala kang ideya kung ano ang mga setting profiles, malamang ay hindi ito importante, pindutin lang ang ‘OK’.</string>
-    <string name="eh_settings_configuration_failed_message">Nagkaroon ng error sa proseso ng pagsasaayos: %1$s</string>
-    <string name="eh_settings_uploading_to_server">Nag-a-upload ng mga setting sa server</string>
-    <string name="alternative_login_page">Alternatibong login page</string>
-    <string name="enable_source_blacklist">Paganahin ang pag-blacklist ng source</string>
-    <string name="gallery_updater_stats_time">\nMga gallery na sinuri sa huling:\n- oras: %1$d\n- 6 na oras: %2$d\n- 12 oras: %3$d\n- araw: %4$d\n- 2 araw: %5$d\n- linggo: %6$d\n- buwan: %7$d\n- taon: %8$d</string>
-    <string name="eh_settings_uploading_to_server_message">Mangyaring maghintay, maaaring tumagal ito ng ilang oras…</string>
-    <string name="eh_settings_out_of_slots_error">Naubusan ng slot na profile sa %1$s, mangyaring tanggalin ang isang profile!</string>
-    <string name="recheck_login_status">Suriin muli ang status sa pag-log in</string>
-    <string name="enable_source_blacklist_summary">Itago ang mga extension/source na hindi compatible sa %1$s. Piliting i-restart ang app pagkatapos baguhin.</string>
+    <string name="put_merge_in_overflow_summary">Ilagay ang magsama na button sa overflow na menu sa halip na sa entry page</string>    <string name="action_skip_entry">Huwag maglipat</string>    <string name="action_start_reading">Simulang magbasa</string>    <string name="enable_source_blacklist">Paganahin ang pag-blacklist ng source</string>    <string name="enable_source_blacklist_summary">Itago ang mga extension/source na hindi compatible sa %1$s. Piliting i-restart ang app pagkatapos baguhin.</string>
     <string name="starting_cleanup">Sinisimulan na ang paglilinis</string>
     <string name="delete_unused_chapters">Tanggalin ang hindi umiiral, bahagyang na-download, at nabasang mga folder ng kabanata</string>
     <string name="no_folders_to_cleanup">Walang folder na linisin</string>
@@ -261,16 +178,10 @@
     <string name="password_protect_downloads_summary">I-encrypt ang mga na-download na CBZ archive gamit ang ibinigay na password.
 \nBABALA: ANG DATOS SA LOOB NG ARCHIVE AY MAWAWALA NANG TULUYAN KAPAG NAKALIMUTAN ANG PASSWORD</string>
     <string name="encryption_type">Uri ng encryption</string>
-    <string name="standard_zip_encryption">Karaniwang zip encryption (mabilis ngunit hindi secure)</string>
-    <string name="tag_watching_threshhold">Threshold sa Tag Watching</string>
-    <string name="watched_list_default">Default na Kalagayan ng Filter sa Watched List</string>
-    <string name="gallery_update_checker">Tagapag-check ng mga update sa gallery</string>
-    <string name="pref_smooth_scroll">Smooth na pag Awto Scroll</string>
+    <string name="standard_zip_encryption">Karaniwang zip encryption (mabilis ngunit hindi secure)</string>    <string name="pref_smooth_scroll">Smooth na pag Awto Scroll</string>
     <string name="pref_crop_borders_pager">I-crop ang border ng Pahina</string>
     <string name="pref_crop_borders_continuous_vertical">I-crop ang border sa Tuloy-tuloy na pa-Vertical</string>
-    <string name="action_clean_titles">Linsin ang mga pamagat</string>
-    <string name="frong_page_categories">Kategorya ng Front Page</string>
-    <string name="action_set_first_page_cover">I-set ang unang pahina bilang cover</string>
+    <string name="action_clean_titles">Linsin ang mga pamagat</string>    <string name="action_set_first_page_cover">I-set ang unang pahina bilang cover</string>
     <string name="action_copy_first_page">Kopyahin ang unang pahina</string>
     <string name="action_share_second_page">I-share ang ikalawang pahina</string>
     <string name="shift_double_pages">Ilipat ng isang pahina</string>
@@ -299,17 +210,7 @@
     <string name="match_pinned_sources">Ipares ang mga naka-pin na source</string>
     <string name="no_alternatives_found">Walang Alternatibong Nahanap</string>
     <string name="skipping_">(nilalaktawan ang %1$d)</string>
-    <string name="no_valid_entry">Walang napiling wastong entry</string>
-    <string name="sync_favorites">I-sync ang mga paborito ng EH</string>
-    <string name="favorites_sync_bad_library_state">Hindi magsisimula ang pag-sync ng %1$s hangga\'t ang gallery ay nasa isang kategorya lamang.</string>
-    <string name="favorites_syncing">Nagsi-sync ang mga paborito</string>
-    <string name="favorites_sync_verifying_library">Tinitignan ang lokal na aklatan</string>
-    <string name="favorites_sync_downloading">Mag-download ng mga paborito mula sa remote server</string>
-    <string name="favorites_sync_calculating_local_changes">Kinakalkula ang mga lokal na pagbabago</string>
-    <string name="favorites_sync_unknown_error">Di-kilalang error: %1$s</string>
-    <string name="favorites_sync_unable_to_delete">Hindi matanggal ang mga gallery mula sa mga remote server!</string>
-    <string name="favorites_sync_remove_from_local">Tinatangal ang gallery %1$d ng %2$d mula sa lokal na aklatan</string>
-    <string name="pref_crop_borders_webtoon">I-crop ang border pa-Webtoon</string>
+    <string name="no_valid_entry">Walang napiling wastong entry</string>    <string name="pref_crop_borders_webtoon">I-crop ang border pa-Webtoon</string>
     <string name="action_copy_combined_page">Kopyahin ang pinagsamang pahina</string>
     <string name="action_share_first_page">I-share ang unang pahina</string>
     <string name="action_set_second_page_cover">I-set ang ikalawang pahina bilang cover</string>
@@ -385,32 +286,7 @@
     <string name="action_stop">Itigil</string>
     <string name="tracking_status">Status ng pagta-track</string>
     <string name="ungrouped">Di-nakagrupo</string>
-    <string name="not_tracked">Hindi naka-track</string>
-    <string name="favorites_sync_error">Error sa pag-sync ng mga paborito</string>
-    <string name="show_gallery">Ipakita ang Gallery</string>
-    <string name="favorites_sync_error_string">Nagkaroon ng error sa proseso ng pag-sync: %1$s</string>
-    <string name="favorites_sync_done_errors">Natapos ang pag-sync na may mga error</string>
-    <string name="favorites_sync_done_errors_message">Nagkaroon ng mga error sa proseso ng pag-sync na hindi pinansin:
-\n%1$s</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">Ang Gallery na %1$d ay nasa maraming kategorya!</string>
-    <string name="favorites_sync_failed_to_featch">Bigong makuha ang mga paborito mula sa remote server!</string>
-    <string name="favorites_sync_could_not_fetch">Hindi makuha ang mga paborito!</string>
-    <string name="favorites_sync_complete">Natapos ang pag-sync!</string>
-    <string name="favorites_sync_calculating_remote_changes">Kinakalkula ang mga remote na pagbabago</string>
-    <string name="favorites_sync_cleaning_up">Naglilinis</string>
-    <string name="favorites_sync_ignoring_exception">Di-pinapansin ang exception!</string>
-    <string name="favorites_sync_syncing_category_names">Na-a-update ng mga pangalan ng kategorya</string>
-    <string name="favorites_sync_sync_error">Error sa pag-sync!</string>
-    <string name="favorites_sync_network_error">Error sa network ng pag-sync!</string>
-    <string name="favorites_sync_adding_to_remote">Dinadagdag ang gallery %1$d ng %2$d sa remote server</string>
-    <string name="favorites_sync_removing_galleries">Tinatanggal ang mga %1$d na gallery mula sa remote server</string>
-    <string name="favorites_sync_add_to_local">Dinadagdag ang gallery %1$d ng %2$d sa lokal na aklatan</string>
-    <string name="favorites_sync_failed_to_add_to_local">Nabigong magdagdag ang gallery sa lokal na database:</string>
-    <string name="favorites_sync_notes">MAHALAGANG SYNC NOTE NG MGA PABORITO</string>
-    <string name="favorites_sync_reset">Sigurado ka ba?</string>
-    <string name="favorites_sync_reset_message">Ang pag-reset ng estado ng sync ay maaaring magdulot ng napakabagal na pag-sync sa susunod na pagkakataon.</string>
-    <string name="favorites_sync_conformation_message">Sigurado ka bang gusto mong i-sync ang iyong mga paborito sa E-Hentai?</string>
-    <string name="eh_batch_add_description">Halimbawa:
+    <string name="not_tracked">Hindi naka-track</string>    <string name="eh_batch_add_description">Halimbawa:
 \n
 \nhttp://e-hentai.org/g/12345/1a2b3c4e
 \nhttp://g.e-hentai.org/g/67890/6f7g8h9i
@@ -442,9 +318,7 @@
     <string name="pref_clear_page_preview_cache">Linisin ang cache ng pag preview</string>
     <string name="page_preview_page_go_to">Pumunta sa</string>
     <string name="no_rating">Walang rating</string>
-    <string name="more_info">Karagdagang impo</string>
-    <string name="is_exhentai_gallery">ay Exhentai na gallery</string>
-    <string name="thumbnail_url">URL ng thumbnail</string>
+    <string name="more_info">Karagdagang impo</string>    <string name="thumbnail_url">URL ng thumbnail</string>
     <string name="date_posted">Petsang nai-post</string>
     <string name="page_count">Dami ng pahina</string>
     <string name="language">Wika</string>
@@ -483,21 +357,10 @@
     <string name="select_scanlators">Ipapakitang Scanlator group</string>
     <string name="similar">Katulad sa %1$s</string>
     <string name="relation_similar">Katulad nito</string>
-    <string name="humanize_fallback">ilang sandali ang nakalipas</string>
-    <string name="favorites_sync_notes_message"><![CDATA[1. Ang mga pagbabago sa pangalan ng kategorya sa app ay <b>HINDI</b> nai-sync! Mangyaring <i>palitan ang pangalan ng kategorya sa ExHentai sa halip</i>. Ang mga pangalan ng kategorya ay kokopyahin mula sa ExHentai servers sa bawat pag-sync.<br><br>2. Ang mga paboritong kategorya sa ExHentai ay tumutukoy sa <b>unang 10 kategorya sa app</b> (hindi kasama ang 'Default' na kategorya). <i>Ang mga gallery sa ibang mga kategorya ay <b>HINDI</b> nai-sync!</i><br><br>3. <font color='red'><b>PANATALIHING MAY MALAKAS NA KONEKSYON NG INTERNET KAPAG NAGPRPROSESO NG PAG-SYNC!</b></font> Kung mawawalan ng koneksyon sa internet habang nag-sync ang app, ang iyong mga paborito ay maaaring maiwan sa isang <i>bahagyang nai-sync na estado</i>.<br><br>4. Panatilihing bukas ang app habang nag-sync ang mga paborito. Ang Android ay minsang nagsasara ng mga app na nasa background at maaaring hindi maganda kung mangyari ito habang nag-sisync ang app.<br><br>5. <b>Huwag ilagay ang mga paborito sa maraming kategorya</b> (suportado ito ng app). Maaari malilito ang algorithm ng pag-sync dahil pinapayagan lang ng ExH na ang bawat paborito ay nasa isang kategorya.<br><br> Ang dialog na ito ay lilitaw lamang ng isang beses. Maaari mong basahin muli ang mga tala na ito sa pamamagitan ng pagpunta sa 'Mga Setting > E-Hentai > Ipakita ang sync note ng mga paborito'.]]></string>
-    <string name="batch_add_unknown_type_log_message">Di-kilalang uri ng entry para sa gallery: %1$s</string>
+    <string name="humanize_fallback">ilang sandali ang nakalipas</string>    <string name="batch_add_unknown_type_log_message">Di-kilalang uri ng entry para sa gallery: %1$s</string>
     <string name="batch_add_summary">\nBuod:\nIdinagdag: %1$d (na) gallery\nNabigo: %2$d (na) gallery</string>
     <string name="batch_add_success_log_message">Idinagdag na gallery: %1$s</string>
-    <string name="gallery_adder_source_uri_must_match">Error sa pagsusuri ng pagtutugma ng source URI!</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">\'%1$s\' (%2$s) ay di-balidong gallery!</string>
-    <string name="favorites_sync_remote_not_exist">Ang remote na gallery ay di umiiral, nilalaktawan ang: %1$s!</string>
-    <string name="favorites_sync_waiting_for_start">Naghihintay na magsimula ang pag-sync</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">Ang gallery na: %1$s ay nasa higit sa isang kategorya (%2$s)!</string>
-    <string name="favorites_sync_initializing">Sinisimulan ang pag-sync</string>
-    <string name="favorites_sync_processing_throttle">%1$s
-\n
-\nKasalukuyang binabawasan ng sync (upang maiwasan ang ban mula sa ExHentai) at maaaring tumagal ng mahabang oras upang makumpleto.</string>
-    <string name="gallery_adder_uri_clean_error">Error sa paglilinis ng Source URI!</string>
+    <string name="gallery_adder_source_uri_must_match">Error sa pagsusuri ng pagtutugma ng source URI!</string>    <string name="gallery_adder_uri_clean_error">Error sa paglilinis ng Source URI!</string>
     <string name="translated">Naisalin</string>
     <string name="anime_planet_id">ID ng Anime planet</string>
     <string name="merge_settings">Pagsamahin ang mga setting</string>
@@ -522,26 +385,14 @@
     <string name="ignore_non_library_entries">Di-pansinin ang mga entry na wala sa aklatan</string>
     <string name="include_all_read_entries">Isali lahat ang mga nabasang entry</string>
     <string name="relation_alternate_version">Alternatibong bersyon</string>
-    <string name="entry_type_comic">Komik</string>
-    <string name="watched_tags">Binabantayang mga Tag</string>
-    <string name="alt_title">Alternatibong Pamagat</string>
+    <string name="entry_type_comic">Komik</string>    <string name="alt_title">Alternatibong Pamagat</string>
     <string name="entry_type_manga">Manga</string>
     <string name="entry_type_manhwa">Manhwa</string>
     <string name="entry_type_manhua">Manhua</string>
-    <string name="entry_type_webtoon">Webtoon</string>
-    <string name="pref_category_eh">E-Hentai</string>
-    <string name="pref_category_mangadex">MangaDex</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="data_saver">Taga-save ng datos</string>
+    <string name="entry_type_webtoon">Webtoon</string>    <string name="pref_category_mangadex">MangaDex</string>    <string name="data_saver">Taga-save ng datos</string>
     <string name="syncyomi">SyncYomi</string>
     <string name="google_drive">Google Drive</string>
-    <string name="aes_256">AES 256</string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="rating9">Kamangha-mangha</string>
+    <string name="aes_256">AES 256</string>    <string name="rating9">Kamangha-mangha</string>
     <string name="rating7">Mabuti</string>
     <string name="rating1">Hindi matiis</string>
     <string name="rating0">Kalamidad</string>
@@ -583,18 +434,14 @@
     <string name="relation_alternate_story">Alternatibong kwento</string>
     <string name="relation_colored">Nakulayan</string>
     <string name="add_tags">Magdagdag ng Mga Tag</string>
-    <string name="multi_tags_comma_separated">Maglagay ng (mga) tag, na pinaghihiwalay ng mga kuwit (,).</string>
-    <string name="settings_profile_note">Profile note na mga setting</string>
-    <string name="pref_sync_api_key">API key</string>
+    <string name="multi_tags_comma_separated">Maglagay ng (mga) tag, na pinaghihiwalay ng mga kuwit (,).</string>    <string name="pref_sync_api_key">API key</string>
     <string name="alt_titles">Mga Alternatibong pamagat</string>
     <string name="pref_sync_host">Host</string>
     <string name="video">Bidyo</string>
     <string name="url">Url</string>
     <string name="uploader">Uploader</string>
     <string name="cosplay">Cosplay</string>
-    <string name="id">Id</string>
-    <string name="favorites_sync_unable_to_add_to_remote">Hindi maidagdag ang gallery sa remote server: \'%1$s\' (GID: %2$s)!</string>
-    <string name="fill_from_tracker">Punan mula sa tracker</string>
+    <string name="id">Id</string>    <string name="fill_from_tracker">Punan mula sa tracker</string>
     <string name="entry_not_tracked">Ang entry ay hindi nai-track.</string>
     <string name="select_tracker">Pumili ng tracker</string>
     <string name="artbook">Artbook</string>
