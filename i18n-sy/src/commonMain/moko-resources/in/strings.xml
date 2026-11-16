@@ -15,95 +15,9 @@
     <string name="entry_type_webtoon">Komik digital</string>
     <!-- Preferences -->
     <!-- Subsections -->
-    <string name="pref_category_all_sources">Semua Sumber</string>
-    <string name="pref_category_eh">E-Dewasa</string>
-    <string name="pref_category_fork">Pengaturan Fork</string>
+    <string name="pref_category_all_sources">Semua Sumber</string>    <string name="pref_category_fork">Pengaturan Fork</string>
     <string name="pref_category_mangadex">MangaDex</string>
-    <!-- EH Settings -->
-    <string name="ehentai_prefs_account_settings">Pengaturan Akun Situs E-Hentai</string>
-    <string name="enable_exhentai">Aktifkan ExHentai</string>
-    <string name="requires_login">Login diperlukan</string>
-    <string name="use_hentai_at_home">Gunakan jaringan Hentai@Home</string>
-    <string name="use_hentai_at_home_summary">Apakah Anda ingin memuat gambar melalui Jaringan Hentai@Home, jika tersedia? Menonaktifkan opsi ini akan mengurangi jumlah halaman yang dapat Anda lihat\nOpsi:\n- Semua klien (Disarankan)\n- Hanya klien dengan port default (Dapat lebih lambat. Aktifkan jika berada di belakang firewall/proxy yang memblokir port keluar non-standar.)</string>
-    <string name="use_hentai_at_home_option_1">Klien manapun (Direkomendasikan)</string>
-    <string name="use_hentai_at_home_option_2">Hanya klien port default</string>
-    <string name="show_japanese_titles">Tampilkan judul berbahasa Jepang di hasil pencarian</string>
-    <string name="show_japanese_titles_option_1">Saat ini menampilkan judul berbahasa Jepang di hasil pencarian. Bersihkan cache bab setelah mengubah ini (di bagian Lanjutan)</string>
-    <string name="show_japanese_titles_option_2">Saat ini menunjukkan judul bahasa Inggris/Romanisasi dalam hasil pencarian. Hapus Bab Cache Setelah Mengubah Ini (di bagian Lanjutan)</string>
-    <string name="use_original_images">Gunakan gambar asli</string>
-    <string name="use_original_images_on">Saat ini menggunakan gambar asli</string>
-    <string name="use_original_images_off">Saat ini menggunakan gambar yang telah di-resample</string>
-    <string name="watched_tags">Tag yang telah dibaca</string>
-    <string name="watched_tags_summary">Membuka tampilan web ke halaman tag yang telah Anda tonton di E/ExHentai</string>
-    <string name="watched_tags_exh">Tag yang Telah Ditonton di ExHentai</string>
-    <string name="tag_filtering_threshold">Batasan Pemfilteran Tag</string>
-    <string name="tag_filtering_threshhold_error">Harus diantara -9999 dan 0!</string>
-    <string name="tag_filtering_threshhold_summary">Anda dapat memfilter tag secara halus dengan menambahkannya ke halaman My Tags E/ExHentai dengan bobot negatif. Jika sebuah galeri memiliki tag yang jumlah bobotnya di bawah nilai ini, galeri tersebut akan disaring dari tampilan. Batasan ini dapat diatur antara -9999 dan 0. Saat ini: %1$d</string>
-    <string name="tag_watching_threshhold">Batasan Pengawasan Tag</string>
-    <string name="tag_watching_threshhold_error">Harus diantara 0 dan 9999!</string>
-    <string name="tag_watching_threshhold_summary">Galeri yang baru diunggah akan ditampilkan di layar yang dilihat jika memiliki setidaknya satu tag yang dilihat dengan bobot positif, dan jumlah bobot pada tag yang dilihat mencapai nilai ini atau lebih tinggi. Batasan ini dapat diatur antara 0 dan 9999. Saat ini: %1$d</string>
-    <string name="language_filtering">Penyaringan bahasa</string>
-    <string name="language_filtering_summary">Jika Anda ingin menyembunyikan galeri dalam bahasa tertentu dari daftar galeri dan pencarian, pilih galeri tersebut di dialog yang akan muncul.\nPerhatikan bahwa galeri yang sesuai tidak akan pernah muncul terlepas dari kueri pencarian Anda.\nTldr dicentang = dikecualikan</string>
-    <string name="frong_page_categories">Kategori halaman depan</string>
-    <string name="fromt_page_categories_summary">Kategori apa yang ingin Anda tampilkan secara default di halaman depan dan dalam hasil pencarian? Kategori-kategori tersebut masih dapat diaktifkan dengan mengaktifkan filternya</string>
-    <string name="watched_list_default">Filter Daftar Pantauan Status Default</string>
-    <string name="watched_list_state_summary">Saat menjelajahi ExHentai/E-Hentai, apakah filter daftar tontonan harus diaktifkan secara default</string>
-    <string name="eh_image_quality_summary">Kualitas gambar yang diunduh</string>
-    <string name="eh_image_quality">Kualitas gambar</string>
-    <string name="eh_image_quality_auto">Auto</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="pref_enhanced_e_hentai_view">Peningkatan Penelusuran E/ExHentai</string>
-    <string name="pref_enhanced_e_hentai_view_summary">Aktifkan/Nonaktifkan menu penelusuran yang ditingkatkan yang dirancang untuk E/ExHentai</string>
-    <string name="favorites_sync">E-Hentai Favorit sinkronisasi</string>
-    <string name="disable_favorites_uploading">Nonaktifkan pengunggahan favorit</string>
-    <string name="disable_favorites_uploading_summary">Favorit hanya diunduh dari ExHentai. Perubahan apa pun pada favorit di aplikasi tidak akan diunggah. Mencegah kehilangan favorit secara tidak sengaja di ExHentai. Perlu diperhatikan bahwa penghapusan tetap akan diunduh (jika Anda menghapus favorit di ExHentai, favorit tersebut juga akan dihapus di aplikasi).</string>
-    <string name="show_favorite_sync_notes">Tampilkan catatan favorit yang disinkronkan</string>
-    <string name="show_favorite_sync_notes_summary">Tampilkan informasi mengenai fitur sinkronisasi favorit</string>
-    <string name="please_login">Silahkan login!</string>
-    <string name="ignore_sync_errors">Abaikan kesalahan sinkronisasi jika memungkinkan</string>
-    <string name="ignore_sync_errors_summary">Jangan langsung batalkan ketika menemui kesalahan selama proses sinkronisasi. Kesalahan tetap akan ditampilkan setelah sinkronisasi selesai. Dapat menyebabkan kehilangan favorit dalam beberapa kasus. Berguna saat menyinkronkan pustaka besar.</string>
-    <string name="force_sync_state_reset">Paksa reset status sinkronisasi</string>
-    <string name="force_sync_state_reset_summary">Melakukan resinkronisasi penuh pada sinkronisasi berikutnya. Penghapusan tidak akan disinkronkan. Semua favorit di aplikasi akan diunggah ulang ke ExHentai dan semua favorit di ExHentai akan diunduh ulang ke aplikasi. Berguna untuk memperbaiki sinkronisasi setelah sinkronisasi terhenti.</string>
-    <string name="sync_state_reset">Pengaturan ulang status sinkronisasi</string>
-    <string name="gallery_update_checker">Pemeriksa Pembaruan Galeri</string>
-    <string name="auto_update_restrictions">Pembatasan Pembaruan Otomatis</string>
-    <string name="time_between_batches">Waktu antara pembaruan batch</string>
-    <string name="time_between_batches_never">Jangan pernah memperbarui galeri</string>
-    <string name="time_between_batches_1_hour">1 jam</string>
-    <string name="time_between_batches_2_hours">2 jam</string>
-    <string name="time_between_batches_3_hours">3 jam</string>
-    <string name="time_between_batches_6_hours">6 jam</string>
-    <string name="time_between_batches_12_hours">12 jam</string>
-    <string name="time_between_batches_24_hours">24 jam</string>
-    <string name="time_between_batches_48_hours">48 jam</string>
-    <string name="time_between_batches_summary_1">%1$s saat ini tidak akan pernah memeriksa galeri di pustakamu untuk pembaruan.</string>
-    <string name="time_between_batches_summary_2">%1$s memeriksa/memperbarui galeri secara bertahap. Artinya, sistem akan menunggu %2$d jam, memeriksa %3$d galeri, menunggu %2$d jam, memeriksa %3$d galeri, dan seterusnya…</string>
-    <string name="show_updater_statistics">Tampilkan statistik pembaruan</string>
-    <string name="gallery_updater_statistics_collection">Mengumpulkan statistik…</string>
-    <string name="gallery_updater_statistics">Galeri Statistik Pembaruan</string>
-    <string name="gallery_updater_stats_text">Pembaruan terakhir dijalankan pada %1$s, dan memeriksa %2$d dari %3$d galeri yang siap untuk diperiksa.</string>
-    <string name="gallery_updater_not_ran_yet">Pembaruan belum berjalan.</string>
-    <string name="gallery_updater_stats_time">\nGaleri yang diperiksa dalam waktu terakhir:\n- 1 jam: %1$d\n- 6 jam: %2$d\n- 12 jam: %3$d\n- 1 hari: %4$d\n- 2 hari: %5$d\n- 1 minggu: %6$d\n- 1 bulan: %7$d\n- 1 tahun: %8$d</string>
-    <!-- EH Settings Upload Dialogs -->
-    <string name="settings_profile_note">Pengaturan Profil Catatan</string>
-    <string name="settings_profile_note_message">Aplikasi ini akan menambahkan profil pengaturan baru di E-Hentai dan ExHentai untuk mengoptimalkan kinerja aplikasi. Pastikan Anda memiliki kurang dari tiga profil di kedua situs tersebut.\n\nJika Anda tidak tahu apa itu profil pengaturan, maka mungkin tidak masalah, cukup tekan ‘OK’.</string>
-    <string name="eh_settings_successfully_uploaded">Pengaturan berhasil diunggah!</string>
-    <string name="eh_settings_configuration_failed">Konfigurasi Gagal!</string>
-    <string name="eh_settings_configuration_failed_message">Terjadi kesalahan selama proses konfigurasi: %1$s</string>
-    <string name="eh_settings_uploading_to_server">Mengunggah pengaturan ke server</string>
-    <string name="eh_settings_uploading_to_server_message">Harap tunggu, ini mungkin memakan waktu …</string>
-    <string name="eh_settings_out_of_slots_error">Anda kehabisan slot profil di %1$s, silakan hapus salah satu profil!</string>
-    <!-- EH Settings Login Activity -->
-    <string name="recheck_login_status">Periksa ulang status login</string>
-    <string name="alternative_login_page">Halaman login alternatif</string>
-    <string name="skip_page_restyling">Lewati penataan ulang halaman</string>
-    <string name="custom_igneous_cookie">Cookie igneous kustom</string>
-    <string name="custom_igneous_cookie_message">Beberapa pengguna tidak dapat mengakses ExHentai dengan cara biasa, dan harus memasukkan nilai cookie igneous tertentu, opsi ini adalah untuk pengguna tersebut.</string>
-    <!-- Advanced Settings -->
+    <!-- EH Settings -->    <!-- EH Settings Upload Dialogs -->    <!-- EH Settings Login Activity -->    <!-- Advanced Settings -->
     <string name="developer_tools">Opsi Pengembang</string>
     <string name="toggle_hentai_features">Aktifkan fitur hentai terintegrasi</string>
     <string name="toggle_hentai_features_summary">Ini adalah fitur eksperimental yang akan menonaktifkan semua fitur tambahan untuk hentai jika dimatikan</string>
@@ -332,47 +246,7 @@
     <string name="tracking_status">Status pelacakan</string>
     <string name="ungrouped">Tidak dikelompokkan</string>
     <string name="not_tracked">Tidak dilacak</string>
-    <!-- Favorites Sync -->
-    <string name="sync_favorites">Sinkronisasi favorit EH</string>
-    <string name="favorites_sync_error">Kesalahan Sinkronisasi Favorit</string>
-    <string name="show_gallery">Galeri Tampilkan</string>
-    <string name="favorites_sync_bad_library_state">%1$s Sinkronisasi tidak akan dimulai sampai galeri hanya dalam satu kategori.</string>
-    <string name="favorites_syncing">Sinkronisasi favorit</string>
-    <string name="favorites_sync_error_string">Terjadi kesalahan selama proses sinkronisasi: %1$s</string>
-    <string name="favorites_sync_done_errors">Sinkronisasi Favorit selesai dengan kesalahan</string>
-    <string name="favorites_sync_done_errors_message">Kesalahan terjadi selama proses sinkronisasi yang diabaikan:\n%1$s</string>
-    <string name="favorites_sync_verifying_library">Memverifikasi perpustakaan lokal</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">Manga %1$d is in multiple categories!</string>
-    <string name="favorites_sync_downloading">Mengunduh favorit dari server jarak jauh</string>
-    <string name="favorites_sync_failed_to_featch">Gagal mengambil favorit dari server jarak jauh!</string>
-    <string name="favorites_sync_could_not_fetch">Tidak bisa mengambil favorit!</string>
-    <string name="favorites_sync_calculating_remote_changes">Menghitung perubahan jarak jauh</string>
-    <string name="favorites_sync_calculating_local_changes">Menghitung perubahan lokal</string>
-    <string name="favorites_sync_syncing_category_names">Memperbarui nama kategori</string>
-    <string name="favorites_sync_cleaning_up">Membersihkan</string>
-    <string name="favorites_sync_complete">Sinkronisasi Lengkap!</string>
-    <string name="favorites_sync_ignoring_exception">Mengabaikan pengecualian!</string>
-    <string name="favorites_sync_sync_error">Kesalahan sinkronisasi!</string>
-    <string name="favorites_sync_unknown_error">Kesalahan yang tidak diketahui: %1$s</string>
-    <string name="favorites_sync_network_error">Sinkronkan kesalahan jaringan!</string>
-    <string name="favorites_sync_removing_galleries">Menghapus %1$d galeri dari server jarak jauh</string>
-    <string name="favorites_sync_unable_to_delete">Tidak dapat menghapus galeri dari server jarak jauh!</string>
-    <string name="favorites_sync_adding_to_remote">Menambahkan galeri %1$d dari %2$d ke server jarak jauh</string>
-    <string name="favorites_sync_remove_from_local">Menghapus galeri %1$d dari %2$d di perpustakaan lokal</string>
-    <string name="favorites_sync_add_to_local">Menambahkan galeri %1$d dari %2$d ke perpustakaan lokal</string>
-    <string name="favorites_sync_remote_not_exist">Galeri jarak jauh tidak ada, dilewati: %1$s!</string>
-    <string name="favorites_sync_failed_to_add_to_local">Gagal menambahkan galeri ke basis data lokal:</string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">\'%1$s\' (%2$s) bukan galeri yang valid!</string>
-    <string name="favorites_sync_waiting_for_start">Menunggu sinkronisasi dimulai</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">Galeri: %1$s termasuk dalam lebih dari satu kategori (%2$s)!</string>
-    <string name="favorites_sync_initializing">Menginisialisasi sinkronisasi</string>
-    <string name="favorites_sync_processing_throttle">%1$s\n\nSinkronisasi saat ini sedang dibatasi (untuk menghindari pemblokiran dari ExHentai) dan mungkin membutuhkan waktu lama untuk selesai.</string>
-    <string name="favorites_sync_notes">IMPORTANT FAVORITES SYNC NOTES</string>
-    <string name="favorites_sync_notes_message"><![CDATA[1. Changes to category names in the app are <b>NOT</b> synced! Please <i>change the category names on ExHentai instead</i>. The category names will be copied from the ExHentai servers every sync.<br><br>2. The favorite categories on ExHentai correspond to the <b>first 10 categories in the app</b> (excluding the \'Default\' category). <i>Galleries in other categories will <b>NOT</b> be synced!</i><br><br>3. <font color=\'red\'><b>ENSURE YOU HAVE A STABLE INTERNET CONNECTION WHEN SYNC IS IN PROGRESS!</b></font> If the internet disconnects while the app is syncing, your favorites may be left in a <i>partially-synced state</i>.<br><br>4. Keep the app open while favorites are syncing. Android will close apps that are in the background sometimes and that could be bad if it happens while the app is syncing.<br><br>5. <b>Do NOT put favorites in multiple categories</b> (the app supports this). This can confuse the sync algorithm as ExHentai only allows each favorite to be in one category.<br><br>This dialog will only popup once. You can read these notes again by going to \'Settings > E-Hentai > Show favorites sync notes\'.]]></string>
-    <string name="favorites_sync_reset">Apa kamu yakin?</string>
-    <string name="favorites_sync_reset_message">Mengatur ulang status sinkronisasi dapat menyebabkan sinkronisasi berikutnya menjadi sangat lambat.</string>
-    <!-- Gallery Adder -->
+    <!-- Favorites Sync -->    <!-- Gallery Adder -->
     <!-- Batch Add -->
     <string name="eh_batch_add">Tambahkan Batch</string>
     <string name="eh_batch_add_description">Contoh:\n\nhttp://e-hentai.org/g/12345/1a2b3c4e\nhttp://g.e-hentai.org/g/67890/6f7g8h9i\nhttp://exhentai.org/g/13579/1a3b5c7e\nhttps://exhentai.org/g/24680/2f4g6h8i\n\nIni juga mendukung data yang diekspor E-H\n</string>
@@ -432,9 +306,7 @@
     <string name="more_info">Info lebih lanjut</string>
     <string name="alt_title">Judul alt</string>
     <string name="id">Id</string>
-    <string name="token">Token</string>
-    <string name="is_exhentai_gallery">Galeri Exhentai</string>
-    <string name="thumbnail_url">Cuplikan url</string>
+    <string name="token">Token</string>    <string name="thumbnail_url">Cuplikan url</string>
     <string name="genre">Genre</string>
     <string name="date_posted">Tanggal diposting</string>
     <string name="page_count">Jumlah halaman</string>
@@ -512,7 +384,6 @@
     <!-- Humanize time -->
     <string name="humanize_fallback">Beberapa saat yang lalu</string>
     <string name="entry_type_manga">Manga</string>
-    <string name="pref_ehentai_summary">Login E/ExHentai, sinkronisasi galeri</string>
     <string name="pref_mangadex_summary">Login MangaDex, mengikuti sinkronisasi</string>
     <string name="changelog_version">Versi %1$s</string>
     <string name="bandwidth_hero">Bandwidth Hero (membutuhkan server Proxy Bandwidth Hero)</string>
@@ -576,9 +447,7 @@
     <string name="pref_purge_confirmation_message">Menghapus data sinkronisasi akan menghapus semua data sinkronisasi dari Google Drive. Apakah Anda yakin ingin melanjutkan?</string>
     <string name="sync_on_app_start">Sinkronisasi pada saat Aplikasi Dibuka</string>
     <string name="delete_time_range">Hapus rentang waktu</string>
-    <string name="encrypt_database_message"><![CDATA[<font color=\'red\'>MENGAKTIFKAN INI AKAN MEMBUAT DATABASE BARU. GUNAKAN LANGKAH-LANGKAH INI UNTUK MENYIMPAN DATA ANDA<br>1. PENGATURAN -> CADANGAN -> BUAT<br>2. PENGATURAN SISTEM -> HAPUS DATA APLIKASI<br>3. BUKA APLIKASI DAN AKTIFKAN INI<br>4. PENGATURAN SISTEM -> PAKSA MULAI ULANG<br>5. PENGATURAN -> CADANGAN -> PULIHKAN</font>]]></string>
-    <string name="favorites_sync_conformation_message">Apakah Anda yakin untuk menyinkronkan favorit Anda dengan E-Hentai?</string>
-    <string name="relation_similar">Mirip</string>
+    <string name="encrypt_database_message"><![CDATA[<font color=\'red\'>MENGAKTIFKAN INI AKAN MEMBUAT DATABASE BARU. GUNAKAN LANGKAH-LANGKAH INI UNTUK MENYIMPAN DATA ANDA<br>1. PENGATURAN -> CADANGAN -> BUAT<br>2. PENGATURAN SISTEM -> HAPUS DATA APLIKASI<br>3. BUKA APLIKASI DAN AKTIFKAN INI<br>4. PENGATURAN SISTEM -> PAKSA MULAI ULANG<br>5. PENGATURAN -> CADANGAN -> PULIHKAN</font>]]></string>    <string name="relation_similar">Mirip</string>
     <string name="relation_prequel">Prekuel</string>
     <string name="alt_titles">Judul alternatif</string>
     <string name="encryption_type">Tipe enkripsi</string>
@@ -639,9 +508,7 @@
     <string name="center_margin_wide_page">Tambahkan ke Halaman lebar</string>
     <string name="feed">Daftar Konten</string>
     <string name="too_many_in_feed">Terlalu banyak sumber di daftar konten Anda, tidak dapat menambahkan lebih dari 10</string>
-    <string name="entry_not_tracked">Entri tidak dilacak.</string>
-    <string name="favorites_sync_unable_to_add_to_remote">Tidak dapat menambahkan galeri ke remote server: \'%1$s\' (GID: %2$s)!</string>
-    <string name="relation_shared_universe">Semesta bersama</string>
+    <string name="entry_not_tracked">Entri tidak dilacak.</string>    <string name="relation_shared_universe">Semesta bersama</string>
     <string name="relation_spin_off">Pembentukan entitas baru</string>
     <string name="relation_preserialization">Pra-serialisasi</string>
     <string name="select_tracker">Pilih pelacak</string>
