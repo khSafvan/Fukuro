@@ -16,99 +16,12 @@
     <string name="entry_type_webtoon">Webtoon</string>
     <!-- Preferences -->
     <!-- Subsections -->
-    <string name="pref_category_all_sources">すべてのソース</string>
-    <string name="pref_category_eh">E-Hentai</string>
-    <string name="pref_category_fork">フォークの設定</string>
+    <string name="pref_category_all_sources">すべてのソース</string>    <string name="pref_category_fork">フォークの設定</string>
     <string name="pref_category_mangadex">MangaDex</string>
-    <string name="pref_ehentai_summary">E/EXHentai ログイン、ギャラリー同期</string>
     <string name="pref_mangadex_summary">MangaDex ログイン、同期に従う</string>
     <!-- About -->
     <string name="changelog_version">バージョン %1$s</string>
-    <!-- EH Settings -->
-    <string name="ehentai_prefs_account_settings">E-Hentai ウェブサイトのアカウント設定</string>
-    <string name="enable_exhentai">ExHentai を有効化</string>
-    <string name="requires_login">ログインが必要です</string>
-    <string name="use_hentai_at_home">Hentai@Home Networkを使用</string>
-    <string name="use_hentai_at_home_summary">Hentai@Home Network が利用可能な場合、Hentai@Home Network 経由で画像を読み込みますか？ このオプションを無効にすると、\nオプション:\n- 任意のクライアント (推奨)\n- デフォルトのポートクライアントのみ (遅くなることがあります。 ファイアウォールやプロキシが標準以外のポートの発信をブロックしている場合は有効にしてください)。</string>
-    <string name="use_hentai_at_home_option_1">任意のクライアント (推奨)</string>
-    <string name="use_hentai_at_home_option_2">デフォルトのポートクライアントのみ</string>
-    <string name="show_japanese_titles">検索結果に日本語タイトルを表示</string>
-    <string name="show_japanese_titles_option_1">現在、検索結果に日本語のタイトルが表示されています。 変更後は章のキャッシュをクリアしてください。 (詳細セクション内)</string>
-    <string name="show_japanese_titles_option_2">現在、検索結果に英語/ローマ字のタイトルが表示されています。 変更後は章のキャッシュをクリアしてください。 (詳細セクション内)</string>
-    <string name="use_original_images">オリジナルの画像を使用</string>
-    <string name="use_original_images_on">現在オリジナルの画像を使用しています</string>
-    <string name="use_original_images_off">現在、リサンプリングされた画像を使用しています</string>
-    <string name="watched_tags">既読タグ</string>
-    <string name="watched_tags_summary">E/EXHentai の既読済みタグのページに Webビューを開きます</string>
-    <string name="watched_tags_exh">ExHentai 既読タグ</string>
-    <string name="tag_filtering_threshold">タグフィルターのしきい値</string>
-    <string name="tag_filtering_threshhold_error">-9999〜0 の間でなければなりません！</string>
-    <string name="tag_filtering_threshhold_summary">タグを「My Tags」の E/ExHentai ページに負の重みで追加することで、タグをソフトフィルタリングできます。ギャラリーのタグの合計重みがこの値を下回る場合、そのギャラリーは表示からフィルタリングされます。しきい値は -9999〜0 の間で設定できます。現在の設定値: %1$d</string>
-    <string name="tag_watching_threshhold">タグ閲覧のしきい値</string>
-    <string name="tag_watching_threshhold_error">0〜9999 の間でなければなりません！</string>
-    <string name="tag_watching_threshhold_summary">最近アップロードされたギャラリーは、少なくとも1つの既読タグに正の重みがあり、その既読タグの重みの合計がこの値以上であれば、視聴画面に含まれます。しきい値は 0〜9999 の間で設定できます。現在の設定値: %1$d</string>
-    <string name="language_filtering">言語フィルター</string>
-    <string name="language_filtering_summary">特定の言語のギャラリーをギャラリーリストや検索から非表示にしたい場合は、ポップアップするダイアログで選択してください。\n検索クエリに関わらず、一致するギャラリーは表示されません。\nTldrチェックマーク付き＝除外</string>
-    <string name="frong_page_categories">フロントページのカテゴリー</string>
-    <string name="fromt_page_categories_summary">初期設定でフロントページや検索結果にどのカテゴリーを表示しますか？フィルターを有効にすることで、それらのカテゴリも表示することができます</string>
-    <string name="watched_list_default">既読リストフィルターのデフォルト状態</string>
-    <string name="watched_list_state_summary">ExHentai/E-Hentai を参照するとき、既読リストフィルターがデフォルトで有効になっている必要があります</string>
-    <string name="eh_image_quality_summary">ダウンロードした画像の品質</string>
-    <string name="eh_image_quality">画像品質</string>
-    <string name="eh_image_quality_auto">自動</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="pref_enhanced_e_hentai_view">拡張した E/EXHentai ブラウズ</string>
-    <string name="pref_enhanced_e_hentai_view_summary">E/ExHentai のために作られた拡張ブラウズメニューを有効化/無効化します</string>
-    <string name="favorites_sync">E-Hentai のお気に入りを同期</string>
-    <string name="disable_favorites_uploading">お気に入りのアップロードを無効化</string>
-    <string name="disable_favorites_uploading_summary">お気に入りは ExHentai からのみダウンロードされます。アプリ内のお気に入りへの変更はアップロードされません。ExHentai でお気に入りが誤って失われるのを防ぎます。 削除してもダウンロードされることに注意してください。(ExHentai でお気に入りを削除した場合は、アプリ内でも削除されます)</string>
-    <string name="show_favorite_sync_notes">お気に入りの同期ノートを表示</string>
-    <string name="show_favorite_sync_notes_summary">お気に入りの同期機能に関するいくつかの情報を表示</string>
-    <string name="please_login">ログインしてください！</string>
-    <string name="ignore_sync_errors">可能な場合は同期エラーを無視</string>
-    <string name="ignore_sync_errors_summary">同期中にエラーが発生しても、すぐに中止しないでください。 同期が完了してもエラーは表示されます。 場合によってはお気に入りが失われることがあります。 大きなライブラリを同期する場合に便利です。</string>
-    <string name="force_sync_state_reset">強制的に同期状態をリセット</string>
-    <string name="force_sync_state_reset_summary">次の同期で完全な再同期を実行します。削除は同期されません。 アプリ内のお気に入りは全て ExHentai に再度アップロードされ、ExHentai のすべてのお気に入りはアプリ内に再ダウンロードされます。 同期が中断後に同期を修復するのに役立ちます。</string>
-    <string name="sync_state_reset">同期状態をリセット</string>
-    <string name="gallery_update_checker">ギャラリーの更新をチェック</string>
-    <string name="auto_update_restrictions">自動更新の制限</string>
-    <string name="time_between_batches">更新バッチの間隔</string>
-    <string name="time_between_batches_never">ギャラリーを更新しない</string>
-    <string name="time_between_batches_1_hour">1時間</string>
-    <string name="time_between_batches_2_hours">2時間</string>
-    <string name="time_between_batches_3_hours">3時間</string>
-    <string name="time_between_batches_6_hours">6時間</string>
-    <string name="time_between_batches_12_hours">12時間</string>
-    <string name="time_between_batches_24_hours">24時間</string>
-    <string name="time_between_batches_48_hours">48時間</string>
-    <string name="time_between_batches_summary_1">%1$s は現在、ライブラリ内のギャラリーで更新を確認することはありません。</string>
-    <string name="time_between_batches_summary_2">%1$s のチェック/更新ギャラリーは一括で行われます。つまり、 %2$d 時間待機します。 %3$d ギャラリーをチェックし、 %2$d 時間待機します。…で %3$d をチェックします。</string>
-    <string name="show_updater_statistics">更新の統計情報を表示</string>
-    <string name="gallery_updater_statistics_collection">統計情報を収集中…</string>
-    <string name="gallery_updater_statistics">ギャラリー更新の統計情報</string>
-    <string name="gallery_updater_stats_text">更新は最後に %1$s を実行し、確認可能な %3$d ギャラリーのうち %2$d を確認しました。</string>
-    <string name="gallery_updater_not_ran_yet">更新はまだ実行されていません。</string>
-    <string name="gallery_updater_stats_time">\n最後に確認されたギャラリー:\n- 時間: %1$d\n- 6 時間: %2$d\n- 12 時間: %3$d\n- 日: %4$d\n- 2 日: %5$d\n- 週: %6$d\n- 月: %7$d\n- 年: %8$d</string>
-    <!-- EH Settings Upload Dialogs -->
-    <string name="settings_profile_note">設定プロファイルノート</string>
-    <string name="settings_profile_note_message">アプリのパフォーマンスを最適化するため、 E-Hentai と ExHentai に新しい設定プロファイルが追加されます。両サイトのプロファイルが3つ以下であることを確認してください。\n\n設定プロファイルが分からない場合は、「OK」を押してください。</string>
-    <string name="eh_settings_successfully_uploaded">設定が正常にアップロードされました！</string>
-    <string name="eh_settings_configuration_failed">設定に失敗しました！</string>
-    <string name="eh_settings_configuration_failed_message">設定処理中にエラーが発生しました: %1$s</string>
-    <string name="eh_settings_uploading_to_server">設定をサーバーにアップロードしています</string>
-    <string name="eh_settings_uploading_to_server_message">しばらくお待ちください…</string>
-    <string name="eh_settings_out_of_slots_error">%1$sのプロファイルの枠がありません。プロファイルを削除してください！</string>
-    <!-- EH Settings Login Activity -->
-    <string name="recheck_login_status">ログイン状態を再確認</string>
-    <string name="alternative_login_page">代替のログインページ</string>
-    <string name="skip_page_restyling">ページのスタイル変更をスキップ</string>
-    <string name="custom_igneous_cookie">任意の火成 Cookie</string>
-    <string name="custom_igneous_cookie_message">一部のユーザーは、通常の方法で ExHentai にアクセスできず、特定の火成 Cookie の値を渡す必要があります。このオプションは、それらのユーザーのためのものです。</string>
-    <!-- Advanced Settings -->
+    <!-- EH Settings -->    <!-- EH Settings Upload Dialogs -->    <!-- EH Settings Login Activity -->    <!-- Advanced Settings -->
     <string name="developer_tools">開発者ツール</string>
     <string name="toggle_hentai_features">統合されたセンシティブな機能を有効化</string>
     <string name="toggle_hentai_features_summary">これをオフに切り替えるとすべてのセンシティブな機能を無効にする実験的な機能です。</string>
@@ -436,49 +349,7 @@
     <string name="tracking_status">追跡のステータス</string>
     <string name="ungrouped">非グループ</string>
     <string name="not_tracked">未追跡</string>
-    <!-- Favorites Sync -->
-    <string name="sync_favorites">EH のお気に入りを同期</string>
-    <string name="favorites_sync_error">お気に入りの同期エラー</string>
-    <string name="show_gallery">ギャラリーを表示</string>
-    <string name="favorites_sync_bad_library_state">%1$s 同期は、ギャラリーが1つのカテゴリのみになるまで開始されません。</string>
-    <string name="favorites_syncing">お気に入りの同期中</string>
-    <string name="favorites_sync_error_string">同期中にエラーが発生しました: %1$s</string>
-    <string name="favorites_sync_done_errors">お気に入りの同期がエラー付きで完了しました。</string>
-    <string name="favorites_sync_done_errors_message">同期処理中に発生したエラーを無視しました:\n%1$s</string>
-    <string name="favorites_sync_verifying_library">ローカルライブラリの確認</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">ギャラリー %1$d が複数のカテゴリに登録されています！</string>
-    <string name="favorites_sync_downloading">リモートサーバーからお気に入りをダウンロード中です</string>
-    <string name="favorites_sync_failed_to_featch">リモートサーバーからお気に入りを取得できませんでした！</string>
-    <string name="favorites_sync_could_not_fetch">お気に入りを取得できませんでした！</string>
-    <string name="favorites_sync_calculating_remote_changes">リモート変更を計算中</string>
-    <string name="favorites_sync_calculating_local_changes">ローカルの変更を計算中</string>
-    <string name="favorites_sync_syncing_category_names">カテゴリ名を更新中</string>
-    <string name="favorites_sync_cleaning_up">クリーンアップ</string>
-    <string name="favorites_sync_complete">同期が完了しました！</string>
-    <string name="favorites_sync_ignoring_exception">例外を無視しました！</string>
-    <string name="favorites_sync_sync_error">同期エラー！</string>
-    <string name="favorites_sync_unknown_error">不明なエラー: %1$s</string>
-    <string name="favorites_sync_network_error">同期ネットワークエラー！</string>
-    <string name="favorites_sync_removing_galleries">リモートサーバーから %1$d ギャラリーを削除します</string>
-    <string name="favorites_sync_unable_to_delete">リモートサーバーからギャラリーを削除できません!</string>
-    <string name="favorites_sync_adding_to_remote">リモートサーバーにギャラリー %1$d の %2$d を追加しています</string>
-    <string name="favorites_sync_remove_from_local">ローカルライブラリから %1$d のギャラリー %2$d を削除しています</string>
-    <string name="favorites_sync_add_to_local">ローカルライブラリにギャラリー %1$d の %2$d を追加しています</string>
-    <string name="favorites_sync_remote_not_exist">リモートギャラリーが存在しません。スキップ中: %1$s!</string>
-    <string name="favorites_sync_failed_to_add_to_local">ローカルデータベースにギャラリーを追加できませんでした: </string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">\'%1$s\' (%2$s) は有効なギャラリーではありません！</string>
-    <string name="favorites_sync_waiting_for_start">同期開始待ち</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">ギャラリー: %1$s は複数のカテゴリ (%2$s ) にあります!</string>
-    <string name="favorites_sync_initializing">同期を初期化中</string>
-    <string name="favorites_sync_processing_throttle">%1$s\n\n同期は現在(ExhentaiからのBANを避けるため)、完了までに時間がかかることがあります。</string>
-    <string name="favorites_sync_notes">お気に入り同期に関する重要な注意事項</string>
-    <string name="favorites_sync_notes_message"><![CDATA[1. アプリ内のカテゴリ名の変更は<b>同期されません！</b>カテゴリ名を変更する場合は、<i>ExHentaiで変更してください</i>。カテゴリ名は毎回の同期でExHentaiサーバーからコピーされます。<br><br>
-2. ExHentaiのお気に入りカテゴリは、アプリ内の<b>最初の10カテゴリ</b>（「デフォルト」カテゴリを除く）に対応しています。<i>他のカテゴリにあるギャラリーは<b>同期されません！</b></i><br><br>3. <font color=\'red\'><b>同期中は安定したインターネット接続を確保してください！</b></font> インターネットが同期中に切断されると、お気に入りが<i>部分的に同期された状態</i>になる可能性があります。<br><br>4. お気に入りを同期している間はアプリを開いたままにしてください。Androidはバックグラウンドでアプリを閉じることがあり、同期中にこれが起こると問題が発生する可能性があります。<br><br>5. <b>お気に入りを複数のカテゴリに入れないでください</b>（アプリはこれをサポートしています）。ExHentaiでは各お気に入りが1つのカテゴリにしか入れられないため、同期アルゴリズムが混乱する可能性があります。<br><br>このダイアログは一度だけ表示されます。これらの注意事項を再度確認するには、「設定 > E-Hentai > お気に入り同期の注意事項を表示」に進んでください。]]></string>
-    <string name="favorites_sync_reset">本当によろしいですか？</string>
-    <string name="favorites_sync_reset_message">同期の状態をリセットすると、次の同期が極端に遅くなることがあります。</string>
-    <string name="favorites_sync_conformation_message">お気に入りをE-Hentaiと同期してもよろしいですか？</string>
-    <!-- Gallery Adder -->
+    <!-- Favorites Sync -->    <!-- Gallery Adder -->
     <!-- Batch Add -->
     <string name="eh_batch_add">一括追加</string>
     <string name="eh_batch_add_description">例:\n\nhttp://e-hentai.org/g/12345/1a2b3c4e\nhttp://g.e-hentai.org/g/67890/6f7g8h9i\nhttp://exhentai.org/g/13579/1a3b5c7e\nhttps://exhentai.org/g/24680/2f4g6h8i\n\nE-H Visitedデータ\n もサポートしています。\n</string>
@@ -543,9 +414,7 @@
     <string name="more_info">More info</string>
     <string name="alt_title">Alt Title</string>
     <string name="id">Id</string>
-    <string name="token">Token</string>
-    <string name="is_exhentai_gallery">is Exhentai gallery</string>
-    <string name="thumbnail_url">Thumbnail url</string>
+    <string name="token">Token</string>    <string name="thumbnail_url">Thumbnail url</string>
     <string name="genre">Genre</string>
     <string name="date_posted">Date posted</string>
     <string name="page_count">Page count</string>
