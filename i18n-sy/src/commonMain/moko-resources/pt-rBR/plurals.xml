@@ -31,7 +31,6 @@
         <item quantity="one">%1$d página</item>
         <item quantity="other">%1$d páginas</item>
     </plurals>
-    <!-- Enhanced E/ExHentai Browse View -->
     <plurals name="browse_language_and_pages">
         <item quantity="one">%2$s, %1$d página</item>
         <item quantity="other">%2$s, %1$d páginas</item>
