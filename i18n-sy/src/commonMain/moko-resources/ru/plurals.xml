@@ -49,7 +49,6 @@
         <item quantity="many">%1$d страниц</item>
         <item quantity="other">%1$d страниц</item>
     </plurals>
-    <!-- Enhanced E/ExHentai Browse View -->
     <plurals name="browse_language_and_pages">
         <item quantity="one">%2$s, %1$d страница</item>
         <item quantity="few">%2$s, %1$d страницы</item>
