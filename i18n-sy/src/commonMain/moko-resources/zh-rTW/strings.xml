@@ -18,91 +18,10 @@
     <!-- Subsections -->
     <string name="pref_category_all_sources">所有來源</string>
     <string name="pref_category_fork">分支特色設定</string>
-    <string name="pref_ehentai_summary">E-Hentai、ExHentai 登入、畫廊同步</string>
     <string name="pref_mangadex_summary">MangaDex 登入、收藏同步</string>
     <!-- About -->
     <string name="changelog_version">版本 %1$s</string>
-    <!-- EH Settings 1 -->
-    <string name="ehentai_prefs_account_settings">E-Hentai 網站帳號設定</string>
-    <string name="enable_exhentai">啟用 ExHentai</string>
-    <string name="requires_login">需要登入</string>
-    <string name="use_hentai_at_home">使用 Hentai@Home 網路</string>
-    <string name="use_hentai_at_home_summary">如果可用，您是否希望透過 Hentai@Home 網路載入圖片？停用此選項將減少您能夠瀏覽的頁面數量\n選項：\n- 任何用戶端（建議）\n- 使用預設通訊埠的用戶端（可能會稍慢，如果防火牆或代理阻止非標準的流量時啟用此選項）</string>
-    <string name="use_hentai_at_home_option_1">任何用戶端（建議）</string>
-    <string name="use_hentai_at_home_option_2">僅使用預設通訊埠的用戶端</string>
-    <string name="show_japanese_titles">在搜尋結果中顯示日文標題</string>
-    <string name="show_japanese_titles_option_1">目前在搜尋結果中顯示日文標題，變更後請到進階設定清除章節快取</string>
-    <string name="show_japanese_titles_option_2">目前在搜尋結果中顯示英文/羅馬拼音的標題，變更後請到進階設定清除章節快取</string>
-    <string name="use_original_images">使用原圖</string>
-    <string name="use_original_images_on">目前使用的是原始圖片</string>
-    <string name="use_original_images_off">目前使用的是重新取樣圖片</string>
-    <string name="watched_tags">檢視標籤</string>
-    <string name="watched_tags_summary">在網頁中檢視 E/ExHentai 收藏的標籤</string>
-    <string name="watched_tags_exh">ExHentai 收藏的標籤</string>
-    <string name="tag_filtering_threshold">標籤過濾臨界值</string>
-    <string name="tag_filtering_threshhold_error">必須介於 -9999 和 0！</string>
-    <string name="tag_filtering_threshhold_summary">您可以透過在「我的 Tags E/ExHentai」頁面新增負的權重來軟過濾標籤，如果一個畫廊的標籤加起來的權重低於這個值，它就會被過濾掉，這個臨界值可以在 -9999 和 0 之間設定， 目前：%1$d</string>
-    <string name="tag_watching_threshhold">標籤收藏臨界值</string>
-    <string name="tag_watching_threshhold_error">必須介於 0 和 9999！</string>
-    <string name="tag_watching_threshhold_summary">如果最近上傳的畫廊至少有一個權重為正的已收藏標籤，並且其已收藏標籤的權重之和達到這個值或更高，就會被列入已收藏頁面，這個臨界值可以在 0 到 9999 之間設定，目前：%1$d</string>
-    <string name="language_filtering">語言過濾</string>
-    <string name="language_filtering_summary">如果您想在畫廊列表和搜尋中隱藏某些語言的畫廊，請在彈出的對話框中選擇它們\n請注意，無論您的搜尋條件為何，匹配的畫廊都不會出現\n勾選 = 排除</string>
-    <string name="frong_page_categories">首頁類別</string>
-    <string name="fromt_page_categories_summary">您希望在首頁和搜尋中預設顯示哪些類別？它們仍然可以透過啟用它們的過濾器而被啟用</string>
-    <string name="watched_list_default">監視列表過濾器預設狀態</string>
-    <string name="watched_list_state_summary">在瀏覽 ExHentai/E-Hentai 時，是否預設啟用監視列表過濾器</string>
-    <string name="eh_image_quality_summary">下載圖片品質</string>
-    <string name="eh_image_quality">圖片品質</string>
-    <string name="eh_image_quality_auto">自動</string>
-    <!-- EH Settings 2 -->
-    <string name="pref_enhanced_e_hentai_view">增強的 E/ExHentai 瀏覽</string>
-    <string name="pref_enhanced_e_hentai_view_summary">啟用或停用為 E/ExHentai 製作的增強型瀏覽選單</string>
-    <string name="favorites_sync">E-Hentai 收藏同步</string>
-    <string name="disable_favorites_uploading">停用收藏上傳</string>
-    <string name="disable_favorites_uploading_summary">僅從 ExHentai 下載收藏夾，應用程式中對收藏夾的任何變更都不會被上傳，防止 ExHentai 上的收藏夾意外遺失，請注意，刪除的變更仍會被應用（如果您在 ExHentai 上刪除了一個收藏夾，它也會在本應用程式中刪除）</string>
-    <string name="show_favorite_sync_notes">顯示收藏夾同步注意事項</string>
-    <string name="show_favorite_sync_notes_summary">顯示一些關於收藏夾同步功能的注意事項</string>
-    <string name="please_login">請登入！</string>
-    <string name="ignore_sync_errors">盡可能忽略同步錯誤</string>
-    <string name="ignore_sync_errors_summary">在同步過程中遇到錯誤時，不要立即中止，當同步完成時，錯誤仍然會顯示，在某些情況下可能會導致收藏夾的遺失，在同步大型資料庫時很有用</string>
-    <string name="force_sync_state_reset">強制重設同步狀態</string>
-    <string name="force_sync_state_reset_summary">在下一次同步時執行完整的重新同步，移除的項目將不會被同步，應用程式中的所有收藏將會重新上傳到 ExHentai，而 ExHentai 上的所有收藏也會重新下載到應用程式中，這在同步中斷後修復同步問題時非常有用</string>
-    <string name="sync_state_reset">同步狀態重設</string>
-    <string name="gallery_update_checker">畫廊更新檢查器</string>
-    <string name="auto_update_restrictions">自動更新限制</string>
-    <string name="time_between_batches">更新批次之間的間隔時間</string>
-    <string name="time_between_batches_never">永不更新畫廊</string>
-    <string name="time_between_batches_1_hour">1 小時</string>
-    <string name="time_between_batches_2_hours">2 小時</string>
-    <string name="time_between_batches_3_hours">3 小時</string>
-    <string name="time_between_batches_6_hours">6 小時</string>
-    <string name="time_between_batches_12_hours">12 小時</string>
-    <string name="time_between_batches_24_hours">24 小時</string>
-    <string name="time_between_batches_48_hours">48 小時</string>
-    <string name="time_between_batches_summary_1">在 %1$s 以內不會檢查您書櫃中的畫廊是否有更新</string>
-    <string name="time_between_batches_summary_2">%1$s 會分批檢查/更新畫廊，這代表它將等待 %2$d 小時，檢查 %3$d 畫廊，等待 %2$d 小時，檢查 %3$d ……</string>
-    <string name="show_updater_statistics">顯示更新器的統計資料</string>
-    <string name="gallery_updater_statistics_collection">收集統計資料中……</string>
-    <string name="gallery_updater_statistics">畫廊更新器統計</string>
-    <string name="gallery_updater_stats_text">更新器最後執行於 %1$s，檢查了可檢查的 %3$d 個畫廊中的 %2$d 個</string>
-    <string name="gallery_updater_not_ran_yet">更新器從未執行</string>
-    <string name="gallery_updater_stats_time">\n上一次檢查的畫廊：\n- 1 小時: %1$d\n- 6 小時: %2$d\n- 12 小時: %3$d\n- 1 天: %4$d\n- 2 天: %5$d\n- 1 周: %6$d\n- 1 個月: %7$d\n- 1 年: %8$d</string>
-    <!-- EH Settings Upload Dialogs -->
-    <string name="settings_profile_note">建立設定檔說明</string>
-    <string name="settings_profile_note_message">本應用程式現在將在 E-Hentai 和 ExHentai 上建立一個新的設定檔，以最佳化應用程式的效能。請確保您在這兩個網站上擁有的設定檔少於三個\n\n如果您不知道什麼是設定檔，那麼對您無影響，只需點擊「確定」</string>
-    <string name="eh_settings_successfully_uploaded">設定檔上傳成功！</string>
-    <string name="eh_settings_configuration_failed">設定失敗！</string>
-    <string name="eh_settings_configuration_failed_message">在設定過程中出現錯誤：%1$s</string>
-    <string name="eh_settings_uploading_to_server">設定檔上傳中</string>
-    <string name="eh_settings_uploading_to_server_message">請稍後，這可能需要一些時間……</string>
-    <string name="eh_settings_out_of_slots_error">您在 %1$s 上的設定檔數量已用完，請刪除一個設定檔!</string>
-    <!-- EH Settings Login Activity -->
-    <string name="recheck_login_status">重新檢查登入狀態</string>
-    <string name="alternative_login_page">備用登入頁面</string>
-    <string name="skip_page_restyling">跳過頁面重排</string>
-    <string name="custom_igneous_cookie">自訂 igneous cookie</string>
-    <string name="custom_igneous_cookie_message">某些使用者無法正常存取 ExHentai，必須輸入特定的 igneous cookie，此選項為這些使用者設計</string>
-    <!-- Advanced Settings -->
+    <!-- EH Settings 1 -->    <!-- EH Settings 2 -->    <!-- EH Settings Upload Dialogs -->    <!-- EH Settings Login Activity -->    <!-- Advanced Settings -->
     <string name="developer_tools">開發者工具</string>
     <string name="toggle_hentai_features">啟用整合的 Hentai 功能</string>
     <string name="toggle_hentai_features_summary">這是一個實驗性功能，如果關閉則會停用所有 Hentai 功能</string>
@@ -427,48 +346,7 @@
     <string name="tracking_status">追蹤狀態</string>
     <string name="ungrouped">未歸類</string>
     <string name="not_tracked">未追蹤</string>
-    <!-- Favorites Sync -->
-    <string name="sync_favorites">同步 EH 收藏夾</string>
-    <string name="favorites_sync_error">收藏夾同步錯誤</string>
-    <string name="show_gallery">展示畫廊</string>
-    <string name="favorites_sync_bad_library_state">%1$s 直到畫廊只屬於一個類別，才會開始同步。</string>
-    <string name="favorites_syncing">收藏夾同步中</string>
-    <string name="favorites_sync_error_string">同步過程中出現問題：%1$s</string>
-    <string name="favorites_sync_done_errors">收藏品同步完成，但有錯誤</string>
-    <string name="favorites_sync_done_errors_message">同步過程中被忽略的錯誤：\n%1$s</string>
-    <string name="favorites_sync_verifying_library">本機書櫃驗證中</string>
-    <string name="favorites_sync_gallery_multiple_categories_error">畫廊 %1$d 在多個類別中！</string>
-    <string name="favorites_sync_downloading">從遠端伺服器下載收藏夾中</string>
-    <string name="favorites_sync_failed_to_featch">從遠端伺服器取得收藏夾失敗！</string>
-    <string name="favorites_sync_could_not_fetch">無法取得收藏夾！</string>
-    <string name="favorites_sync_calculating_remote_changes">計算遠端變更中</string>
-    <string name="favorites_sync_calculating_local_changes">計算本機變更中</string>
-    <string name="favorites_sync_syncing_category_names">更新分類名稱</string>
-    <string name="favorites_sync_cleaning_up">清理中</string>
-    <string name="favorites_sync_complete">同步完成！</string>
-    <string name="favorites_sync_ignoring_exception">無視例外情況！</string>
-    <string name="favorites_sync_sync_error">同步錯誤！</string>
-    <string name="favorites_sync_unknown_error">未知錯誤：%1$s</string>
-    <string name="favorites_sync_network_error">同步網路錯誤！</string>
-    <string name="favorites_sync_removing_galleries">從遠端伺服器移除 %1$d 畫廊</string>
-    <string name="favorites_sync_unable_to_delete">無法從遠端伺服器上刪除畫廊！</string>
-    <string name="favorites_sync_adding_to_remote">新增 %1$d 個畫廊（已完成 %2$d 個） 到遠端伺服器</string>
-    <string name="favorites_sync_remove_from_local">從遠端伺服器移除 %1$d 個畫廊（已移除 %2$d 個）</string>
-    <string name="favorites_sync_add_to_local">新增 %1$d 個畫廊（已完成 %2$d 個） 到本機資料庫</string>
-    <string name="favorites_sync_remote_not_exist">遠端畫廊不存在，跳過：%1$s！</string>
-    <string name="favorites_sync_failed_to_add_to_local">向本機資料庫新增畫廊失敗：</string>
-    <string name="favorites_sync_failed_to_add_to_local_error">\'%1$s\' %2$s</string>
-    <string name="favorites_sync_failed_to_add_to_local_unknown_type">\'%1$s\' (%2$s) 不是一個有效的畫廊！</string>
-    <string name="favorites_sync_waiting_for_start">等待同步開始</string>
-    <string name="favorites_sync_gallery_in_multiple_categories">畫廊：%1$s 在多於一個類別中（%2$s）！</string>
-    <string name="favorites_sync_initializing">初始化同步</string>
-    <string name="favorites_sync_processing_throttle">%1$s\n\n同步工作目前正在限速（以避免被ExHentai禁止），可能需要很長時間才能完成。</string>
-    <string name="favorites_sync_notes">重要的收藏夾同步注意事項</string>
-    <string name="favorites_sync_notes_message"><![CDATA[1. 在應用程式中變更分類名稱是<b>不</b>同步的！請<i>在 ExHentai 上變更名稱</i>。分類名稱會在每次同步時從 ExHentai 伺服器上複製<br><br>2. <b>應用程式中前10個類別與</b> ExHentai 上的最愛類別相對應（除了 \'預設\' 類別）。<i>在其他類別的畫廊將<b>不會</b>被同步！</i><br><br>3. <font color=\'red\'><b>在同步過程中請確保有穩定的網路連線！</b></font>如果在同步過程中網路連線中斷，您的收藏夾可能會停留在<i>部分同步狀態</i>。<br><br>4. 當在同步時應保持應用程式開啟。Android 有時會關閉背景應用程式，如果正在同步這會很糟糕。<br><br>5. <b>不要將收藏夾放到多個類別</b>（本應用程式支援這樣做）。 這可能會導致同步演算法混亂，因為 ExHentai 只允許每個收藏夾在一個類別中。<br><br>此對話框僅會彈出一次。您可以到 \'設定 > E-Hentai > 顯示收藏夾同步注意事項\' 閱讀多次。]]></string>
-    <string name="favorites_sync_reset">您確定嗎？</string>
-    <string name="favorites_sync_reset_message">重設同步狀態會導致下一次同步變得非常慢。</string>
-    <string name="favorites_sync_conformation_message">您確定要與 E-Hentai 同步收藏嗎？</string>
-    <!-- Gallery Adder -->
+    <!-- Favorites Sync -->    <!-- Gallery Adder -->
     <!-- Batch Add -->
     <string name="eh_batch_add">批次匯入</string>
     <string name="eh_batch_add_description">範例：\n\nhttp://e-hentai.org/g/12345/1a2b3c4e\nhttp://g.e-hentai.org/g/67890/6f7g8h9i\nhttp://exhentai.org/g/13579/1a3b5c7e\nhttps://exhentai.org/g/24680/2f4g6h8i\n\n它還支援 E-H 存取過的匯出資料\n</string>
@@ -529,9 +407,7 @@
     <string name="video">影片</string>
     <!-- More Info Menu -->
     <string name="more_info">更多資訊</string>
-    <string name="alt_title">其他標題</string>
-    <string name="is_exhentai_gallery">Exhentai 畫廊</string>
-    <string name="thumbnail_url">縮圖</string>
+    <string name="alt_title">其他標題</string>    <string name="thumbnail_url">縮圖</string>
     <string name="genre">分類</string>
     <string name="date_posted">上傳時間</string>
     <string name="page_count">頁數</string>
@@ -624,17 +500,8 @@
     <string name="ignore_non_library_entries">忽略不在書櫃的作品</string>
     <!-- Humanize time -->
     <string name="humanize_fallback">不久前</string>
-    <string name="id">Id</string>
-    <string name="eh_image_quality_2400">2400x</string>
-    <string name="eh_image_quality_1280">1280x</string>
-    <string name="eh_image_quality_1600">1600x</string>
-    <string name="token">Token</string>
-    <string name="anime_planet_id">Anime planet id</string>
-    <string name="pref_category_eh">E-Hentai</string>
-    <string name="pref_category_mangadex">MangaDex</string>
-    <string name="eh_image_quality_980">980x</string>
-    <string name="eh_image_quality_780">780x</string>
-    <string name="wsrv">wsrv.nl</string>
+    <string name="id">Id</string>    <string name="token">Token</string>
+    <string name="anime_planet_id">Anime planet id</string>    <string name="pref_category_mangadex">MangaDex</string>    <string name="wsrv">wsrv.nl</string>
     <string name="aes_256">AES 256</string>
     <string name="aes_128">AES 128</string>
     <string name="aged">年齡限制</string>
@@ -653,9 +520,7 @@
     <string name="alt_titles">替代標題</string>
     <string name="select_tracker">選擇一個歷程平臺</string>
     <string name="entry_not_tracked">條目還未登錄歷程</string>
-    <string name="fill_from_tracker">從歷程平臺獲取資訊</string>
-    <string name="favorites_sync_unable_to_add_to_remote">無法將圖庫新增到遠端伺服器：「%1$s」 (GID：%2$s)！</string>
-    <string name="similar_titles">相近標題</string>
+    <string name="fill_from_tracker">從歷程平臺獲取資訊</string>    <string name="similar_titles">相近標題</string>
     <string name="rec_search">尋找共同推薦</string>
     <string name="pref_tracker_resolve_using_source_metadata">選擇條目時使用來源元資料</string>
     <string name="pref_tracker_resolve_using_source_metadata_summary">如果來源提供歷程平臺的連結，則會自動選擇匹配的標題，目前支持 MangaDex</string>
