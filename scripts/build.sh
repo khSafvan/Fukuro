@@ -65,6 +65,22 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 cd "${ROOT_DIR}"
 
+if [[ -n "${JAVA_HOME:-}" && ! -x "${JAVA_HOME}/bin/java" ]]; then
+    unset JAVA_HOME
+fi
+
+if [[ -z "${JAVA_HOME:-}" ]] || ! command -v java >/dev/null 2>&1; then
+    for jdk in "$HOME"/.gradle/jdks/*/bin; do
+        if [[ -x "$jdk/java" ]]; then
+            export JAVA_HOME="$(dirname "$jdk")"
+            export PATH="$jdk:$PATH"
+            break
+        fi
+    done
+fi
+
+export ANDROID_USER_HOME="/tmp/.android"
+
 if ! command -v java >/dev/null 2>&1; then
     echo -e "${RED}Error: Java (JDK 17+) is required but not found in PATH.${NC}"
     echo -e "${YELLOW}Please set JAVA_HOME or install OpenJDK 17/21.${NC}"
@@ -73,12 +89,12 @@ fi
 
 if [[ "$CLEAN_FIRST" == true ]]; then
     echo -e "${BLUE}==> Cleaning prior build outputs...${NC}"
-    ./gradlew clean
+    ./gradlew clean -Dandroid.prefs.dir=/tmp/.android
 fi
 
 if [[ "$RUN_TESTS" == true ]]; then
     echo -e "${BLUE}==> Running unit tests prior to build...${NC}"
-    if ! ./gradlew test; then
+    if ! ./gradlew test -Dandroid.prefs.dir=/tmp/.android; then
         echo -e "${RED}Error: Unit tests failed. Aborting build.${NC}"
         exit 1
     fi
@@ -94,7 +110,7 @@ else
     OUTPUT_DIR="app/build/outputs/apk/debug"
 fi
 
-if ! ./gradlew "$TASK"; then
+if ! ./gradlew "$TASK" -Dandroid.prefs.dir=/tmp/.android; then
     echo -e "${RED}Error: Build failed for task '${TASK}'.${NC}"
     echo -e "${YELLOW}Tip: Check the Gradle logs above or run './gradlew ${TASK} --stacktrace' for detailed errors.${NC}"
     exit 1
