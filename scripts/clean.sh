@@ -50,6 +50,20 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 cd "${ROOT_DIR}"
 
+if [[ -n "${JAVA_HOME:-}" && ! -x "${JAVA_HOME}/bin/java" ]]; then
+    unset JAVA_HOME
+fi
+
+if [[ -z "${JAVA_HOME:-}" ]] || ! command -v java >/dev/null 2>&1; then
+    for jdk in "$HOME"/.gradle/jdks/*/bin; do
+        if [[ -x "$jdk/java" ]]; then
+            export JAVA_HOME="$(dirname "$jdk")"
+            export PATH="$jdk:$PATH"
+            break
+        fi
+    done
+fi
+
 echo -e "${BLUE}==> Cleaning build outputs...${NC}"
 
 # If Gradle wrapper and Java are available, run gradlew clean
