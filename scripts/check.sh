@@ -57,6 +57,22 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(cd "${SCRIPT_DIR}/.." && pwd)"
 cd "${ROOT_DIR}"
 
+if [[ -n "${JAVA_HOME:-}" && ! -x "${JAVA_HOME}/bin/java" ]]; then
+    unset JAVA_HOME
+fi
+
+if [[ -z "${JAVA_HOME:-}" ]] || ! command -v java >/dev/null 2>&1; then
+    for jdk in "$HOME"/.gradle/jdks/*/bin; do
+        if [[ -x "$jdk/java" ]]; then
+            export JAVA_HOME="$(dirname "$jdk")"
+            export PATH="$jdk:$PATH"
+            break
+        fi
+    done
+fi
+
+export ANDROID_USER_HOME="/tmp/.android"
+
 echo -e "${BLUE}==> Starting repository code quality checks...${NC}"
 
 # 1. Shell scripts validation
@@ -76,7 +92,7 @@ done
 if command -v java >/dev/null 2>&1; then
     if [[ "$APPLY_FIX" == true ]]; then
         echo -e "${BLUE}--> Applying Spotless code formatting (spotlessApply)...${NC}"
-        if ./gradlew spotlessApply; then
+        if ./gradlew spotlessApply -Dandroid.prefs.dir=/tmp/.android; then
             echo -e "${GREEN}  ✓ Spotless formatting applied successfully${NC}"
         else
             echo -e "${RED}  ✗ Error: Spotless formatting application failed.${NC}"
@@ -84,7 +100,7 @@ if command -v java >/dev/null 2>&1; then
         fi
     else
         echo -e "${BLUE}--> Running Spotless code formatting check (spotlessCheck)...${NC}"
-        if ./gradlew spotlessCheck; then
+        if ./gradlew spotlessCheck -Dandroid.prefs.dir=/tmp/.android; then
             echo -e "${GREEN}  ✓ Spotless check passed${NC}"
         else
             echo -e "${RED}  ✗ Error: Spotless code formatting check failed!${NC}"
@@ -100,7 +116,7 @@ fi
 if [[ "$RUN_TESTS" == true ]]; then
     if command -v java >/dev/null 2>&1; then
         echo -e "${BLUE}--> Running unit tests (./gradlew test)...${NC}"
-        if ./gradlew test; then
+        if ./gradlew test -Dandroid.prefs.dir=/tmp/.android; then
             echo -e "${GREEN}  ✓ All unit tests passed${NC}"
         else
             echo -e "${RED}  ✗ Error: Unit tests failed! Check build/reports/tests/ for details.${NC}"
